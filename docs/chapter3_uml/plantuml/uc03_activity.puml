@@ -1,0 +1,18 @@
+@startuml
+title Activity Diagram - UC03 Xem kế hoạch trong ngày và đánh dấu hoàn thành bài tập
+start
+:Mở Home screen;
+:Tải latest AI plan nếu cần;
+if (Có kế hoạch?) then (Có)
+else (Không)
+:Hiển thị nút tạo kế hoạch AI;
+stop
+endif
+:Chọn ngày trong tuần;
+:Hiển thị bài tập và thực đơn;
+:Tick hoàn thành bài tập;
+:Lưu completedExerciseIds theo ngày;
+:Kiểm tra đã hoàn thành tất cả bài tập;
+:Hiển thị modal chúc mừng nếu hoàn thành;
+stop
+@enduml

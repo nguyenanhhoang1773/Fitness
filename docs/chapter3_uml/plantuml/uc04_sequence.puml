@@ -1,0 +1,17 @@
+@startuml
+title Sequence Diagram - UC04 Xem kế hoạch tuần và chỉnh khẩu phần món ăn
+actor "Người dùng" as User
+participant "Mobile App" as MobileApp
+participant "Backend API" as BackendAPI
+participant "MongoDB" as MongoDB
+participant "Zustand Store" as ZustandStore
+User -> MobileApp: Open My Plan
+MobileApp -> BackendAPI: GET /api/ai-plan/latest if needed
+BackendAPI -> MongoDB: Retrieve SavedAIPlan
+MongoDB -> BackendAPI: Return planData
+BackendAPI -> MobileApp: Return plan
+User -> MobileApp: Edit food serving
+MobileApp -> ZustandStore: Update AIPlan state
+MobileApp -> MobileApp: Recalculate nutrition by ratio
+MobileApp -> User: Show updated meal
+@enduml

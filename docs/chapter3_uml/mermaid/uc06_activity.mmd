@@ -1,0 +1,18 @@
+flowchart TD
+  Start([Start])
+  S1["Mở chat bubble"]
+  Start --> S1
+  S2["Nhập câu hỏi"]
+  S1 --> S2
+  S3["Gửi message đến Backend API"]
+  S2 --> S3
+  S4["Truy xuất knowledge context"]
+  S3 --> S4
+  S5["Gọi OpenAI hoặc Anthropic"]
+  S4 --> S5
+  S6["Nhận phản hồi AI"]
+  S5 --> S6
+  S7["Hiển thị câu trả lời"]
+  S6 --> S7
+  End([End])
+  S7 --> End

@@ -1,0 +1,3341 @@
+{
+  "👨 Nam 24t giảm cân, phòng tập, 4 buổi": {
+    "user_input": {
+      "age": 24,
+      "gender": "nam",
+      "height_cm": 172,
+      "weight_kg": 80,
+      "activity_level": "trung bình",
+      "goal": "giảm cân",
+      "workout_days_per_week": 4,
+      "training_level": "biết cơ bản",
+      "nơi tập luyện": "phòng tập"
+    },
+    "health_metrics": {
+      "bmi": 27.0,
+      "bmi_status": "Thừa cân",
+      "bmr": 1760.0,
+      "tdee": 2728.0,
+      "target_calories": 2328,
+      "macro": {
+        "protein_g": 176.0,
+        "carbs_g": 260.4,
+        "fat_g": 64.7
+      }
+    },
+    "workout_plan": {
+      "1": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "2": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0078",
+            "exercise_name_vi": "Hít đất nghiêng (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 9,
+            "calories_burn": 46.8
+          },
+          {
+            "exercise_id": "EX0089",
+            "exercise_name_vi": "Kéo xà đơn (nhịp chậm)",
+            "muscle_group": "back",
+            "difficulty": "advanced",
+            "equipment": "bodyweight",
+            "duration_min": 7,
+            "calories_burn": 53.2
+          },
+          {
+            "exercise_id": "EX0093",
+            "exercise_name_vi": "Ép vai Arnold (nhịp chậm)",
+            "muscle_group": "shoulders",
+            "difficulty": "advanced",
+            "equipment": "dumbbell",
+            "duration_min": 5,
+            "calories_burn": 28.5
+          },
+          {
+            "exercise_id": "EX0002",
+            "exercise_name_vi": "Hít đất nghiêng (tay cao)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 33.0
+          },
+          {
+            "exercise_id": "EX0012",
+            "exercise_name_vi": "Chèo tạ đơn",
+            "muscle_group": "back",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 38.5
+          },
+          {
+            "exercise_id": "EX0020",
+            "exercise_name_vi": "Nâng cánh tay sang ngang",
+            "muscle_group": "shoulders",
+            "difficulty": "beginner",
+            "equipment": "dumbbell",
+            "duration_min": 5,
+            "calories_burn": 19.0
+          }
+        ],
+        "total_workout_calories": 219.0
+      },
+      "3": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0034",
+            "exercise_name_vi": "Duỗi chân bằng máy",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "machine",
+            "duration_min": 11,
+            "calories_burn": 41.8
+          },
+          {
+            "exercise_id": "EX0110",
+            "exercise_name_vi": "Deadlift Romania tạ đơn (nhịp chậm)",
+            "muscle_group": "glutes",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 6,
+            "calories_burn": 33.0
+          },
+          {
+            "exercise_id": "EX0060",
+            "exercise_name_vi": "Máy tập Elliptical",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "cardio_machine",
+            "duration_min": 17,
+            "calories_burn": 105.4
+          },
+          {
+            "exercise_id": "EX0033",
+            "exercise_name_vi": "Squat chân trước (Bulgaria)",
+            "muscle_group": "legs",
+            "difficulty": "advanced",
+            "equipment": "dumbbell",
+            "duration_min": 9,
+            "calories_burn": 64.8
+          },
+          {
+            "exercise_id": "EX0112",
+            "exercise_name_vi": "Đá chân cáp (nhịp chậm)",
+            "muscle_group": "glutes",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 5,
+            "calories_burn": 18.0
+          },
+          {
+            "exercise_id": "EX0122",
+            "exercise_name_vi": "Đi bộ dang chân (nhịp chậm)",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 17,
+            "calories_burn": 81.6
+          },
+          {
+            "exercise_id": "EX0028",
+            "exercise_name_vi": "Goblet Squat (squat ôm tạ)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "dumbbell",
+            "duration_min": 9,
+            "calories_burn": 58.5
+          }
+        ],
+        "total_workout_calories": 403.1
+      },
+      "4": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "5": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0051",
+            "exercise_name_vi": "Nhảy dang tay chân (Jumping Jack)",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 21,
+            "calories_burn": 168.0
+          },
+          {
+            "exercise_id": "EX0116",
+            "exercise_name_vi": "Bird Dog (nhịp chậm)",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 16.2
+          },
+          {
+            "exercise_id": "EX0056",
+            "exercise_name_vi": "Đi bộ trên máy chạy",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "cardio_machine",
+            "duration_min": 18,
+            "calories_burn": 81.0
+          },
+          {
+            "exercise_id": "EX0046",
+            "exercise_name_vi": "Bài tập Bird Dog",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 16.8
+          },
+          {
+            "exercise_id": "EX0122",
+            "exercise_name_vi": "Đi bộ dang chân (nhịp chậm)",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 14,
+            "calories_burn": 67.2
+          },
+          {
+            "exercise_id": "EX0048",
+            "exercise_name_vi": "Nâng chân thẳng",
+            "muscle_group": "core",
+            "difficulty": "intermediate",
+            "equipment": "bodyweight",
+            "duration_min": 5,
+            "calories_burn": 22.5
+          }
+        ],
+        "total_workout_calories": 371.7
+      },
+      "6": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0065",
+            "exercise_name_vi": "Dây chiến đấu (Battle Rope)",
+            "muscle_group": "full_body",
+            "difficulty": "intermediate",
+            "equipment": "none",
+            "duration_min": 8,
+            "calories_burn": 76.0
+          },
+          {
+            "exercise_id": "EX0059",
+            "exercise_name_vi": "Đạp xe",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "cardio_machine",
+            "duration_min": 13,
+            "calories_burn": 88.4
+          },
+          {
+            "exercise_id": "EX0061",
+            "exercise_name_vi": "Máy chèo thuyền",
+            "muscle_group": "full_body",
+            "difficulty": "intermediate",
+            "equipment": "cardio_machine",
+            "duration_min": 8,
+            "calories_burn": 68.0
+          },
+          {
+            "exercise_id": "EX0052",
+            "exercise_name_vi": "Đi bộ tại chỗ dang chân",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 21,
+            "calories_burn": 105.0
+          },
+          {
+            "exercise_id": "EX0037",
+            "exercise_name_vi": "Kéo tạ đứng (Deadlift)",
+            "muscle_group": "full_body",
+            "difficulty": "advanced",
+            "equipment": "barbell",
+            "duration_min": 9,
+            "calories_burn": 67.5
+          },
+          {
+            "exercise_id": "EX0058",
+            "exercise_name_vi": "Chạy bộ",
+            "muscle_group": "cardio",
+            "difficulty": "intermediate",
+            "equipment": "none",
+            "duration_min": 13,
+            "calories_burn": 130.0
+          }
+        ],
+        "total_workout_calories": 534.9
+      },
+      "7": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      }
+    },
+    "meal_plan": {
+      "1": {
+        "breakfast": [
+          {
+            "food_id": 15,
+            "ten_mon": "mỳ quảng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 320,
+            "calories": 528.0,
+            "protein_g": 25.6,
+            "carbs_g": 64.0,
+            "fat_g": 17.6,
+            "fiber_g": 3.8
+          },
+          {
+            "food_id": 80,
+            "ten_mon": "sữa bò",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 245,
+            "calories": 147.0,
+            "protein_g": 7.8,
+            "carbs_g": 11.8,
+            "fat_g": 8.1,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 111,
+            "ten_mon": "thịt kho tộ cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 215,
+            "calories": 559.0,
+            "protein_g": 30.1,
+            "carbs_g": 8.6,
+            "fat_g": 45.1,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 17,
+            "ten_mon": "cao lầu",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 290,
+            "calories": 507.5,
+            "protein_g": 24.6,
+            "carbs_g": 69.6,
+            "fat_g": 14.5,
+            "fiber_g": 4.1
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 175,
+            "calories": 148.8,
+            "protein_g": 5.2,
+            "carbs_g": 17.5,
+            "fat_g": 7.0,
+            "fiber_g": 4.4
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "eating_target": 2328,
+        "total_calories_intake": 2317.7,
+        "workout_calories": 0,
+        "net_calories": 2317.7,
+        "target_calories": 2328,
+        "calorie_error": -10.3,
+        "calorie_error_pct": 0.44,
+        "total_protein_g": 104.4,
+        "total_carb_g": 254.1,
+        "total_fat_g": 101.7,
+        "total_fiber_g": 48.7
+      },
+      "2": {
+        "breakfast": [
+          {
+            "food_id": 15,
+            "ten_mon": "mỳ quảng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 350,
+            "calories": 577.5,
+            "protein_g": 28.0,
+            "carbs_g": 70.0,
+            "fat_g": 19.2,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 81,
+            "ten_mon": "sữa hạt",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 250,
+            "calories": 162.5,
+            "protein_g": 5.0,
+            "carbs_g": 12.5,
+            "fat_g": 10.0,
+            "fiber_g": 2.5
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 16,
+            "ten_mon": "bún chả hà nội",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 350,
+            "calories": 630.0,
+            "protein_g": 29.8,
+            "carbs_g": 77.0,
+            "fat_g": 22.8,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 57,
+            "ten_mon": "rau muống xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 144.0,
+            "protein_g": 4.5,
+            "carbs_g": 12.6,
+            "fat_g": 8.1,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 109,
+            "ten_mon": "sữa chua hy lạp",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 144.0,
+            "protein_g": 14.4,
+            "carbs_g": 6.4,
+            "fat_g": 6.4,
+            "fiber_g": 0.0
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 6,
+            "ten_mon": "bún thịt nướng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 315,
+            "calories": 567.0,
+            "protein_g": 25.2,
+            "carbs_g": 72.5,
+            "fat_g": 20.5,
+            "fiber_g": 4.7
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 135.0,
+            "protein_g": 4.3,
+            "carbs_g": 12.6,
+            "fat_g": 7.2,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 127,
+            "ten_mon": "hạt điều",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 30,
+            "calories": 165.9,
+            "protein_g": 5.4,
+            "carbs_g": 9.0,
+            "fat_g": 13.2,
+            "fiber_g": 1.0
+          }
+        ],
+        "eating_target": 2547.0,
+        "total_calories_intake": 2525.9,
+        "workout_calories": 219.0,
+        "net_calories": 2306.9,
+        "target_calories": 2328,
+        "calorie_error": -21.1,
+        "calorie_error_pct": 0.91,
+        "total_protein_g": 116.6,
+        "total_carb_g": 272.6,
+        "total_fat_g": 107.4,
+        "total_fiber_g": 25.1
+      },
+      "3": {
+        "breakfast": [
+          {
+            "food_id": 73,
+            "ten_mon": "bún lòng xào nghệ",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 325,
+            "calories": 617.5,
+            "protein_g": 29.2,
+            "carbs_g": 65.0,
+            "fat_g": 26.0,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 81,
+            "ten_mon": "sữa hạt",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 270,
+            "calories": 175.5,
+            "protein_g": 5.4,
+            "carbs_g": 13.5,
+            "fat_g": 10.8,
+            "fiber_g": 2.7
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 47,
+            "ten_mon": "cá rô phi chiên cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 290,
+            "calories": 667.0,
+            "protein_g": 58.0,
+            "carbs_g": 0.0,
+            "fat_g": 46.4,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 135.0,
+            "protein_g": 4.3,
+            "carbs_g": 12.6,
+            "fat_g": 7.2,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 129,
+            "ten_mon": "bánh táo nướng",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 90,
+            "calories": 216.0,
+            "protein_g": 2.7,
+            "carbs_g": 31.5,
+            "fat_g": 9.0,
+            "fiber_g": 1.8
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 26,
+            "ten_mon": "hủ tiếu khô",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 355,
+            "calories": 603.5,
+            "protein_g": 26.6,
+            "carbs_g": 85.2,
+            "fat_g": 17.8,
+            "fiber_g": 3.5
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 94,
+            "ten_mon": "bơ",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 120,
+            "calories": 192.0,
+            "protein_g": 2.4,
+            "carbs_g": 10.8,
+            "fat_g": 18.0,
+            "fiber_g": 8.4
+          }
+        ],
+        "eating_target": 2731.1,
+        "total_calories_intake": 2723.5,
+        "workout_calories": 403.1,
+        "net_calories": 2320.4,
+        "target_calories": 2328,
+        "calorie_error": -7.6,
+        "calorie_error_pct": 0.33,
+        "total_protein_g": 132.7,
+        "total_carb_g": 227.6,
+        "total_fat_g": 142.4,
+        "total_fiber_g": 27.2
+      },
+      "4": {
+        "breakfast": [
+          {
+            "food_id": 36,
+            "ten_mon": "bún mắm nêm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 295,
+            "calories": 516.2,
+            "protein_g": 23.6,
+            "carbs_g": 67.8,
+            "fat_g": 16.2,
+            "fiber_g": 5.3
+          },
+          {
+            "food_id": 24,
+            "ten_mon": "nước dừa",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 320,
+            "calories": 144.0,
+            "protein_g": 2.2,
+            "carbs_g": 28.8,
+            "fat_g": 4.8,
+            "fiber_g": 1.6
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 111,
+            "ten_mon": "thịt kho tộ cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 215,
+            "calories": 559.0,
+            "protein_g": 30.1,
+            "carbs_g": 8.6,
+            "fat_g": 45.1,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 153.0,
+            "protein_g": 5.4,
+            "carbs_g": 18.0,
+            "fat_g": 7.2,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 129,
+            "ten_mon": "bánh táo nướng",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 80,
+            "calories": 192.0,
+            "protein_g": 2.4,
+            "carbs_g": 28.0,
+            "fat_g": 8.0,
+            "fiber_g": 1.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 16,
+            "ten_mon": "bún chả hà nội",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 285,
+            "calories": 513.0,
+            "protein_g": 24.2,
+            "carbs_g": 62.7,
+            "fat_g": 18.5,
+            "fiber_g": 3.4
+          },
+          {
+            "food_id": 68,
+            "ten_mon": "su su xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 108.0,
+            "protein_g": 2.2,
+            "carbs_g": 14.4,
+            "fat_g": 5.4,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 109,
+            "ten_mon": "sữa chua hy lạp",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 144.0,
+            "protein_g": 14.4,
+            "carbs_g": 6.4,
+            "fat_g": 6.4,
+            "fiber_g": 0.0
+          }
+        ],
+        "eating_target": 2328,
+        "total_calories_intake": 2329.2,
+        "workout_calories": 0,
+        "net_calories": 2329.2,
+        "target_calories": 2328,
+        "calorie_error": 1.2,
+        "calorie_error_pct": 0.05,
+        "total_protein_g": 104.5,
+        "total_carb_g": 234.7,
+        "total_fat_g": 111.6,
+        "total_fiber_g": 20.0
+      },
+      "5": {
+        "breakfast": [
+          {
+            "food_id": 36,
+            "ten_mon": "bún mắm nêm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 360,
+            "calories": 630.0,
+            "protein_g": 28.8,
+            "carbs_g": 82.8,
+            "fat_g": 19.8,
+            "fiber_g": 6.5
+          },
+          {
+            "food_id": 120,
+            "ten_mon": "sữa tươi không đường",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 290,
+            "calories": 179.8,
+            "protein_g": 9.3,
+            "carbs_g": 13.9,
+            "fat_g": 9.9,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 17,
+            "ten_mon": "cao lầu",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 395,
+            "calories": 691.2,
+            "protein_g": 33.6,
+            "carbs_g": 94.8,
+            "fat_g": 19.8,
+            "fiber_g": 5.5
+          },
+          {
+            "food_id": 122,
+            "ten_mon": "salad trộn cà chua",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.2,
+            "carbs_g": 10.8,
+            "fat_g": 3.6,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 127,
+            "ten_mon": "hạt điều",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 40,
+            "calories": 221.2,
+            "protein_g": 7.2,
+            "carbs_g": 12.0,
+            "fat_g": 17.6,
+            "fiber_g": 1.3
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 6,
+            "ten_mon": "bún thịt nướng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 340,
+            "calories": 612.0,
+            "protein_g": 27.2,
+            "carbs_g": 78.2,
+            "fat_g": 22.1,
+            "fiber_g": 5.1
+          },
+          {
+            "food_id": 122,
+            "ten_mon": "salad trộn cà chua",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.2,
+            "carbs_g": 10.8,
+            "fat_g": 3.6,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 94,
+            "ten_mon": "bơ",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 125,
+            "calories": 200.0,
+            "protein_g": 2.5,
+            "carbs_g": 11.2,
+            "fat_g": 18.8,
+            "fiber_g": 8.8
+          }
+        ],
+        "eating_target": 2699.7,
+        "total_calories_intake": 2696.2,
+        "workout_calories": 371.7,
+        "net_calories": 2324.5,
+        "target_calories": 2328,
+        "calorie_error": -3.5,
+        "calorie_error_pct": 0.15,
+        "total_protein_g": 113.0,
+        "total_carb_g": 314.5,
+        "total_fat_g": 115.2,
+        "total_fiber_g": 33.6
+      },
+      "6": {
+        "breakfast": [
+          {
+            "food_id": 26,
+            "ten_mon": "hủ tiếu khô",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 395,
+            "calories": 671.5,
+            "protein_g": 29.6,
+            "carbs_g": 94.8,
+            "fat_g": 19.8,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 120,
+            "ten_mon": "sữa tươi không đường",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 305,
+            "calories": 189.1,
+            "protein_g": 9.8,
+            "carbs_g": 14.6,
+            "fat_g": 10.4,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 47,
+            "ten_mon": "cá rô phi chiên cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 315,
+            "calories": 724.5,
+            "protein_g": 63.0,
+            "carbs_g": 0.0,
+            "fat_g": 50.4,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 121,
+            "ten_mon": "salad trứng",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 175,
+            "calories": 210.0,
+            "protein_g": 12.2,
+            "carbs_g": 8.8,
+            "fat_g": 14.0,
+            "fiber_g": 2.6
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 73,
+            "ten_mon": "bún lòng xào nghệ",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 340,
+            "calories": 646.0,
+            "protein_g": 30.6,
+            "carbs_g": 68.0,
+            "fat_g": 27.2,
+            "fiber_g": 3.7
+          },
+          {
+            "food_id": 57,
+            "ten_mon": "rau muống xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 144.0,
+            "protein_g": 4.5,
+            "carbs_g": 12.6,
+            "fat_g": 8.1,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 142.4,
+            "protein_g": 1.8,
+            "carbs_g": 36.8,
+            "fat_g": 0.5,
+            "fiber_g": 4.2
+          }
+        ],
+        "eating_target": 2862.9,
+        "total_calories_intake": 2836.3,
+        "workout_calories": 534.9,
+        "net_calories": 2301.4,
+        "target_calories": 2328,
+        "calorie_error": -26.6,
+        "calorie_error_pct": 1.14,
+        "total_protein_g": 155.7,
+        "total_carb_g": 258.0,
+        "total_fat_g": 132.0,
+        "total_fiber_g": 27.6
+      },
+      "7": {
+        "breakfast": [
+          {
+            "food_id": 37,
+            "ten_mon": "phở xào",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 310,
+            "calories": 589.0,
+            "protein_g": 26.4,
+            "carbs_g": 74.4,
+            "fat_g": 20.1,
+            "fiber_g": 4.7
+          },
+          {
+            "food_id": 43,
+            "ten_mon": "sữa đậu",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 295,
+            "calories": 159.3,
+            "protein_g": 9.7,
+            "carbs_g": 17.7,
+            "fat_g": 5.3,
+            "fiber_g": 1.8
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 85,
+            "ten_mon": "cá hồi áp chảo cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 285,
+            "calories": 612.8,
+            "protein_g": 62.7,
+            "carbs_g": 0.0,
+            "fat_g": 37.0,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 132,
+            "ten_mon": "Salad rau cải mầm",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 63.0,
+            "protein_g": 3.6,
+            "carbs_g": 9.0,
+            "fat_g": 1.8,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 142.4,
+            "protein_g": 1.8,
+            "carbs_g": 36.8,
+            "fat_g": 0.5,
+            "fiber_g": 4.2
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 54,
+            "ten_mon": "gà xào sả cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 295,
+            "calories": 545.8,
+            "protein_g": 53.1,
+            "carbs_g": 8.8,
+            "fat_g": 32.5,
+            "fiber_g": 1.2
+          },
+          {
+            "food_id": 113,
+            "ten_mon": "canh chua cùng với cơm",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 68.4,
+            "protein_g": 2.7,
+            "carbs_g": 12.6,
+            "fat_g": 0.9,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "eating_target": 2328,
+        "total_calories_intake": 2289.5,
+        "workout_calories": 0,
+        "net_calories": 2289.5,
+        "target_calories": 2328,
+        "calorie_error": -38.5,
+        "calorie_error_pct": 1.65,
+        "total_protein_g": 164.2,
+        "total_carb_g": 181.7,
+        "total_fat_g": 99.7,
+        "total_fiber_g": 26.8
+      }
+    },
+    "weekly_summary": {
+      "avg_intake": 2531,
+      "avg_net": 2313,
+      "avg_workout_cal": 218,
+      "avg_error_pct": 0.67,
+      "target_calories": 2328
+    },
+    "explanation": "📊 BMI 27.0 (Thừa cân).\n🔥 BMR 1760.0 | TDEE 2728.0 | Target 2328 kcal (giảm mỡ).\n🥗 Macro: P 176.0g | C 260.4g | F 64.7g.\n🏋️ 4 buổi tập/tuần, trung bình đốt 382 kcal/buổi.\n🍱 Ngày tập ăn ~2695 kcal | Ngày nghỉ ăn ~2312 kcal.\n   → Net calo (ăn − tập) ≈ target 2328 kcal cả 7 ngày.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc HLV chuyên môn."
+  },
+  "👩 Nữ 30t tăng cân, ở nhà, 3 buổi": {
+    "user_input": {
+      "age": 30,
+      "gender": "nữ",
+      "height_cm": 158,
+      "weight_kg": 45,
+      "activity_level": "nhẹ",
+      "goal": "tăng cân",
+      "workout_days_per_week": 3,
+      "training_level": "người mới",
+      "nơi tập luyện": "ở nhà"
+    },
+    "health_metrics": {
+      "bmi": 18.0,
+      "bmi_status": "Thiếu cân",
+      "bmr": 1126.5,
+      "tdee": 1548.9,
+      "target_calories": 2049,
+      "macro": {
+        "protein_g": 81.0,
+        "carbs_g": 303.2,
+        "fat_g": 56.9
+      }
+    },
+    "workout_plan": {
+      "1": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "2": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0079",
+            "exercise_name_vi": "Hít đất quỳ gối (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 9,
+            "calories_burn": 41.4
+          },
+          {
+            "exercise_id": "EX0105",
+            "exercise_name_vi": "Bước dài lùi (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 10,
+            "calories_burn": 61.0
+          },
+          {
+            "exercise_id": "EX0047",
+            "exercise_name_vi": "Gập bụng Crunch",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 5,
+            "calories_burn": 20.0
+          },
+          {
+            "exercise_id": "EX0077",
+            "exercise_name_vi": "Hít đất (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 7,
+            "calories_burn": 43.4
+          },
+          {
+            "exercise_id": "EX0109",
+            "exercise_name_vi": "Nâng gót chân (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "machine",
+            "duration_min": 8,
+            "calories_burn": 24.0
+          }
+        ],
+        "total_workout_calories": 189.8
+      },
+      "3": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "4": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0105",
+            "exercise_name_vi": "Bước dài lùi (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 10,
+            "calories_burn": 61.0
+          },
+          {
+            "exercise_id": "EX0111",
+            "exercise_name_vi": "Cầu mông (nhịp chậm)",
+            "muscle_group": "glutes",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 7,
+            "calories_burn": 28.0
+          },
+          {
+            "exercise_id": "EX0101",
+            "exercise_name_vi": "Squat (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 10,
+            "calories_burn": 57.0
+          },
+          {
+            "exercise_id": "EX0041",
+            "exercise_name_vi": "Cầu mông (Glute Bridge)",
+            "muscle_group": "glutes",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 25.2
+          },
+          {
+            "exercise_id": "EX0063",
+            "exercise_name_vi": "Bước lên bục",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 11,
+            "calories_burn": 66.0
+          }
+        ],
+        "total_workout_calories": 237.2
+      },
+      "5": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "6": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0003",
+            "exercise_name_vi": "Hít đất quỳ gối",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 8,
+            "calories_burn": 38.4
+          },
+          {
+            "exercise_id": "EX0001",
+            "exercise_name_vi": "Hít đất",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 5,
+            "calories_burn": 32.5
+          },
+          {
+            "exercise_id": "EX0078",
+            "exercise_name_vi": "Hít đất nghiêng (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 31.2
+          },
+          {
+            "exercise_id": "EX0002",
+            "exercise_name_vi": "Hít đất nghiêng (tay cao)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 9,
+            "calories_burn": 49.5
+          }
+        ],
+        "total_workout_calories": 151.6
+      },
+      "7": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      }
+    },
+    "meal_plan": {
+      "1": {
+        "breakfast": [
+          {
+            "food_id": 92,
+            "ten_mon": "yến mạch",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 305,
+            "calories": 457.5,
+            "protein_g": 15.2,
+            "carbs_g": 82.3,
+            "fat_g": 9.2,
+            "fiber_g": 12.2
+          },
+          {
+            "food_id": 80,
+            "ten_mon": "sữa bò",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 210,
+            "calories": 126.0,
+            "protein_g": 6.7,
+            "carbs_g": 10.1,
+            "fat_g": 6.9,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 46,
+            "ten_mon": "tôm rim mắm cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 315,
+            "calories": 488.2,
+            "protein_g": 56.7,
+            "carbs_g": 25.2,
+            "fat_g": 15.8,
+            "fiber_g": 0.6
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 135.0,
+            "protein_g": 4.3,
+            "carbs_g": 12.6,
+            "fat_g": 7.2,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 142.4,
+            "protein_g": 1.8,
+            "carbs_g": 36.8,
+            "fat_g": 0.5,
+            "fiber_g": 4.2
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 41,
+            "ten_mon": "trứng vịt lộn",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 235,
+            "calories": 434.8,
+            "protein_g": 30.6,
+            "carbs_g": 3.5,
+            "fat_g": 32.9,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 165,
+            "calories": 123.8,
+            "protein_g": 4.0,
+            "carbs_g": 11.6,
+            "fat_g": 6.6,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 155,
+            "calories": 137.9,
+            "protein_g": 1.7,
+            "carbs_g": 35.6,
+            "fat_g": 0.5,
+            "fiber_g": 4.0
+          }
+        ],
+        "eating_target": 2049,
+        "total_calories_intake": 2045.6,
+        "workout_calories": 0,
+        "net_calories": 2045.6,
+        "target_calories": 2049,
+        "calorie_error": -3.4,
+        "calorie_error_pct": 0.17,
+        "total_protein_g": 121.0,
+        "total_carb_g": 217.7,
+        "total_fat_g": 79.6,
+        "total_fiber_g": 28.6
+      },
+      "2": {
+        "breakfast": [
+          {
+            "food_id": 5,
+            "ten_mon": "bánh cuốn cao bằng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 345,
+            "calories": 500.2,
+            "protein_g": 19.0,
+            "carbs_g": 75.9,
+            "fat_g": 13.1,
+            "fiber_g": 2.8
+          },
+          {
+            "food_id": 43,
+            "ten_mon": "sữa đậu",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 265,
+            "calories": 143.1,
+            "protein_g": 8.7,
+            "carbs_g": 15.9,
+            "fat_g": 4.8,
+            "fiber_g": 1.6
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 112,
+            "ten_mon": "trứng kho tộ cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 320,
+            "calories": 544.0,
+            "protein_g": 38.4,
+            "carbs_g": 9.6,
+            "fat_g": 38.4,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 90,
+            "ten_mon": "salad cầu vồng",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 99.0,
+            "protein_g": 2.7,
+            "carbs_g": 14.4,
+            "fat_g": 3.6,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 129,
+            "ten_mon": "bánh táo nướng",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 85,
+            "calories": 204.0,
+            "protein_g": 2.5,
+            "carbs_g": 29.8,
+            "fat_g": 8.5,
+            "fiber_g": 1.7
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 18,
+            "ten_mon": "gà nướng cơm lam cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 240,
+            "calories": 492.0,
+            "protein_g": 28.8,
+            "carbs_g": 52.8,
+            "fat_g": 16.8,
+            "fiber_g": 2.4
+          },
+          {
+            "food_id": 90,
+            "ten_mon": "salad cầu vồng",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 99.0,
+            "protein_g": 2.7,
+            "carbs_g": 14.4,
+            "fat_g": 3.6,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "eating_target": 2238.8,
+        "total_calories_intake": 2236.5,
+        "workout_calories": 189.8,
+        "net_calories": 2046.7,
+        "target_calories": 2049,
+        "calorie_error": -2.3,
+        "calorie_error_pct": 0.11,
+        "total_protein_g": 106.3,
+        "total_carb_g": 249.6,
+        "total_fat_g": 89.9,
+        "total_fiber_g": 34.1
+      },
+      "3": {
+        "breakfast": [
+          {
+            "food_id": 83,
+            "ten_mon": "ức gà luộc cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 280,
+            "calories": 462.0,
+            "protein_g": 86.8,
+            "carbs_g": 0.0,
+            "fat_g": 10.1,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 24,
+            "ten_mon": "nước dừa",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 295,
+            "calories": 132.8,
+            "protein_g": 2.1,
+            "carbs_g": 26.6,
+            "fat_g": 4.4,
+            "fiber_g": 1.5
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 56,
+            "ten_mon": "cá diêu hồng sốt cà cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 325,
+            "calories": 503.8,
+            "protein_g": 55.2,
+            "carbs_g": 13.0,
+            "fat_g": 26.0,
+            "fiber_g": 2.3
+          },
+          {
+            "food_id": 71,
+            "ten_mon": "canh bí đỏ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.7,
+            "carbs_g": 14.4,
+            "fat_g": 2.2,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 46,
+            "ten_mon": "tôm rim mắm cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 295,
+            "calories": 457.2,
+            "protein_g": 53.1,
+            "carbs_g": 23.6,
+            "fat_g": 14.8,
+            "fiber_g": 0.6
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 155,
+            "calories": 131.8,
+            "protein_g": 4.7,
+            "carbs_g": 15.5,
+            "fat_g": 6.2,
+            "fiber_g": 3.9
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "eating_target": 2049,
+        "total_calories_intake": 2032.6,
+        "workout_calories": 0,
+        "net_calories": 2032.6,
+        "target_calories": 2049,
+        "calorie_error": -16.4,
+        "calorie_error_pct": 0.8,
+        "total_protein_g": 212.3,
+        "total_carb_g": 152.3,
+        "total_fat_g": 66.4,
+        "total_fiber_g": 36.2
+      },
+      "4": {
+        "breakfast": [
+          {
+            "food_id": 5,
+            "ten_mon": "bánh cuốn cao bằng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 355,
+            "calories": 514.8,
+            "protein_g": 19.5,
+            "carbs_g": 78.1,
+            "fat_g": 13.5,
+            "fiber_g": 2.8
+          },
+          {
+            "food_id": 80,
+            "ten_mon": "sữa bò",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 245,
+            "calories": 147.0,
+            "protein_g": 7.8,
+            "carbs_g": 11.8,
+            "fat_g": 8.1,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 83,
+            "ten_mon": "ức gà luộc cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 335,
+            "calories": 552.8,
+            "protein_g": 103.8,
+            "carbs_g": 0.0,
+            "fat_g": 12.1,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 126,
+            "ten_mon": "phô mai cheddar",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 45,
+            "calories": 181.3,
+            "protein_g": 11.2,
+            "carbs_g": 0.6,
+            "fat_g": 14.8,
+            "fiber_g": 0.0
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 97,
+            "ten_mon": "bò tái cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 310,
+            "calories": 496.0,
+            "protein_g": 86.8,
+            "carbs_g": 0.0,
+            "fat_g": 15.5,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 68,
+            "ten_mon": "su su xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 108.0,
+            "protein_g": 2.2,
+            "carbs_g": 14.4,
+            "fat_g": 5.4,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 109,
+            "ten_mon": "sữa chua hy lạp",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 144.0,
+            "protein_g": 14.4,
+            "carbs_g": 6.4,
+            "fat_g": 6.4,
+            "fiber_g": 0.0
+          }
+        ],
+        "eating_target": 2286.2,
+        "total_calories_intake": 2260.9,
+        "workout_calories": 237.2,
+        "net_calories": 2023.7,
+        "target_calories": 2049,
+        "calorie_error": -25.3,
+        "calorie_error_pct": 1.23,
+        "total_protein_g": 249.8,
+        "total_carb_g": 120.3,
+        "total_fat_g": 83.0,
+        "total_fiber_g": 9.6
+      },
+      "5": {
+        "breakfast": [
+          {
+            "food_id": 92,
+            "ten_mon": "yến mạch",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 310,
+            "calories": 465.0,
+            "protein_g": 15.5,
+            "carbs_g": 83.7,
+            "fat_g": 9.3,
+            "fiber_g": 12.4
+          },
+          {
+            "food_id": 21,
+            "ten_mon": "nước ép táo",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 285,
+            "calories": 131.1,
+            "protein_g": 0.3,
+            "carbs_g": 31.4,
+            "fat_g": 0.3,
+            "fiber_g": 0.6
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 56,
+            "ten_mon": "cá diêu hồng sốt cà cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 320,
+            "calories": 496.0,
+            "protein_g": 54.4,
+            "carbs_g": 12.8,
+            "fat_g": 25.6,
+            "fiber_g": 2.2
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 170,
+            "calories": 144.5,
+            "protein_g": 5.1,
+            "carbs_g": 17.0,
+            "fat_g": 6.8,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 109,
+            "ten_mon": "sữa chua hy lạp",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 144.0,
+            "protein_g": 14.4,
+            "carbs_g": 6.4,
+            "fat_g": 6.4,
+            "fiber_g": 0.0
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 50,
+            "ten_mon": "càng ghẹ rang me cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 270,
+            "calories": 445.5,
+            "protein_g": 37.8,
+            "carbs_g": 24.3,
+            "fat_g": 21.6,
+            "fiber_g": 1.6
+          },
+          {
+            "food_id": 68,
+            "ten_mon": "su su xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 108.0,
+            "protein_g": 2.2,
+            "carbs_g": 14.4,
+            "fat_g": 5.4,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 125,
+            "ten_mon": "kiwi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 97.6,
+            "protein_g": 1.8,
+            "carbs_g": 24.0,
+            "fat_g": 0.8,
+            "fiber_g": 4.8
+          }
+        ],
+        "eating_target": 2049,
+        "total_calories_intake": 2031.7,
+        "workout_calories": 0,
+        "net_calories": 2031.7,
+        "target_calories": 2049,
+        "calorie_error": -17.3,
+        "calorie_error_pct": 0.84,
+        "total_protein_g": 131.5,
+        "total_carb_g": 214.0,
+        "total_fat_g": 76.2,
+        "total_fiber_g": 29.4
+      },
+      "6": {
+        "breakfast": [
+          {
+            "food_id": 99,
+            "ten_mon": "trứng gà luộc cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 325,
+            "calories": 503.8,
+            "protein_g": 42.2,
+            "carbs_g": 3.6,
+            "fat_g": 35.8,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 24,
+            "ten_mon": "nước dừa",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 315,
+            "calories": 141.8,
+            "protein_g": 2.2,
+            "carbs_g": 28.4,
+            "fat_g": 4.7,
+            "fiber_g": 1.6
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 97,
+            "ten_mon": "bò tái cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 340,
+            "calories": 544.0,
+            "protein_g": 95.2,
+            "carbs_g": 0.0,
+            "fat_g": 17.0,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 57,
+            "ten_mon": "rau muống xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 144.0,
+            "protein_g": 4.5,
+            "carbs_g": 12.6,
+            "fat_g": 8.1,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 128,
+            "ten_mon": "nho",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 110.4,
+            "protein_g": 1.1,
+            "carbs_g": 28.8,
+            "fat_g": 0.3,
+            "fiber_g": 1.4
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 50,
+            "ten_mon": "càng ghẹ rang me cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 290,
+            "calories": 478.5,
+            "protein_g": 40.6,
+            "carbs_g": 26.1,
+            "fat_g": 23.2,
+            "fiber_g": 1.7
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 126,
+            "ten_mon": "phô mai cheddar",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 35,
+            "calories": 141.1,
+            "protein_g": 8.8,
+            "carbs_g": 0.5,
+            "fat_g": 11.6,
+            "fiber_g": 0.0
+          }
+        ],
+        "eating_target": 2200.6,
+        "total_calories_intake": 2180.6,
+        "workout_calories": 151.6,
+        "net_calories": 2029.0,
+        "target_calories": 2049,
+        "calorie_error": -20.0,
+        "calorie_error_pct": 0.98,
+        "total_protein_g": 198.7,
+        "total_carb_g": 109.0,
+        "total_fat_g": 107.9,
+        "total_fiber_g": 12.4
+      },
+      "7": {
+        "breakfast": [
+          {
+            "food_id": 10,
+            "ten_mon": "bánh ướt",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 355,
+            "calories": 497.0,
+            "protein_g": 16.0,
+            "carbs_g": 88.8,
+            "fat_g": 9.9,
+            "fiber_g": 2.5
+          },
+          {
+            "food_id": 22,
+            "ten_mon": "nước ép cam",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 310,
+            "calories": 139.5,
+            "protein_g": 2.2,
+            "carbs_g": 31.0,
+            "fat_g": 0.6,
+            "fiber_g": 0.6
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 18,
+            "ten_mon": "gà nướng cơm lam cùng với cơm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 260,
+            "calories": 533.0,
+            "protein_g": 31.2,
+            "carbs_g": 57.2,
+            "fat_g": 18.2,
+            "fiber_g": 2.6
+          },
+          {
+            "food_id": 71,
+            "ten_mon": "canh bí đỏ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.7,
+            "carbs_g": 14.4,
+            "fat_g": 2.2,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 41,
+            "ten_mon": "trứng vịt lộn",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 260,
+            "calories": 481.0,
+            "protein_g": 33.8,
+            "carbs_g": 3.9,
+            "fat_g": 36.4,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 113,
+            "ten_mon": "canh chua cùng với cơm",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 68.4,
+            "protein_g": 2.7,
+            "carbs_g": 12.6,
+            "fat_g": 0.9,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 107,
+            "ten_mon": "xoài",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 96.0,
+            "protein_g": 1.3,
+            "carbs_g": 24.0,
+            "fat_g": 0.6,
+            "fiber_g": 2.6
+          }
+        ],
+        "eating_target": 2049,
+        "total_calories_intake": 2004.7,
+        "workout_calories": 0,
+        "net_calories": 2004.7,
+        "target_calories": 2049,
+        "calorie_error": -44.3,
+        "calorie_error_pct": 2.16,
+        "total_protein_g": 94.1,
+        "total_carb_g": 254.3,
+        "total_fat_g": 70.4,
+        "total_fiber_g": 22.3
+      }
+    },
+    "weekly_summary": {
+      "avg_intake": 2113,
+      "avg_net": 2031,
+      "avg_workout_cal": 83,
+      "avg_error_pct": 0.9,
+      "target_calories": 2049
+    },
+    "explanation": "📊 BMI 18.0 (Thiếu cân).\n🔥 BMR 1126.5 | TDEE 1548.9 | Target 2049 kcal (tăng cơ).\n🥗 Macro: P 81.0g | C 303.2g | F 56.9g.\n🏋️ 3 buổi tập/tuần, trung bình đốt 193 kcal/buổi.\n🍱 Ngày tập ăn ~2226 kcal | Ngày nghỉ ăn ~2029 kcal.\n   → Net calo (ăn − tập) ≈ target 2049 kcal cả 7 ngày.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc HLV chuyên môn."
+  },
+  "👨 Nam 35t duy trì, phòng tập, 5 buổi": {
+    "user_input": {
+      "age": 35,
+      "gender": "nam",
+      "height_cm": 175,
+      "weight_kg": 72,
+      "activity_level": "cao",
+      "goal": "duy trì",
+      "workout_days_per_week": 5,
+      "training_level": "đã thành thạo",
+      "nơi tập luyện": "phòng tập"
+    },
+    "health_metrics": {
+      "bmi": 23.5,
+      "bmi_status": "Bình thường",
+      "bmr": 1643.8,
+      "tdee": 2835.6,
+      "target_calories": 2836,
+      "macro": {
+        "protein_g": 115.2,
+        "carbs_g": 416.5,
+        "fat_g": 78.8
+      }
+    },
+    "workout_plan": {
+      "1": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      },
+      "2": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0081",
+            "exercise_name_vi": "Ép ngực tạ đơn nằm (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 38.5
+          },
+          {
+            "exercise_id": "EX0098",
+            "exercise_name_vi": "Cuộn cáp nhị đầu (nhịp chậm)",
+            "muscle_group": "arms",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 4,
+            "calories_burn": 13.6
+          },
+          {
+            "exercise_id": "EX0006",
+            "exercise_name_vi": "Ép ngực tạ đòn",
+            "muscle_group": "chest",
+            "difficulty": "intermediate",
+            "equipment": "barbell",
+            "duration_min": 6,
+            "calories_burn": 36.0
+          },
+          {
+            "exercise_id": "EX0024",
+            "exercise_name_vi": "Cuộn cáp cơ nhị đầu",
+            "muscle_group": "arms",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 6,
+            "calories_burn": 21.6
+          },
+          {
+            "exercise_id": "EX0079",
+            "exercise_name_vi": "Hít đất quỳ gối (nhịp chậm)",
+            "muscle_group": "chest",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 7,
+            "calories_burn": 32.2
+          },
+          {
+            "exercise_id": "EX0100",
+            "exercise_name_vi": "Duỗi tạ tam đầu trên đầu (nhịp chậm)",
+            "muscle_group": "arms",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 4,
+            "calories_burn": 15.2
+          },
+          {
+            "exercise_id": "EX0007",
+            "exercise_name_vi": "Ép ngực tạ đơn nghiêng",
+            "muscle_group": "chest",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 39.2
+          }
+        ],
+        "total_workout_calories": 196.3
+      },
+      "3": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0014",
+            "exercise_name_vi": "Kéo xà hỗ trợ",
+            "muscle_group": "back",
+            "difficulty": "intermediate",
+            "equipment": "machine",
+            "duration_min": 6,
+            "calories_burn": 39.0
+          },
+          {
+            "exercise_id": "EX0114",
+            "exercise_name_vi": "Plank nghiêng (nhịp chậm)",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 19.2
+          },
+          {
+            "exercise_id": "EX0016",
+            "exercise_name_vi": "Kéo cáp về phía mặt",
+            "muscle_group": "back",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 6,
+            "calories_burn": 24.0
+          },
+          {
+            "exercise_id": "EX0050",
+            "exercise_name_vi": "Xoay người kiểu Nga",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 3,
+            "calories_burn": 12.6
+          },
+          {
+            "exercise_id": "EX0090",
+            "exercise_name_vi": "Kéo cáp mặt (nhịp chậm)",
+            "muscle_group": "back",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 6,
+            "calories_burn": 22.8
+          },
+          {
+            "exercise_id": "EX0113",
+            "exercise_name_vi": "Plank (nhịp chậm)",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 3,
+            "calories_burn": 9.9
+          },
+          {
+            "exercise_id": "EX0086",
+            "exercise_name_vi": "Chèo cáp ngồi (nhịp chậm)",
+            "muscle_group": "back",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 5,
+            "calories_burn": 24.5
+          },
+          {
+            "exercise_id": "EX0046",
+            "exercise_name_vi": "Bài tập Bird Dog",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 16.8
+          }
+        ],
+        "total_workout_calories": 168.8
+      },
+      "4": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0033",
+            "exercise_name_vi": "Squat chân trước (Bulgaria)",
+            "muscle_group": "legs",
+            "difficulty": "advanced",
+            "equipment": "dumbbell",
+            "duration_min": 9,
+            "calories_burn": 64.8
+          },
+          {
+            "exercise_id": "EX0112",
+            "exercise_name_vi": "Đá chân cáp (nhịp chậm)",
+            "muscle_group": "glutes",
+            "difficulty": "beginner",
+            "equipment": "cable",
+            "duration_min": 5,
+            "calories_burn": 18.0
+          },
+          {
+            "exercise_id": "EX0029",
+            "exercise_name_vi": "Squat tạ đòn",
+            "muscle_group": "legs",
+            "difficulty": "intermediate",
+            "equipment": "barbell",
+            "duration_min": 10,
+            "calories_burn": 70.0
+          },
+          {
+            "exercise_id": "EX0040",
+            "exercise_name_vi": "Đẩy hông (Hip Thrust)",
+            "muscle_group": "glutes",
+            "difficulty": "intermediate",
+            "equipment": "barbell",
+            "duration_min": 7,
+            "calories_burn": 40.6
+          },
+          {
+            "exercise_id": "EX0109",
+            "exercise_name_vi": "Nâng gót chân (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "machine",
+            "duration_min": 6,
+            "calories_burn": 18.0
+          },
+          {
+            "exercise_id": "EX0039",
+            "exercise_name_vi": "Deadlift Romania tạ đơn",
+            "muscle_group": "glutes",
+            "difficulty": "intermediate",
+            "equipment": "dumbbell",
+            "duration_min": 5,
+            "calories_burn": 29.0
+          },
+          {
+            "exercise_id": "EX0102",
+            "exercise_name_vi": "Goblet Squat (nhịp chậm)",
+            "muscle_group": "legs",
+            "difficulty": "beginner",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 43.4
+          }
+        ],
+        "total_workout_calories": 283.8
+      },
+      "5": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0095",
+            "exercise_name_vi": "Bay cơ delta sau (nhịp chậm)",
+            "muscle_group": "shoulders",
+            "difficulty": "beginner",
+            "equipment": "dumbbell",
+            "duration_min": 6,
+            "calories_burn": 21.6
+          },
+          {
+            "exercise_id": "EX0050",
+            "exercise_name_vi": "Xoay người kiểu Nga",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 4,
+            "calories_burn": 16.8
+          },
+          {
+            "exercise_id": "EX0020",
+            "exercise_name_vi": "Nâng cánh tay sang ngang",
+            "muscle_group": "shoulders",
+            "difficulty": "beginner",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 26.6
+          },
+          {
+            "exercise_id": "EX0114",
+            "exercise_name_vi": "Plank nghiêng (nhịp chậm)",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 19.2
+          },
+          {
+            "exercise_id": "EX0093",
+            "exercise_name_vi": "Ép vai Arnold (nhịp chậm)",
+            "muscle_group": "shoulders",
+            "difficulty": "advanced",
+            "equipment": "dumbbell",
+            "duration_min": 7,
+            "calories_burn": 39.9
+          },
+          {
+            "exercise_id": "EX0046",
+            "exercise_name_vi": "Bài tập Bird Dog",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 4,
+            "calories_burn": 11.2
+          },
+          {
+            "exercise_id": "EX0017",
+            "exercise_name_vi": "Ép vai bằng máy",
+            "muscle_group": "shoulders",
+            "difficulty": "beginner",
+            "equipment": "machine",
+            "duration_min": 6,
+            "calories_burn": 28.8
+          },
+          {
+            "exercise_id": "EX0117",
+            "exercise_name_vi": "Gập bụng (nhịp chậm)",
+            "muscle_group": "core",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 6,
+            "calories_burn": 22.8
+          }
+        ],
+        "total_workout_calories": 186.9
+      },
+      "6": {
+        "type": "workout",
+        "exercises": [
+          {
+            "exercise_id": "EX0058",
+            "exercise_name_vi": "Chạy bộ",
+            "muscle_group": "cardio",
+            "difficulty": "intermediate",
+            "equipment": "none",
+            "duration_min": 17,
+            "calories_burn": 170.0
+          },
+          {
+            "exercise_id": "EX0069",
+            "exercise_name_vi": "Giãn cơ",
+            "muscle_group": "mobility",
+            "difficulty": "beginner",
+            "equipment": "none",
+            "duration_min": 8,
+            "calories_burn": 16.0
+          },
+          {
+            "exercise_id": "EX0059",
+            "exercise_name_vi": "Đạp xe",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "cardio_machine",
+            "duration_min": 13,
+            "calories_burn": 88.4
+          },
+          {
+            "exercise_id": "EX0070",
+            "exercise_name_vi": "Chuỗi động tác Yoga",
+            "muscle_group": "mobility",
+            "difficulty": "beginner",
+            "equipment": "none",
+            "duration_min": 8,
+            "calories_burn": 24.0
+          },
+          {
+            "exercise_id": "EX0052",
+            "exercise_name_vi": "Đi bộ tại chỗ dang chân",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 21,
+            "calories_burn": 105.0
+          },
+          {
+            "exercise_id": "EX0071",
+            "exercise_name_vi": "Lăn con lăn bọt",
+            "muscle_group": "mobility",
+            "difficulty": "beginner",
+            "equipment": "none",
+            "duration_min": 8,
+            "calories_burn": 12.0
+          },
+          {
+            "exercise_id": "EX0122",
+            "exercise_name_vi": "Đi bộ dang chân (nhịp chậm)",
+            "muscle_group": "cardio",
+            "difficulty": "beginner",
+            "equipment": "bodyweight",
+            "duration_min": 18,
+            "calories_burn": 86.4
+          },
+          {
+            "exercise_id": "EX0068",
+            "exercise_name_vi": "Chuỗi động tác linh hoạt",
+            "muscle_group": "mobility",
+            "difficulty": "beginner",
+            "equipment": "none",
+            "duration_min": 8,
+            "calories_burn": 20.0
+          }
+        ],
+        "total_workout_calories": 521.8
+      },
+      "7": {
+        "type": "rest",
+        "exercises": [],
+        "total_workout_calories": 0
+      }
+    },
+    "meal_plan": {
+      "1": {
+        "breakfast": [
+          {
+            "food_id": 6,
+            "ten_mon": "bún thịt nướng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 365,
+            "calories": 657.0,
+            "protein_g": 29.2,
+            "carbs_g": 84.0,
+            "fat_g": 23.7,
+            "fiber_g": 5.5
+          },
+          {
+            "food_id": 35,
+            "ten_mon": "trà trái cây",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 320,
+            "calories": 176.0,
+            "protein_g": 0.6,
+            "carbs_g": 41.6,
+            "fat_g": 0.3,
+            "fiber_g": 1.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 16,
+            "ten_mon": "bún chả hà nội",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 395,
+            "calories": 711.0,
+            "protein_g": 33.6,
+            "carbs_g": 86.9,
+            "fat_g": 25.7,
+            "fiber_g": 4.7
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 36,
+            "ten_mon": "bún mắm nêm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 360,
+            "calories": 630.0,
+            "protein_g": 28.8,
+            "carbs_g": 82.8,
+            "fat_g": 19.8,
+            "fiber_g": 6.5
+          },
+          {
+            "food_id": 57,
+            "ten_mon": "rau muống xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 144.0,
+            "protein_g": 4.5,
+            "carbs_g": 12.6,
+            "fat_g": 8.1,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 94,
+            "ten_mon": "bơ",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 130,
+            "calories": 208.0,
+            "protein_g": 2.6,
+            "carbs_g": 11.7,
+            "fat_g": 19.5,
+            "fiber_g": 9.1
+          }
+        ],
+        "eating_target": 2836,
+        "total_calories_intake": 2798.2,
+        "workout_calories": 0,
+        "net_calories": 2798.2,
+        "target_calories": 2836,
+        "calorie_error": -37.8,
+        "calorie_error_pct": 1.33,
+        "total_protein_g": 106.9,
+        "total_carb_g": 365.4,
+        "total_fat_g": 105.4,
+        "total_fiber_g": 51.1
+      },
+      "2": {
+        "breakfast": [
+          {
+            "food_id": 15,
+            "ten_mon": "mỳ quảng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 430,
+            "calories": 709.5,
+            "protein_g": 34.4,
+            "carbs_g": 86.0,
+            "fat_g": 23.6,
+            "fiber_g": 5.2
+          },
+          {
+            "food_id": 81,
+            "ten_mon": "sữa hạt",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 305,
+            "calories": 198.2,
+            "protein_g": 6.1,
+            "carbs_g": 15.2,
+            "fat_g": 12.2,
+            "fiber_g": 3.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 36,
+            "ten_mon": "bún mắm nêm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 440,
+            "calories": 770.0,
+            "protein_g": 35.2,
+            "carbs_g": 101.2,
+            "fat_g": 24.2,
+            "fiber_g": 7.9
+          },
+          {
+            "food_id": 57,
+            "ten_mon": "rau muống xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 144.0,
+            "protein_g": 4.5,
+            "carbs_g": 12.6,
+            "fat_g": 8.1,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 135,
+            "ten_mon": "chanh dây",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 155.2,
+            "protein_g": 3.5,
+            "carbs_g": 36.8,
+            "fat_g": 1.1,
+            "fiber_g": 16.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 6,
+            "ten_mon": "bún thịt nướng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 380,
+            "calories": 684.0,
+            "protein_g": 30.4,
+            "carbs_g": 87.4,
+            "fat_g": 24.7,
+            "fiber_g": 5.7
+          },
+          {
+            "food_id": 58,
+            "ten_mon": "rau cải xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 117.0,
+            "protein_g": 4.1,
+            "carbs_g": 9.0,
+            "fat_g": 7.2,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 129,
+            "ten_mon": "bánh táo nướng",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 90,
+            "calories": 216.0,
+            "protein_g": 2.7,
+            "carbs_g": 31.5,
+            "fat_g": 9.0,
+            "fiber_g": 1.8
+          }
+        ],
+        "eating_target": 3032.3,
+        "total_calories_intake": 2993.9,
+        "workout_calories": 196.3,
+        "net_calories": 2797.6,
+        "target_calories": 2836,
+        "calorie_error": -38.4,
+        "calorie_error_pct": 1.35,
+        "total_protein_g": 120.9,
+        "total_carb_g": 379.7,
+        "total_fat_g": 110.1,
+        "total_fiber_g": 47.9
+      },
+      "3": {
+        "breakfast": [
+          {
+            "food_id": 26,
+            "ten_mon": "hủ tiếu khô",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 390,
+            "calories": 663.0,
+            "protein_g": 29.2,
+            "carbs_g": 93.6,
+            "fat_g": 19.5,
+            "fiber_g": 3.9
+          },
+          {
+            "food_id": 42,
+            "ten_mon": "sữa bắp",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 250,
+            "calories": 187.5,
+            "protein_g": 5.0,
+            "carbs_g": 32.5,
+            "fat_g": 4.5,
+            "fiber_g": 2.5
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 17,
+            "ten_mon": "cao lầu",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 410,
+            "calories": 717.5,
+            "protein_g": 34.9,
+            "carbs_g": 98.4,
+            "fat_g": 20.5,
+            "fiber_g": 5.7
+          },
+          {
+            "food_id": 68,
+            "ten_mon": "su su xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 108.0,
+            "protein_g": 2.2,
+            "carbs_g": 14.4,
+            "fat_g": 5.4,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 94,
+            "ten_mon": "bơ",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 145,
+            "calories": 232.0,
+            "protein_g": 2.9,
+            "carbs_g": 13.1,
+            "fat_g": 21.8,
+            "fiber_g": 10.2
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 11,
+            "ten_mon": "heo quay",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 185,
+            "calories": 777.0,
+            "protein_g": 31.4,
+            "carbs_g": 1.9,
+            "fat_g": 68.5,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 68,
+            "ten_mon": "su su xào",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 108.0,
+            "protein_g": 2.2,
+            "carbs_g": 14.4,
+            "fat_g": 5.4,
+            "fiber_g": 3.6
+          },
+          {
+            "food_id": 129,
+            "ten_mon": "bánh táo nướng",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 85,
+            "calories": 204.0,
+            "protein_g": 2.5,
+            "carbs_g": 29.8,
+            "fat_g": 8.5,
+            "fiber_g": 1.7
+          }
+        ],
+        "eating_target": 3004.8,
+        "total_calories_intake": 2997.0,
+        "workout_calories": 168.8,
+        "net_calories": 2828.2,
+        "target_calories": 2836,
+        "calorie_error": -7.8,
+        "calorie_error_pct": 0.28,
+        "total_protein_g": 110.3,
+        "total_carb_g": 298.1,
+        "total_fat_g": 154.1,
+        "total_fiber_g": 31.2
+      },
+      "4": {
+        "breakfast": [
+          {
+            "food_id": 17,
+            "ten_mon": "cao lầu",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 430,
+            "calories": 752.5,
+            "protein_g": 36.5,
+            "carbs_g": 103.2,
+            "fat_g": 21.5,
+            "fiber_g": 6.0
+          },
+          {
+            "food_id": 80,
+            "ten_mon": "sữa bò",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 320,
+            "calories": 192.0,
+            "protein_g": 10.2,
+            "carbs_g": 15.4,
+            "fat_g": 10.6,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 16,
+            "ten_mon": "bún chả hà nội",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 450,
+            "calories": 810.0,
+            "protein_g": 38.2,
+            "carbs_g": 99.0,
+            "fat_g": 29.2,
+            "fiber_g": 5.4
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 153.0,
+            "protein_g": 5.4,
+            "carbs_g": 18.0,
+            "fat_g": 7.2,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 142.4,
+            "protein_g": 1.8,
+            "carbs_g": 36.8,
+            "fat_g": 0.5,
+            "fiber_g": 4.2
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 26,
+            "ten_mon": "hủ tiếu khô",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 425,
+            "calories": 722.5,
+            "protein_g": 31.9,
+            "carbs_g": 102.0,
+            "fat_g": 21.2,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 135.0,
+            "protein_g": 4.3,
+            "carbs_g": 12.6,
+            "fat_g": 7.2,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 110,
+            "ten_mon": "chuối",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 142.4,
+            "protein_g": 1.8,
+            "carbs_g": 36.8,
+            "fat_g": 0.5,
+            "fiber_g": 4.2
+          }
+        ],
+        "eating_target": 3119.8,
+        "total_calories_intake": 3049.8,
+        "workout_calories": 283.8,
+        "net_calories": 2766.0,
+        "target_calories": 2836,
+        "calorie_error": -70.0,
+        "calorie_error_pct": 2.47,
+        "total_protein_g": 130.1,
+        "total_carb_g": 423.8,
+        "total_fat_g": 97.9,
+        "total_fiber_g": 32.5
+      },
+      "5": {
+        "breakfast": [
+          {
+            "food_id": 73,
+            "ten_mon": "bún lòng xào nghệ",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 385,
+            "calories": 731.5,
+            "protein_g": 34.6,
+            "carbs_g": 77.0,
+            "fat_g": 30.8,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 42,
+            "ten_mon": "sữa bắp",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 280,
+            "calories": 210.0,
+            "protein_g": 5.6,
+            "carbs_g": 36.4,
+            "fat_g": 5.0,
+            "fiber_g": 2.8
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 72,
+            "ten_mon": "bún đậu mắm tôm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 345,
+            "calories": 793.5,
+            "protein_g": 38.0,
+            "carbs_g": 69.0,
+            "fat_g": 41.4,
+            "fiber_g": 6.9
+          },
+          {
+            "food_id": 64,
+            "ten_mon": "rau lang xào tỏi",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 135.0,
+            "protein_g": 4.3,
+            "carbs_g": 12.6,
+            "fat_g": 7.2,
+            "fiber_g": 4.0
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 15,
+            "ten_mon": "mỳ quảng",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 430,
+            "calories": 709.5,
+            "protein_g": 34.4,
+            "carbs_g": 86.0,
+            "fat_g": 23.6,
+            "fiber_g": 5.2
+          },
+          {
+            "food_id": 122,
+            "ten_mon": "salad trộn cà chua",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.2,
+            "carbs_g": 10.8,
+            "fat_g": 3.6,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 126,
+            "ten_mon": "phô mai cheddar",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 55,
+            "calories": 221.7,
+            "protein_g": 13.8,
+            "carbs_g": 0.7,
+            "fat_g": 18.1,
+            "fiber_g": 0.0
+          }
+        ],
+        "eating_target": 3022.9,
+        "total_calories_intake": 2991.0,
+        "workout_calories": 186.9,
+        "net_calories": 2804.1,
+        "target_calories": 2836,
+        "calorie_error": -31.9,
+        "calorie_error_pct": 1.12,
+        "total_protein_g": 137.1,
+        "total_carb_g": 314.9,
+        "total_fat_g": 131.3,
+        "total_fiber_g": 34.9
+      },
+      "6": {
+        "breakfast": [
+          {
+            "food_id": 73,
+            "ten_mon": "bún lòng xào nghệ",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng, trưa hoặc tối",
+            "grams": 410,
+            "calories": 779.0,
+            "protein_g": 36.9,
+            "carbs_g": 82.0,
+            "fat_g": 32.8,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 81,
+            "ten_mon": "sữa hạt",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 320,
+            "calories": 208.0,
+            "protein_g": 6.4,
+            "carbs_g": 16.0,
+            "fat_g": 12.8,
+            "fiber_g": 3.2
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 11,
+            "ten_mon": "heo quay",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 200,
+            "calories": 840.0,
+            "protein_g": 34.0,
+            "carbs_g": 2.0,
+            "fat_g": 74.0,
+            "fiber_g": 0.0
+          },
+          {
+            "food_id": 121,
+            "ten_mon": "salad trứng",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 216.0,
+            "protein_g": 12.6,
+            "carbs_g": 9.0,
+            "fat_g": 14.4,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 128,
+            "ten_mon": "nho",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 110.4,
+            "protein_g": 1.1,
+            "carbs_g": 28.8,
+            "fat_g": 0.3,
+            "fiber_g": 1.4
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 72,
+            "ten_mon": "bún đậu mắm tôm",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 330,
+            "calories": 759.0,
+            "protein_g": 36.3,
+            "carbs_g": 66.0,
+            "fat_g": 39.6,
+            "fiber_g": 6.6
+          },
+          {
+            "food_id": 91,
+            "ten_mon": "nấm đùi gà xào rau củ",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 153.0,
+            "protein_g": 5.4,
+            "carbs_g": 18.0,
+            "fat_g": 7.2,
+            "fiber_g": 4.5
+          },
+          {
+            "food_id": 127,
+            "ten_mon": "hạt điều",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 45,
+            "calories": 248.8,
+            "protein_g": 8.1,
+            "carbs_g": 13.5,
+            "fat_g": 19.8,
+            "fiber_g": 1.5
+          }
+        ],
+        "eating_target": 3357.8,
+        "total_calories_intake": 3314.2,
+        "workout_calories": 521.8,
+        "net_calories": 2792.4,
+        "target_calories": 2836,
+        "calorie_error": -43.6,
+        "calorie_error_pct": 1.54,
+        "total_protein_g": 140.8,
+        "total_carb_g": 235.3,
+        "total_fat_g": 200.9,
+        "total_fiber_g": 24.4
+      },
+      "7": {
+        "breakfast": [
+          {
+            "food_id": 28,
+            "ten_mon": "xôi mặn",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Sáng",
+            "grams": 270,
+            "calories": 702.0,
+            "protein_g": 21.6,
+            "carbs_g": 91.8,
+            "fat_g": 27.0,
+            "fiber_g": 3.5
+          },
+          {
+            "food_id": 80,
+            "ten_mon": "sữa bò",
+            "loai_do_an": "Nước uống",
+            "phu_hop_bua": "Sáng",
+            "grams": 320,
+            "calories": 192.0,
+            "protein_g": 10.2,
+            "carbs_g": 15.4,
+            "fat_g": 10.6,
+            "fiber_g": 0.0
+          }
+        ],
+        "lunch": [
+          {
+            "food_id": 9,
+            "ten_mon": "bánh xèo",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 325,
+            "calories": 747.5,
+            "protein_g": 22.8,
+            "carbs_g": 71.5,
+            "fat_g": 39.0,
+            "fiber_g": 6.5
+          },
+          {
+            "food_id": 113,
+            "ten_mon": "canh chua cùng với cơm",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 68.4,
+            "protein_g": 2.7,
+            "carbs_g": 12.6,
+            "fat_g": 0.9,
+            "fiber_g": 2.7
+          },
+          {
+            "food_id": 126,
+            "ten_mon": "phô mai cheddar",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 55,
+            "calories": 221.7,
+            "protein_g": 13.8,
+            "carbs_g": 0.7,
+            "fat_g": 18.1,
+            "fiber_g": 0.0
+          }
+        ],
+        "dinner": [
+          {
+            "food_id": 25,
+            "ten_mon": "cơm rang dưa bò",
+            "loai_do_an": "Món chính",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 350,
+            "calories": 665.0,
+            "protein_g": 26.2,
+            "carbs_g": 91.0,
+            "fat_g": 21.0,
+            "fiber_g": 4.2
+          },
+          {
+            "food_id": 122,
+            "ten_mon": "salad trộn cà chua",
+            "loai_do_an": "Món rau",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 180,
+            "calories": 81.0,
+            "protein_g": 2.2,
+            "carbs_g": 10.8,
+            "fat_g": 3.6,
+            "fiber_g": 3.2
+          },
+          {
+            "food_id": 108,
+            "ten_mon": "ổi",
+            "loai_do_an": "Món tráng miệng",
+            "phu_hop_bua": "Trưa hoặc tối",
+            "grams": 160,
+            "calories": 108.8,
+            "protein_g": 4.2,
+            "carbs_g": 22.4,
+            "fat_g": 1.6,
+            "fiber_g": 8.6
+          }
+        ],
+        "eating_target": 2836,
+        "total_calories_intake": 2786.4,
+        "workout_calories": 0,
+        "net_calories": 2786.4,
+        "target_calories": 2836,
+        "calorie_error": -49.6,
+        "calorie_error_pct": 1.75,
+        "total_protein_g": 103.7,
+        "total_carb_g": 316.2,
+        "total_fat_g": 121.8,
+        "total_fiber_g": 28.7
+      }
+    },
+    "weekly_summary": {
+      "avg_intake": 2990,
+      "avg_net": 2796,
+      "avg_workout_cal": 194,
+      "avg_error_pct": 1.41,
+      "target_calories": 2836
+    },
+    "explanation": "📊 BMI 23.5 (Bình thường).\n🔥 BMR 1643.8 | TDEE 2835.6 | Target 2836 kcal (duy trì).\n🥗 Macro: P 115.2g | C 416.5g | F 78.8g.\n🏋️ 5 buổi tập/tuần, trung bình đốt 272 kcal/buổi.\n🍱 Ngày tập ăn ~3069 kcal | Ngày nghỉ ăn ~2792 kcal.\n   → Net calo (ăn − tập) ≈ target 2836 kcal cả 7 ngày.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc HLV chuyên môn."
+  }
+}

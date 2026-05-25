@@ -1,0 +1,84 @@
+@startuml
+hide circle
+skinparam linetype ortho
+entity "User" as User {
+  * _id : ObjectId
+  --
+  * clerkId : string
+  * name : string
+  * email : string
+  height : number
+  age : number
+  gender : string
+  fitnessLevel : string
+  activityLevel : string
+  goal : string
+}
+
+entity "SavedAIPlan" as SavedAIPlan {
+  * _id : ObjectId
+  --
+  * userId : string
+  * planData : Mixed
+  createdAt : Date
+  updatedAt : Date
+}
+
+entity "Exercise" as Exercise {
+  * _id : ObjectId
+  --
+  * exercise_id : string
+  name : string
+  name_vi : string
+  location : string[]
+  muscle_group : string
+  equipment : string
+  difficulty : string
+  calories_burn_per_min : number
+}
+
+entity "Food" as Food {
+  * _id : ObjectId
+  --
+  * name : string
+  category : string
+  calories_100g : number
+  protein_100g : number
+  carb_100g : number
+  fat_100g : number
+  fiber_100g : number
+}
+
+entity "UserSchedule" as UserSchedule {
+  * _id : ObjectId
+  --
+  * userId : string
+  * weekStart : Date
+  days[] : ScheduleDay
+}
+
+entity "Progress" as Progress {
+  * _id : ObjectId
+  --
+  * userId : string
+  * date : Date
+  weight : number
+  caloriesEaten : number
+  caloriesBurned : number
+}
+
+entity "DayCompletion" as DayCompletion {
+  * _id : ObjectId
+  --
+  * userId : string
+  * date : string
+  completedExerciseIds : string[]
+}
+
+User ||--o{ SavedAIPlan : saves
+User ||--o{ UserSchedule : owns
+User ||--o{ Progress : tracks
+User ||--o{ DayCompletion : completes
+UserSchedule }o--o{ Exercise : references
+UserSchedule }o--o{ Food : references
+@enduml

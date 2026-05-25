@@ -1,0 +1,20 @@
+flowchart TD
+  Start([Start])
+  S1["Mở My Plan screen"]
+  Start --> S1
+  S2["Hiển thị chỉ số sức khỏe và thống kê tuần"]
+  S1 --> S2
+  S3["Chọn tab Workout hoặc Meal"]
+  S2 --> S3
+  S4["Mở editor khẩu phần món ăn"]
+  S3 --> S4
+  S5["Nhập số gram mới"]
+  S4 --> S5
+  S6["Kiểm tra giá trị hợp lệ"]
+  S5 --> S6
+  S7["Tính lại calories và macro"]
+  S6 --> S7
+  S8["Cập nhật state cục bộ"]
+  S7 --> S8
+  End([End])
+  S8 --> End

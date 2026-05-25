@@ -1,0 +1,17 @@
+@startuml
+title Activity Diagram - UC05 Tra cứu thư viện bài tập và món ăn
+start
+:Mở Library / Exercises / Foods;
+:Nhập keyword hoặc chọn filter;
+:Gửi request đến Backend API;
+:Backend tạo MongoDB filter;
+:MongoDB trả về kết quả;
+if (Có kết quả?) then (Có)
+else (Không)
+:Hiển thị empty state;
+stop
+endif
+:Hiển thị danh sách dạng card;
+:Mở detail sheet của item;
+stop
+@enduml

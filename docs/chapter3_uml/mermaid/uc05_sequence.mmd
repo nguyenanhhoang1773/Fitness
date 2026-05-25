@@ -1,0 +1,9 @@
+sequenceDiagram
+  User->>MobileApp: Apply filters/search
+  MobileApp->>BackendAPI: GET /api/exercises or /api/foods
+  BackendAPI->>MongoDB: Query with filters and pagination
+  MongoDB->>BackendAPI: Return matching documents
+  BackendAPI->>MobileApp: Return items and total
+  MobileApp->>User: Render cards
+  User->>MobileApp: Tap item
+  MobileApp->>User: Show detail sheet

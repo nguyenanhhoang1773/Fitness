@@ -1,0 +1,73 @@
+erDiagram
+  USER ||--o{ SAVED_AI_PLAN : saves
+  USER ||--o{ USER_SCHEDULE : owns
+  USER ||--o{ PROGRESS : tracks
+  USER ||--o{ DAY_COMPLETION : completes
+  USER_SCHEDULE }o--o{ EXERCISE : references
+  USER_SCHEDULE }o--o{ FOOD : references
+
+  USER {
+    string _id
+    string clerkId
+    string name
+    string email
+    number height
+    number age
+    string gender
+    string fitnessLevel
+    string activityLevel
+    string goal
+  }
+
+  SAVED_AI_PLAN {
+    string _id
+    string userId
+    mixed planData
+    date createdAt
+    date updatedAt
+  }
+
+  EXERCISE {
+    string _id
+    string exercise_id
+    string name
+    string name_vi
+    string muscle_group
+    string equipment
+    string difficulty
+    number calories_burn_per_min
+  }
+
+  FOOD {
+    string _id
+    string name
+    string category
+    number calories_100g
+    number protein_100g
+    number carb_100g
+    number fat_100g
+    number fiber_100g
+  }
+
+  USER_SCHEDULE {
+    string _id
+    string userId
+    date weekStart
+    array days
+  }
+
+  PROGRESS {
+    string _id
+    string userId
+    date date
+    number weight
+    number caloriesEaten
+    number caloriesBurned
+  }
+
+  DAY_COMPLETION {
+    string _id
+    string userId
+    string date
+    array completedExerciseIds
+  }

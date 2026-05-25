@@ -1,0 +1,18 @@
+flowchart TD
+  Start([Start])
+  S1["Mở Library / Exercises / Foods"]
+  Start --> S1
+  S2["Nhập keyword hoặc chọn filter"]
+  S1 --> S2
+  S3["Gửi request đến Backend API"]
+  S2 --> S3
+  S4["Backend tạo MongoDB filter"]
+  S3 --> S4
+  S5["MongoDB trả về kết quả"]
+  S4 --> S5
+  S6["Hiển thị danh sách dạng card"]
+  S5 --> S6
+  S7["Mở detail sheet của item"]
+  S6 --> S7
+  End([End])
+  S7 --> End

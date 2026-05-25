@@ -1,0 +1,18 @@
+@startuml
+title Activity Diagram - UC04 Xem kế hoạch tuần và chỉnh khẩu phần món ăn
+start
+:Mở My Plan screen;
+:Hiển thị chỉ số sức khỏe và thống kê tuần;
+:Chọn tab Workout hoặc Meal;
+:Mở editor khẩu phần món ăn;
+:Nhập số gram mới;
+:Kiểm tra giá trị hợp lệ;
+if (Serving hợp lệ?) then (Có)
+else (Không)
+:Đóng editor hoặc bỏ qua thay đổi;
+stop
+endif
+:Tính lại calories và macro;
+:Cập nhật state cục bộ;
+stop
+@enduml

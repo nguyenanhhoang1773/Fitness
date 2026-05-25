@@ -1,0 +1,20 @@
+flowchart TD
+  Start([Start])
+  S1["Mở Home screen"]
+  Start --> S1
+  S2["Tải latest AI plan nếu cần"]
+  S1 --> S2
+  S3["Chọn ngày trong tuần"]
+  S2 --> S3
+  S4["Hiển thị bài tập và thực đơn"]
+  S3 --> S4
+  S5["Tick hoàn thành bài tập"]
+  S4 --> S5
+  S6["Lưu completedExerciseIds theo ngày"]
+  S5 --> S6
+  S7["Kiểm tra đã hoàn thành tất cả bài tập"]
+  S6 --> S7
+  S8["Hiển thị modal chúc mừng nếu hoàn thành"]
+  S7 --> S8
+  End([End])
+  S8 --> End

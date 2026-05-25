@@ -1,0 +1,17 @@
+@startuml
+title Activity Diagram - UC01 Đăng ký / Đăng nhập
+start
+:Mở FitnessApp;
+:Chọn đăng nhập / đăng ký;
+:Nhập thông tin xác thực;
+:Clerk xác thực thông tin;
+if (Thông tin hợp lệ?) then (Có)
+else (Không)
+:Hiển thị lỗi xác thực;
+stop
+endif
+:Ứng dụng nhận session token;
+:Backend giải mã JWT và lấy userId;
+:Điều hướng vào màn hình chính;
+stop
+@enduml

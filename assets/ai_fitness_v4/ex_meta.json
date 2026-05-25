@@ -1,0 +1,1502 @@
+{
+  "Hít đất": {
+    "id": "EX0001",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Hít đất nghiêng (tay cao)": {
+    "id": "EX0002",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 5.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Hít đất quỳ gối": {
+    "id": "EX0003",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực bằng máy": {
+    "id": "EX0004",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 5.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực tạ đơn nằm": {
+    "id": "EX0005",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực tạ đòn": {
+    "id": "EX0006",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "barbell",
+    "kcal_min": 6.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực tạ đơn nghiêng": {
+    "id": "EX0007",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Bay ngực bằng cáp": {
+    "id": "EX0008",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "cable",
+    "kcal_min": 4.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Bay ngực bằng máy Pec Deck": {
+    "id": "EX0009",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà xuống (Lat Pulldown)": {
+    "id": "EX0010",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 5.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo cáp ngồi": {
+    "id": "EX0011",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 5.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo tạ đơn": {
+    "id": "EX0012",
+    "muscle": "back",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo tạ đòn": {
+    "id": "EX0013",
+    "muscle": "back",
+    "diff": "intermediate",
+    "equipment": "barbell",
+    "kcal_min": 6.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà hỗ trợ": {
+    "id": "EX0014",
+    "muscle": "back",
+    "diff": "intermediate",
+    "equipment": "machine",
+    "kcal_min": 6.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà đơn": {
+    "id": "EX0015",
+    "muscle": "back",
+    "diff": "advanced",
+    "equipment": "bodyweight",
+    "kcal_min": 8.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo cáp về phía mặt": {
+    "id": "EX0016",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 4.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép vai bằng máy": {
+    "id": "EX0017",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Ép vai tạ đơn": {
+    "id": "EX0018",
+    "muscle": "shoulders",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Ép vai Arnold": {
+    "id": "EX0019",
+    "muscle": "shoulders",
+    "diff": "advanced",
+    "equipment": "dumbbell",
+    "kcal_min": 6.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Nâng cánh tay sang ngang": {
+    "id": "EX0020",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Bay cơ delta sau": {
+    "id": "EX0021",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Cuộn tạ cơ nhị đầu": {
+    "id": "EX0022",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Cuộn tạ kiểu búa": {
+    "id": "EX0023",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Cuộn cáp cơ nhị đầu": {
+    "id": "EX0024",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Đẩy cáp cơ tam đầu": {
+    "id": "EX0025",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Duỗi tạ trên đầu (cơ tam đầu)": {
+    "id": "EX0026",
+    "muscle": "arms",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 4.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Squat (ngồi xuống đứng lên)": {
+    "id": "EX0027",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Goblet Squat (squat ôm tạ)": {
+    "id": "EX0028",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 6.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Squat tạ đòn": {
+    "id": "EX0029",
+    "muscle": "legs",
+    "diff": "intermediate",
+    "equipment": "barbell",
+    "kcal_min": 7.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Ép chân bằng máy": {
+    "id": "EX0030",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 5.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Bước dài (Lunge)": {
+    "id": "EX0031",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Bước dài lùi": {
+    "id": "EX0032",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.4,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Squat chân trước (Bulgaria)": {
+    "id": "EX0033",
+    "muscle": "legs",
+    "diff": "advanced",
+    "equipment": "dumbbell",
+    "kcal_min": 7.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Duỗi chân bằng máy": {
+    "id": "EX0034",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Co chân bằng máy": {
+    "id": "EX0035",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Nâng gót chân (bắp chân)": {
+    "id": "EX0036",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Kéo tạ đứng (Deadlift)": {
+    "id": "EX0037",
+    "muscle": "full_body",
+    "diff": "advanced",
+    "equipment": "barbell",
+    "kcal_min": 7.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Deadlift kiểu Romania": {
+    "id": "EX0038",
+    "muscle": "glutes",
+    "diff": "intermediate",
+    "equipment": "barbell",
+    "kcal_min": 6.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Deadlift Romania tạ đơn": {
+    "id": "EX0039",
+    "muscle": "glutes",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Đẩy hông (Hip Thrust)": {
+    "id": "EX0040",
+    "muscle": "glutes",
+    "diff": "intermediate",
+    "equipment": "barbell",
+    "kcal_min": 5.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Cầu mông (Glute Bridge)": {
+    "id": "EX0041",
+    "muscle": "glutes",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Đá chân bằng cáp": {
+    "id": "EX0042",
+    "muscle": "glutes",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Plank (chống tấm)": {
+    "id": "EX0043",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Plank nghiêng": {
+    "id": "EX0044",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.4,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Bài tập Dead Bug": {
+    "id": "EX0045",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Bài tập Bird Dog": {
+    "id": "EX0046",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 2.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Gập bụng Crunch": {
+    "id": "EX0047",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Nâng chân thẳng": {
+    "id": "EX0048",
+    "muscle": "core",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 4.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Leo núi tại chỗ": {
+    "id": "EX0049",
+    "muscle": "core",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 8.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Xoay người kiểu Nga": {
+    "id": "EX0050",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Nhảy dang tay chân (Jumping Jack)": {
+    "id": "EX0051",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 8.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Đi bộ tại chỗ dang chân": {
+    "id": "EX0052",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 5.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Chạy nâng cao gối": {
+    "id": "EX0053",
+    "muscle": "cardio",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 9.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Burpee": {
+    "id": "EX0054",
+    "muscle": "full_body",
+    "diff": "advanced",
+    "equipment": "bodyweight",
+    "kcal_min": 10.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Squat Thrust": {
+    "id": "EX0055",
+    "muscle": "full_body",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 8.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Đi bộ trên máy chạy": {
+    "id": "EX0056",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "cardio_machine",
+    "kcal_min": 4.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Đi bộ dốc": {
+    "id": "EX0057",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "cardio_machine",
+    "kcal_min": 6.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Chạy bộ": {
+    "id": "EX0058",
+    "muscle": "cardio",
+    "diff": "intermediate",
+    "equipment": "none",
+    "kcal_min": 10.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Đạp xe": {
+    "id": "EX0059",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "cardio_machine",
+    "kcal_min": 6.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Máy tập Elliptical": {
+    "id": "EX0060",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "cardio_machine",
+    "kcal_min": 6.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Máy chèo thuyền": {
+    "id": "EX0061",
+    "muscle": "full_body",
+    "diff": "intermediate",
+    "equipment": "cardio_machine",
+    "kcal_min": 8.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Nhảy dây": {
+    "id": "EX0062",
+    "muscle": "cardio",
+    "diff": "intermediate",
+    "equipment": "none",
+    "kcal_min": 11.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Bước lên bục": {
+    "id": "EX0063",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Bước lên hộp tập": {
+    "id": "EX0064",
+    "muscle": "legs",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 6.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Dây chiến đấu (Battle Rope)": {
+    "id": "EX0065",
+    "muscle": "full_body",
+    "diff": "intermediate",
+    "equipment": "none",
+    "kcal_min": 9.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Xoay tạ bầu (Kettlebell Swing)": {
+    "id": "EX0066",
+    "muscle": "full_body",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 9.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Ngồi tường (Wall Sit)": {
+    "id": "EX0067",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Chuỗi động tác linh hoạt": {
+    "id": "EX0068",
+    "muscle": "mobility",
+    "diff": "beginner",
+    "equipment": "none",
+    "kcal_min": 2.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Giãn cơ": {
+    "id": "EX0069",
+    "muscle": "mobility",
+    "diff": "beginner",
+    "equipment": "none",
+    "kcal_min": 2.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chuỗi động tác Yoga": {
+    "id": "EX0070",
+    "muscle": "mobility",
+    "diff": "beginner",
+    "equipment": "none",
+    "kcal_min": 3.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Lăn con lăn bọt": {
+    "id": "EX0071",
+    "muscle": "mobility",
+    "diff": "beginner",
+    "equipment": "none",
+    "kcal_min": 1.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo dãn dây đàn hồi": {
+    "id": "EX0072",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "resistance_band",
+    "kcal_min": 3.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo bằng dây kháng lực": {
+    "id": "EX0073",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "resistance_band",
+    "kcal_min": 4.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Squat bằng dây kháng lực": {
+    "id": "EX0074",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "resistance_band",
+    "kcal_min": 5.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Ép ngực bằng dây kháng lực": {
+    "id": "EX0075",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "resistance_band",
+    "kcal_min": 4.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Pallof Press": {
+    "id": "EX0076",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Hít đất (nhịp chậm)": {
+    "id": "EX0077",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Hít đất nghiêng (nhịp chậm)": {
+    "id": "EX0078",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 5.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Hít đất quỳ gối (nhịp chậm)": {
+    "id": "EX0079",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.6,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực máy (nhịp chậm)": {
+    "id": "EX0080",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực tạ đơn nằm (nhịp chậm)": {
+    "id": "EX0081",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép ngực tạ đơn nghiêng (nhịp chậm)": {
+    "id": "EX0082",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.3,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Bay ngực cáp (nhịp chậm)": {
+    "id": "EX0083",
+    "muscle": "chest",
+    "diff": "intermediate",
+    "equipment": "cable",
+    "kcal_min": 4.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Bay ngực Pec Deck (nhịp chậm)": {
+    "id": "EX0084",
+    "muscle": "chest",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.0,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà xuống (nhịp chậm)": {
+    "id": "EX0085",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo cáp ngồi (nhịp chậm)": {
+    "id": "EX0086",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 4.9,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Chèo tạ đơn (nhịp chậm)": {
+    "id": "EX0087",
+    "muscle": "back",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà hỗ trợ (nhịp chậm)": {
+    "id": "EX0088",
+    "muscle": "back",
+    "diff": "intermediate",
+    "equipment": "machine",
+    "kcal_min": 6.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo xà đơn (nhịp chậm)": {
+    "id": "EX0089",
+    "muscle": "back",
+    "diff": "advanced",
+    "equipment": "bodyweight",
+    "kcal_min": 7.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Kéo cáp mặt (nhịp chậm)": {
+    "id": "EX0090",
+    "muscle": "back",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      10
+    ]
+  },
+  "Ép vai máy (nhịp chậm)": {
+    "id": "EX0091",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 4.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Ép vai tạ đơn (nhịp chậm)": {
+    "id": "EX0092",
+    "muscle": "shoulders",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Ép vai Arnold (nhịp chậm)": {
+    "id": "EX0093",
+    "muscle": "shoulders",
+    "diff": "advanced",
+    "equipment": "dumbbell",
+    "kcal_min": 5.7,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Nâng cánh tay ngang (nhịp chậm)": {
+    "id": "EX0094",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Bay cơ delta sau (nhịp chậm)": {
+    "id": "EX0095",
+    "muscle": "shoulders",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Cuộn tạ nhị đầu (nhịp chậm)": {
+    "id": "EX0096",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.3,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Cuộn tạ búa (nhịp chậm)": {
+    "id": "EX0097",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Cuộn cáp nhị đầu (nhịp chậm)": {
+    "id": "EX0098",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.4,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Đẩy cáp tam đầu (nhịp chậm)": {
+    "id": "EX0099",
+    "muscle": "arms",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Duỗi tạ tam đầu trên đầu (nhịp chậm)": {
+    "id": "EX0100",
+    "muscle": "arms",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 3.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      4,
+      8
+    ]
+  },
+  "Squat (nhịp chậm)": {
+    "id": "EX0101",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 5.7,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Goblet Squat (nhịp chậm)": {
+    "id": "EX0102",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "dumbbell",
+    "kcal_min": 6.2,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Ép chân máy (nhịp chậm)": {
+    "id": "EX0103",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 5.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Bước dài (nhịp chậm)": {
+    "id": "EX0104",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Bước dài lùi (nhịp chậm)": {
+    "id": "EX0105",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 6.1,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Squat Bulgaria (nhịp chậm)": {
+    "id": "EX0106",
+    "muscle": "legs",
+    "diff": "advanced",
+    "equipment": "dumbbell",
+    "kcal_min": 6.8,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Duỗi chân máy (nhịp chậm)": {
+    "id": "EX0107",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Co chân máy (nhịp chậm)": {
+    "id": "EX0108",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Nâng gót chân (nhịp chậm)": {
+    "id": "EX0109",
+    "muscle": "legs",
+    "diff": "beginner",
+    "equipment": "machine",
+    "kcal_min": 3.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      6,
+      12
+    ]
+  },
+  "Deadlift Romania tạ đơn (nhịp chậm)": {
+    "id": "EX0110",
+    "muscle": "glutes",
+    "diff": "intermediate",
+    "equipment": "dumbbell",
+    "kcal_min": 5.5,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Cầu mông (nhịp chậm)": {
+    "id": "EX0111",
+    "muscle": "glutes",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Đá chân cáp (nhịp chậm)": {
+    "id": "EX0112",
+    "muscle": "glutes",
+    "diff": "beginner",
+    "equipment": "cable",
+    "kcal_min": 3.6,
+    "location": "Phòng tập",
+    "dur_range": [
+      5,
+      8
+    ]
+  },
+  "Plank (nhịp chậm)": {
+    "id": "EX0113",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.3,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Plank nghiêng (nhịp chậm)": {
+    "id": "EX0114",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.2,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Dead Bug (nhịp chậm)": {
+    "id": "EX0115",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 2.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Bird Dog (nhịp chậm)": {
+    "id": "EX0116",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 2.7,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Gập bụng (nhịp chậm)": {
+    "id": "EX0117",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 3.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Nâng chân (nhịp chậm)": {
+    "id": "EX0118",
+    "muscle": "core",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 4.3,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Leo núi tại chỗ (nhịp chậm)": {
+    "id": "EX0119",
+    "muscle": "core",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 7.6,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Xoay người Nga (nhịp chậm)": {
+    "id": "EX0120",
+    "muscle": "core",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.0,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      3,
+      7
+    ]
+  },
+  "Nhảy dang chân tay (nhịp chậm)": {
+    "id": "EX0121",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 7.6,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Đi bộ dang chân (nhịp chậm)": {
+    "id": "EX0122",
+    "muscle": "cardio",
+    "diff": "beginner",
+    "equipment": "bodyweight",
+    "kcal_min": 4.8,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Nâng cao gối (nhịp chậm)": {
+    "id": "EX0123",
+    "muscle": "cardio",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 8.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      12,
+      22
+    ]
+  },
+  "Burpee (nhịp chậm)": {
+    "id": "EX0124",
+    "muscle": "full_body",
+    "diff": "advanced",
+    "equipment": "bodyweight",
+    "kcal_min": 9.5,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  },
+  "Squat Thrust (nhịp chậm)": {
+    "id": "EX0125",
+    "muscle": "full_body",
+    "diff": "intermediate",
+    "equipment": "bodyweight",
+    "kcal_min": 8.1,
+    "location": "Ở nhà, Phòng tập",
+    "dur_range": [
+      8,
+      15
+    ]
+  }
+}

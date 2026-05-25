@@ -1,0 +1,10 @@
+sequenceDiagram
+  User->>MobileApp: Open My Plan
+  MobileApp->>BackendAPI: GET /api/ai-plan/latest if needed
+  BackendAPI->>MongoDB: Retrieve SavedAIPlan
+  MongoDB->>BackendAPI: Return planData
+  BackendAPI->>MobileApp: Return plan
+  User->>MobileApp: Edit food serving
+  MobileApp->>ZustandStore: Update AIPlan state
+  MobileApp->>MobileApp: Recalculate nutrition by ratio
+  MobileApp->>User: Show updated meal

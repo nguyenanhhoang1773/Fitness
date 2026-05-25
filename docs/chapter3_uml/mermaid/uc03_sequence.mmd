@@ -1,0 +1,11 @@
+sequenceDiagram
+  User->>MobileApp: Open Home screen
+  MobileApp->>BackendAPI: GET /api/ai-plan/latest if needed
+  BackendAPI->>MongoDB: Find SavedAIPlan
+  MongoDB->>BackendAPI: Return plan
+  BackendAPI->>MobileApp: Return planData
+  User->>MobileApp: Select day and complete exercise
+  MobileApp->>BackendAPI: POST /api/completions
+  BackendAPI->>MongoDB: Upsert DayCompletion
+  BackendAPI->>MobileApp: Return success
+  MobileApp->>User: Update UI

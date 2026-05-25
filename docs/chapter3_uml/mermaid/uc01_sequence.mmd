@@ -1,0 +1,8 @@
+sequenceDiagram
+  User->>MobileApp: Mở app và nhập thông tin đăng nhập
+  MobileApp->>Clerk: Authenticate
+  Clerk->>MobileApp: Return session token
+  MobileApp->>BackendAPI: Request protected data with JWT
+  BackendAPI->>BackendAPI: Decode JWT and extract sub
+  BackendAPI->>MobileApp: Return user data
+  MobileApp->>User: Show main tabs

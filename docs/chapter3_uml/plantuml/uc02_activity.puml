@@ -1,0 +1,19 @@
+@startuml
+title Activity Diagram - UC02 Tạo kế hoạch tập luyện và thực đơn bằng AI
+start
+:Mở modal tạo kế hoạch AI;
+:Nhập thông tin cá nhân và mục tiêu;
+:Gửi request đến FastAPI Plan Service;
+:Validate input;
+if (Dữ liệu hợp lệ?) then (Có)
+else (Không)
+:Trả lỗi validation;
+stop
+endif
+:Tính BMI, BMR, TDEE, target calories, macro;
+:Sinh workout plan và meal plan;
+:Map response thành AIPlan;
+:Lưu kế hoạch qua Backend API;
+:Hiển thị kế hoạch;
+stop
+@enduml

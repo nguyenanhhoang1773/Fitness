@@ -1,0 +1,3271 @@
+{
+  "User 1 - Nam giảm mỡ, tập ở phòng tập": {
+    "user_input": {
+      "age": 22,
+      "gender": "male",
+      "height_cm": 170,
+      "weight_kg": 75,
+      "activity_level": "moderate",
+      "workout_days_per_week": 4,
+      "goal": "fat_loss",
+      "training_level": "beginner",
+      "workout_location": "phòng tập",
+      "favorite_exercises": [
+        "push up",
+        "squat",
+        "plank"
+      ],
+      "disliked_exercises": [],
+      "favorite_ingredients": [
+        "ức gà",
+        "trứng",
+        "khoai lang",
+        "bông cải xanh"
+      ],
+      "disliked_foods": []
+    },
+    "health_metrics": {
+      "bmi": 25.95,
+      "bmi_status": "overweight",
+      "bmr": 1707.5,
+      "tdee": 2646.62,
+      "target_calories": 2246.62,
+      "macro": {
+        "protein_g": 150.0,
+        "carb_g": 271.2,
+        "fat_g": 62.4
+      }
+    },
+    "workout_prediction": {
+      "plan_type": "fat_loss_cardio_strength",
+      "confidence": 0.86,
+      "top_3": [
+        {
+          "plan_type": "fat_loss_cardio_strength",
+          "probability": 0.86
+        },
+        {
+          "plan_type": "full_body",
+          "probability": 0.07
+        },
+        {
+          "plan_type": "upper_lower",
+          "probability": 0.03
+        }
+      ]
+    },
+    "workout_plan": {
+      "plan_type": "fat_loss_cardio_strength",
+      "prediction": {
+        "plan_type": "fat_loss_cardio_strength",
+        "confidence": 0.86,
+        "top_3": [
+          {
+            "plan_type": "fat_loss_cardio_strength",
+            "probability": 0.86
+          },
+          {
+            "plan_type": "full_body",
+            "probability": 0.07
+          },
+          {
+            "plan_type": "upper_lower",
+            "probability": 0.03
+          }
+        ]
+      },
+      "workout_days_per_week": 4,
+      "workout_location": "phòng tập",
+      "weekly_schedule": [
+        {
+          "day": "Day 1",
+          "focus": "Strength toàn thân",
+          "estimated_duration_min": 24,
+          "estimated_calories_burn": 82,
+          "exercises": [
+            {
+              "exercise_name": "Hít đất (nhịp chậm)",
+              "exercise_name_en": "push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Hít đất nghiêng (nhịp chậm)",
+              "exercise_name_en": "incline push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Squat (nhịp chậm)",
+              "exercise_name_en": "squat tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Goblet Squat (nhịp chậm)",
+              "exercise_name_en": "goblet squat tempo",
+              "muscle_group": "legs",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Hít đất nghiêng (tay cao)",
+              "exercise_name_en": "incline push up",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            }
+          ]
+        },
+        {
+          "day": "Day 2",
+          "focus": "Rest",
+          "estimated_duration_min": 12,
+          "estimated_calories_burn": 40,
+          "exercises": [
+            {
+              "exercise_name": "Nghỉ / Vận động nhẹ (Mobility)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "Tập kéo giãn nhẹ 10-15 phút (mobility flow, mở hông)."
+            }
+          ]
+        },
+        {
+          "day": "Day 3",
+          "focus": "Cardio + Core",
+          "estimated_duration_min": 44,
+          "estimated_calories_burn": 166,
+          "exercises": [
+            {
+              "exercise_name": "Plank (nhịp chậm)",
+              "exercise_name_en": "plank tempo",
+              "muscle_group": "core",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Plank nghiêng",
+              "exercise_name_en": "side plank",
+              "muscle_group": "core",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Đi bộ tại chỗ dang chân",
+              "exercise_name_en": "marching jack",
+              "muscle_group": "cardio",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Đi bộ dang chân (nhịp chậm)",
+              "exercise_name_en": "marching jack tempo",
+              "muscle_group": "cardio",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            }
+          ]
+        },
+        {
+          "day": "Day 4",
+          "focus": "Rest",
+          "estimated_duration_min": 15,
+          "estimated_calories_burn": 50,
+          "exercises": [
+            {
+              "exercise_name": "Giãn cơ (Stretching)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "15 phút giãn cơ toàn thân, tập trung lưng và chân."
+            }
+          ]
+        },
+        {
+          "day": "Day 5",
+          "focus": "Strength toàn thân",
+          "estimated_duration_min": 24,
+          "estimated_calories_burn": 80,
+          "exercises": [
+            {
+              "exercise_name": "Hít đất quỳ gối (nhịp chậm)",
+              "exercise_name_en": "knee push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Hít đất quỳ gối",
+              "exercise_name_en": "knee push up",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Goblet Squat (squat ôm tạ)",
+              "exercise_name_en": "goblet squat",
+              "muscle_group": "legs",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Squat (ngồi xuống đứng lên)",
+              "exercise_name_en": "squat",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Hít đất (nhịp chậm)",
+              "exercise_name_en": "push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            }
+          ]
+        },
+        {
+          "day": "Day 6",
+          "focus": "Cardio + Core",
+          "estimated_duration_min": 44,
+          "estimated_calories_burn": 223,
+          "exercises": [
+            {
+              "exercise_name": "Plank (chống tấm)",
+              "exercise_name_en": "plank",
+              "muscle_group": "core",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Plank nghiêng (nhịp chậm)",
+              "exercise_name_en": "side plank tempo",
+              "muscle_group": "core",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_seconds": 50
+            },
+            {
+              "exercise_name": "Nhảy dang chân tay (nhịp chậm)",
+              "exercise_name_en": "jumping jack tempo",
+              "muscle_group": "cardio",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Đi bộ dốc",
+              "exercise_name_en": "incline walking",
+              "muscle_group": "cardio",
+              "exercise_location": "phòng tập",
+              "equipment": "cardio_machine",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            }
+          ]
+        },
+        {
+          "day": "Day 7",
+          "focus": "Rest",
+          "estimated_duration_min": 12,
+          "estimated_calories_burn": 40,
+          "exercises": [
+            {
+              "exercise_name": "Nghỉ / Vận động nhẹ (Mobility)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "Tập kéo giãn nhẹ 10-15 phút (mobility flow, mở hông)."
+            }
+          ]
+        }
+      ]
+    },
+    "meal_plan": {
+      "target_calories": 2246.62,
+      "macro_target": {
+        "protein_g": 150.0,
+        "carb_g": 271.2,
+        "fat_g": 62.4
+      },
+      "meal_structure": {
+        "breakfast": "1 món chính + 1 nước uống",
+        "lunch": "1 món chính + 1 món rau + 1 món tráng miệng",
+        "dinner": "1 món chính + 1 món rau + 1 món tráng miệng"
+      },
+      "weekly_meal_plan": [
+        {
+          "day": "Day 1",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "ức gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 310.0,
+                "calories": 511.5,
+                "protein_g": 96.1,
+                "carb_g": 0.0,
+                "fat_g": 11.2,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa hạt",
+                "food_category": "drink",
+                "serving_g": 260.0,
+                "calories": 169.0,
+                "protein_g": 5.2,
+                "carb_g": 13.0,
+                "fat_g": 10.4,
+                "fiber_g": 2.6
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cơm chiên trứng",
+                "food_category": "main_dish",
+                "serving_g": 290.0,
+                "calories": 536.5,
+                "protein_g": 17.4,
+                "carb_g": 78.3,
+                "fat_g": 17.4,
+                "fiber_g": 2.3
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 150.0,
+                "calories": 180.0,
+                "protein_g": 10.5,
+                "carb_g": 7.5,
+                "fat_g": 12.0,
+                "fiber_g": 2.2
+              },
+              {
+                "food_name": "ổi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 102.0,
+                "protein_g": 3.9,
+                "carb_g": 21.0,
+                "fat_g": 1.5,
+                "fiber_g": 8.1
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 260.0,
+                "calories": 403.0,
+                "protein_g": 33.8,
+                "carb_g": 2.9,
+                "fat_g": 28.6,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 110.0,
+                "calories": 132.0,
+                "protein_g": 7.7,
+                "carb_g": 5.5,
+                "fat_g": 8.8,
+                "fiber_g": 1.7
+              },
+              {
+                "food_name": "kiwi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 91.5,
+                "protein_g": 1.7,
+                "carb_g": 22.5,
+                "fat_g": 0.8,
+                "fiber_g": 4.5
+              }
+            ]
+          },
+          "total_calories": 2125.5,
+          "total_protein_g": 176.3,
+          "total_carb_g": 150.7,
+          "total_fat_g": 90.7,
+          "total_fiber_g": 21.4,
+          "calorie_difference": -121.1,
+          "calorie_diff_percent": 5.4,
+          "macro_score": 66.1
+        },
+        {
+          "day": "Day 2",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 330.0,
+                "calories": 511.5,
+                "protein_g": 42.9,
+                "carb_g": 3.6,
+                "fat_g": 36.3,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa bò",
+                "food_category": "drink",
+                "serving_g": 280.0,
+                "calories": 168.0,
+                "protein_g": 9.0,
+                "carb_g": 13.4,
+                "fat_g": 9.2,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 320.0,
+                "calories": 544.0,
+                "protein_g": 38.4,
+                "carb_g": 9.6,
+                "fat_g": 38.4,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "rau muống xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 220.0,
+                "calories": 176.0,
+                "protein_g": 5.5,
+                "carb_g": 15.4,
+                "fat_g": 9.9,
+                "fiber_g": 5.5
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 133.5,
+                "protein_g": 1.7,
+                "carb_g": 34.5,
+                "fat_g": 0.4,
+                "fiber_g": 3.9
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "ức gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 412.5,
+                "protein_g": 77.5,
+                "carb_g": 0.0,
+                "fat_g": 9.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 110.0,
+                "calories": 132.0,
+                "protein_g": 7.7,
+                "carb_g": 5.5,
+                "fat_g": 8.8,
+                "fiber_g": 1.7
+              },
+              {
+                "food_name": "chanh dây",
+                "food_category": "dessert",
+                "serving_g": 140.0,
+                "calories": 135.8,
+                "protein_g": 3.1,
+                "carb_g": 32.2,
+                "fat_g": 1.0,
+                "fiber_g": 14.6
+              }
+            ]
+          },
+          "total_calories": 2213.3,
+          "total_protein_g": 185.8,
+          "total_carb_g": 114.2,
+          "total_fat_g": 113.0,
+          "total_fiber_g": 25.7,
+          "calorie_difference": -33.3,
+          "calorie_diff_percent": 1.5,
+          "macro_score": 48.8
+        },
+        {
+          "day": "Day 3",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng vịt lộn",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 499.5,
+                "protein_g": 35.1,
+                "carb_g": 4.1,
+                "fat_g": 37.8,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 320.0,
+                "calories": 544.0,
+                "protein_g": 38.4,
+                "carb_g": 9.6,
+                "fat_g": 38.4,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "bánh canh",
+                "food_category": "vegetable",
+                "serving_g": 150.0,
+                "calories": 180.0,
+                "protein_g": 8.2,
+                "carb_g": 27.0,
+                "fat_g": 4.2,
+                "fiber_g": 1.0
+              },
+              {
+                "food_name": "bơ",
+                "food_category": "dessert",
+                "serving_g": 110.0,
+                "calories": 176.0,
+                "protein_g": 2.2,
+                "carb_g": 9.9,
+                "fat_g": 16.5,
+                "fiber_g": 7.7
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "ức gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 412.5,
+                "protein_g": 77.5,
+                "carb_g": 0.0,
+                "fat_g": 9.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "rau lang xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 180.0,
+                "calories": 135.0,
+                "protein_g": 4.3,
+                "carb_g": 12.6,
+                "fat_g": 7.2,
+                "fiber_g": 4.0
+              },
+              {
+                "food_name": "xoài",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 90.0,
+                "protein_g": 1.2,
+                "carb_g": 22.5,
+                "fat_g": 0.6,
+                "fiber_g": 2.4
+              }
+            ]
+          },
+          "total_calories": 2217.0,
+          "total_protein_g": 184.9,
+          "total_carb_g": 93.7,
+          "total_fat_g": 121.7,
+          "total_fiber_g": 15.1,
+          "calorie_difference": -29.6,
+          "calorie_diff_percent": 1.3,
+          "macro_score": 42.5
+        },
+        {
+          "day": "Day 4",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "bánh mì trứng",
+                "food_category": "main_dish",
+                "serving_g": 220.0,
+                "calories": 517.0,
+                "protein_g": 19.8,
+                "carb_g": 63.8,
+                "fat_g": 19.8,
+                "fiber_g": 3.1
+              },
+              {
+                "food_name": "sữa đậu",
+                "food_category": "drink",
+                "serving_g": 310.0,
+                "calories": 167.4,
+                "protein_g": 10.2,
+                "carb_g": 18.6,
+                "fat_g": 5.6,
+                "fiber_g": 1.9
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "khoai lang luộc",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 301.0,
+                "protein_g": 5.6,
+                "carb_g": 70.0,
+                "fat_g": 0.4,
+                "fiber_g": 10.5
+              },
+              {
+                "food_name": "canh rau ngót",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 7.5,
+                "carb_g": 10.0,
+                "fat_g": 2.0,
+                "fiber_g": 4.5
+              },
+              {
+                "food_name": "bưởi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 57.0,
+                "protein_g": 1.2,
+                "carb_g": 15.0,
+                "fat_g": 0.2,
+                "fiber_g": 2.4
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "bông cải xanh hấp",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 122.5,
+                "protein_g": 8.4,
+                "carb_g": 24.5,
+                "fat_g": 1.4,
+                "fiber_g": 10.5
+              },
+              {
+                "food_name": "rau cải xào",
+                "food_category": "vegetable",
+                "serving_g": 210.0,
+                "calories": 136.5,
+                "protein_g": 4.8,
+                "carb_g": 10.5,
+                "fat_g": 8.4,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "nho",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 103.5,
+                "protein_g": 1.0,
+                "carb_g": 27.0,
+                "fat_g": 0.3,
+                "fiber_g": 1.4
+              }
+            ]
+          },
+          "total_calories": 1492.4,
+          "total_protein_g": 58.5,
+          "total_carb_g": 239.4,
+          "total_fat_g": 38.1,
+          "total_fiber_g": 38.1,
+          "calorie_difference": -754.2,
+          "calorie_diff_percent": 33.6,
+          "macro_score": 60.4
+        },
+        {
+          "day": "Day 5",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 330.0,
+                "calories": 511.5,
+                "protein_g": 42.9,
+                "carb_g": 3.6,
+                "fat_g": 36.3,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa bắp",
+                "food_category": "drink",
+                "serving_g": 220.0,
+                "calories": 165.0,
+                "protein_g": 4.4,
+                "carb_g": 28.6,
+                "fat_g": 4.0,
+                "fiber_g": 2.2
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "bò xào hành tây",
+                "food_category": "main_dish",
+                "serving_g": 290.0,
+                "calories": 536.5,
+                "protein_g": 52.2,
+                "carb_g": 14.5,
+                "fat_g": 29.0,
+                "fiber_g": 2.3
+              },
+              {
+                "food_name": "rau lang luộc",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 80.0,
+                "protein_g": 6.2,
+                "carb_g": 13.8,
+                "fat_g": 0.8,
+                "fiber_g": 6.2
+              },
+              {
+                "food_name": "cam",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 70.5,
+                "protein_g": 1.4,
+                "carb_g": 18.0,
+                "fat_g": 0.2,
+                "fiber_g": 3.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "tôm hấp",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 346.5,
+                "protein_g": 73.5,
+                "carb_g": 1.8,
+                "fat_g": 4.2,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "nấm đùi gà xào rau củ",
+                "food_category": "vegetable",
+                "serving_g": 160.0,
+                "calories": 136.0,
+                "protein_g": 4.8,
+                "carb_g": 16.0,
+                "fat_g": 6.4,
+                "fiber_g": 4.0
+              },
+              {
+                "food_name": "mận hà nội",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 69.0,
+                "protein_g": 1.0,
+                "carb_g": 16.5,
+                "fat_g": 0.4,
+                "fiber_g": 2.1
+              }
+            ]
+          },
+          "total_calories": 1915.0,
+          "total_protein_g": 186.4,
+          "total_carb_g": 112.8,
+          "total_fat_g": 81.3,
+          "total_fiber_g": 20.4,
+          "calorie_difference": -331.6,
+          "calorie_diff_percent": 14.8,
+          "macro_score": 63.7
+        },
+        {
+          "day": "Day 6",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng vịt lộn",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 499.5,
+                "protein_g": 35.1,
+                "carb_g": 4.1,
+                "fat_g": 37.8,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 320.0,
+                "calories": 544.0,
+                "protein_g": 38.4,
+                "carb_g": 9.6,
+                "fat_g": 38.4,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "Salad rau cải mầm",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 5.0,
+                "carb_g": 12.5,
+                "fat_g": 2.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "dâu tây",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 48.0,
+                "protein_g": 1.0,
+                "carb_g": 11.6,
+                "fat_g": 0.4,
+                "fiber_g": 3.0
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cá lóc kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 405.0,
+                "protein_g": 51.3,
+                "carb_g": 5.4,
+                "fat_g": 18.9,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad cầu vồng",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 137.5,
+                "protein_g": 3.8,
+                "carb_g": 20.0,
+                "fat_g": 5.0,
+                "fiber_g": 6.2
+              },
+              {
+                "food_name": "táo đỏ",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 78.0,
+                "protein_g": 0.4,
+                "carb_g": 21.0,
+                "fat_g": 0.3,
+                "fiber_g": 3.6
+              }
+            ]
+          },
+          "total_calories": 1979.5,
+          "total_protein_g": 153.0,
+          "total_carb_g": 92.2,
+          "total_fat_g": 111.3,
+          "total_fiber_g": 17.8,
+          "calorie_difference": -267.1,
+          "calorie_diff_percent": 11.9,
+          "macro_score": 55.9
+        },
+        {
+          "day": "Day 7",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "nem chua",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 513.0,
+                "protein_g": 54.0,
+                "carb_g": 13.5,
+                "fat_g": 27.0,
+                "fiber_g": 1.4
+              },
+              {
+                "food_name": "sữa tươi không đường",
+                "food_category": "drink",
+                "serving_g": 270.0,
+                "calories": 167.4,
+                "protein_g": 8.6,
+                "carb_g": 13.0,
+                "fat_g": 9.2,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "lươn xào sả",
+                "food_category": "main_dish",
+                "serving_g": 280.0,
+                "calories": 532.0,
+                "protein_g": 44.8,
+                "carb_g": 11.2,
+                "fat_g": 33.6,
+                "fiber_g": 1.4
+              },
+              {
+                "food_name": "canh rau dền",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 5.0,
+                "carb_g": 12.5,
+                "fat_g": 1.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "bánh táo nướng",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 192.0,
+                "protein_g": 2.4,
+                "carb_g": 28.0,
+                "fat_g": 8.0,
+                "fiber_g": 1.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "tôm rim mắm",
+                "food_category": "main_dish",
+                "serving_g": 260.0,
+                "calories": 403.0,
+                "protein_g": 46.8,
+                "carb_g": 20.8,
+                "fat_g": 13.0,
+                "fiber_g": 0.5
+              },
+              {
+                "food_name": "canh cải xanh",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 80.0,
+                "protein_g": 5.5,
+                "carb_g": 10.0,
+                "fat_g": 2.5,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "roi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 37.5,
+                "protein_g": 0.9,
+                "carb_g": 9.0,
+                "fat_g": 0.2,
+                "fiber_g": 1.5
+              }
+            ]
+          },
+          "total_calories": 2012.4,
+          "total_protein_g": 168.0,
+          "total_carb_g": 118.0,
+          "total_fat_g": 95.0,
+          "total_fiber_g": 15.2,
+          "calorie_difference": -234.2,
+          "calorie_diff_percent": 10.4,
+          "macro_score": 62.6
+        }
+      ]
+    },
+    "explanation": "📊 **Tổng quan**: BMI của bạn là 25.95 (thừa cân). Bạn đang thừa cân, có thể cân nhắc giảm nhẹ calo và tăng vận động.\n\n🔥 **Năng lượng**: BMR ~ 1707.5 kcal, TDEE ~ 2646.62 kcal. Để giảm mỡ, mức calo mục tiêu (2246.62 kcal) được tính bằng TDEE (2646.62 kcal) trừ khoảng 400 kcal — tạo thâm hụt vừa phải, giúp giảm mỡ ổn định mà vẫn giữ cơ.\n\n🥗 **Phân bổ macro**: Macro được chia: protein 150.0g, carb 271.2g, fat 62.4g. Lượng protein theo trọng lượng cơ thể (để bảo vệ/phát triển cơ), fat chiếm khoảng 25% calo (đủ cho hormone), phần còn lại là carb.\n\n🏋️ **Lịch tập**: Model gợi ý kiểu lịch tập: **fat_loss_cardio_strength** (độ tin cậy 86%) — kết hợp strength + cardio để giảm mỡ. Với 4 buổi/tuần, mục tiêu giảm mỡ, trình độ beginner, và nơi tập: **phòng tập**. Lịch tập tận dụng cả thiết bị phòng tập (máy, tạ).\n\n🍱 **Thực đơn**: Thực đơn ưu tiên những món có nguyên liệu bạn thích (ức gà, trứng, khoai lang, bông cải xanh) và lựa chọn từ dataset món ăn Việt Nam, không hard-code. Cấu trúc bữa: **sáng** 1 món chính + 1 nước uống; **trưa & tối** 1 món chính + 1 món rau + 1 món tráng miệng. Phân bổ calo 30% sáng / 40% trưa / 30% tối.\n\n⚠️ Lưu ý: Calo và dinh dưỡng chỉ là ước tính trung bình. Mức tiêu hao thực tế và nhu cầu của bạn có thể khác — hãy điều chỉnh khẩu phần và bài tập dựa trên phản hồi cơ thể, và tham vấn bác sĩ hoặc HLV chuyên môn khi cần.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc huấn luyện viên chuyên môn."
+  },
+  "User 2 - Nữ tăng cơ, tập ở nhà & phòng tập": {
+    "user_input": {
+      "age": 25,
+      "gender": "female",
+      "height_cm": 160,
+      "weight_kg": 48,
+      "activity_level": "light",
+      "workout_days_per_week": 3,
+      "goal": "muscle_gain",
+      "training_level": "beginner",
+      "workout_location": "ở nhà, phòng tập",
+      "favorite_exercises": [
+        "glute bridge",
+        "hip thrust",
+        "squat"
+      ],
+      "disliked_exercises": [],
+      "favorite_ingredients": [
+        "sữa chua hy lạp",
+        "yến mạch",
+        "chuối",
+        "cá hồi"
+      ],
+      "disliked_foods": []
+    },
+    "health_metrics": {
+      "bmi": 18.75,
+      "bmi_status": "normal",
+      "bmr": 1194.0,
+      "tdee": 1641.75,
+      "target_calories": 1941.75,
+      "macro": {
+        "protein_g": 86.4,
+        "carb_g": 277.7,
+        "fat_g": 53.9
+      }
+    },
+    "workout_prediction": {
+      "plan_type": "full_body",
+      "confidence": 0.9,
+      "top_3": [
+        {
+          "plan_type": "full_body",
+          "probability": 0.9
+        },
+        {
+          "plan_type": "fat_loss_cardio_strength",
+          "probability": 0.07
+        },
+        {
+          "plan_type": "balanced_fitness",
+          "probability": 0.015
+        }
+      ]
+    },
+    "workout_plan": {
+      "plan_type": "full_body",
+      "prediction": {
+        "plan_type": "full_body",
+        "confidence": 0.9,
+        "top_3": [
+          {
+            "plan_type": "full_body",
+            "probability": 0.9
+          },
+          {
+            "plan_type": "fat_loss_cardio_strength",
+            "probability": 0.07
+          },
+          {
+            "plan_type": "balanced_fitness",
+            "probability": 0.015
+          }
+        ]
+      },
+      "workout_days_per_week": 3,
+      "workout_location": "ở nhà, phòng tập",
+      "weekly_schedule": [
+        {
+          "day": "Day 1",
+          "focus": "Full Body",
+          "estimated_duration_min": 40,
+          "estimated_calories_burn": 148,
+          "exercises": [
+            {
+              "exercise_name": "Squat (ngồi xuống đứng lên)",
+              "exercise_name_en": "squat",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Squat (nhịp chậm)",
+              "exercise_name_en": "squat tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Hít đất",
+              "exercise_name_en": "push up",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Hít đất (nhịp chậm)",
+              "exercise_name_en": "push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Bước dài lùi",
+              "exercise_name_en": "reverse lunge",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            }
+          ]
+        },
+        {
+          "day": "Day 2",
+          "focus": "Rest",
+          "estimated_duration_min": 15,
+          "estimated_calories_burn": 50,
+          "exercises": [
+            {
+              "exercise_name": "Giãn cơ (Stretching)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "15 phút giãn cơ toàn thân, tập trung lưng và chân."
+            }
+          ]
+        },
+        {
+          "day": "Day 3",
+          "focus": "Full Body",
+          "estimated_duration_min": 40,
+          "estimated_calories_burn": 129,
+          "exercises": [
+            {
+              "exercise_name": "Nâng gót chân (nhịp chậm)",
+              "exercise_name_en": "calf raise tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Bước lên bục",
+              "exercise_name_en": "step up",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Squat (nhịp chậm)",
+              "exercise_name_en": "squat tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Squat (ngồi xuống đứng lên)",
+              "exercise_name_en": "squat",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Hít đất (nhịp chậm)",
+              "exercise_name_en": "push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            }
+          ]
+        },
+        {
+          "day": "Day 4",
+          "focus": "Rest",
+          "estimated_duration_min": 15,
+          "estimated_calories_burn": 50,
+          "exercises": [
+            {
+              "exercise_name": "Giãn cơ (Stretching)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "15 phút giãn cơ toàn thân, tập trung lưng và chân."
+            }
+          ]
+        },
+        {
+          "day": "Day 5",
+          "focus": "Rest",
+          "estimated_duration_min": 15,
+          "estimated_calories_burn": 50,
+          "exercises": [
+            {
+              "exercise_name": "Giãn cơ (Stretching)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "15 phút giãn cơ toàn thân, tập trung lưng và chân."
+            }
+          ]
+        },
+        {
+          "day": "Day 6",
+          "focus": "Full Body",
+          "estimated_duration_min": 40,
+          "estimated_calories_burn": 134,
+          "exercises": [
+            {
+              "exercise_name": "Bước dài (nhịp chậm)",
+              "exercise_name_en": "lunges tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Nâng gót chân (bắp chân)",
+              "exercise_name_en": "calf raise",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Squat (ngồi xuống đứng lên)",
+              "exercise_name_en": "squat",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Squat (nhịp chậm)",
+              "exercise_name_en": "squat tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            },
+            {
+              "exercise_name": "Hít đất",
+              "exercise_name_en": "push up",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 4,
+              "reps": "8-12",
+              "rest_seconds": 75
+            }
+          ]
+        },
+        {
+          "day": "Day 7",
+          "focus": "Rest",
+          "estimated_duration_min": 12,
+          "estimated_calories_burn": 40,
+          "exercises": [
+            {
+              "exercise_name": "Nghỉ / Vận động nhẹ (Mobility)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "Tập kéo giãn nhẹ 10-15 phút (mobility flow, mở hông)."
+            }
+          ]
+        }
+      ]
+    },
+    "meal_plan": {
+      "target_calories": 1941.75,
+      "macro_target": {
+        "protein_g": 86.4,
+        "carb_g": 277.7,
+        "fat_g": 53.9
+      },
+      "meal_structure": {
+        "breakfast": "1 món chính + 1 nước uống",
+        "lunch": "1 món chính + 1 món rau + 1 món tráng miệng",
+        "dinner": "1 món chính + 1 món rau + 1 món tráng miệng"
+      },
+      "weekly_meal_plan": [
+        {
+          "day": "Day 1",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "cá hồi áp chảo",
+                "food_category": "main_dish",
+                "serving_g": 200.0,
+                "calories": 430.0,
+                "protein_g": 44.0,
+                "carb_g": 0.0,
+                "fat_g": 26.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "gà xào sả",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 462.5,
+                "protein_g": 45.0,
+                "carb_g": 7.5,
+                "fat_g": 27.5,
+                "fiber_g": 1.0
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 130.0,
+                "calories": 156.0,
+                "protein_g": 9.1,
+                "carb_g": 6.5,
+                "fat_g": 10.4,
+                "fiber_g": 2.0
+              },
+              {
+                "food_name": "hạt điều",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 442.4,
+                "protein_g": 14.4,
+                "carb_g": 24.0,
+                "fat_g": 35.2,
+                "fiber_g": 2.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "bánh pancake yến mạch",
+                "food_category": "main_dish",
+                "serving_g": 180.0,
+                "calories": 351.0,
+                "protein_g": 14.4,
+                "carb_g": 52.2,
+                "fat_g": 9.9,
+                "fiber_g": 5.4
+              },
+              {
+                "food_name": "rau muống xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 150.0,
+                "calories": 120.0,
+                "protein_g": 3.8,
+                "carb_g": 10.5,
+                "fat_g": 6.8,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 130.0,
+                "calories": 115.7,
+                "protein_g": 1.4,
+                "carb_g": 29.9,
+                "fat_g": 0.4,
+                "fiber_g": 3.4
+              }
+            ]
+          },
+          "total_calories": 2257.6,
+          "total_protein_g": 150.1,
+          "total_carb_g": 138.6,
+          "total_fat_g": 124.2,
+          "total_fiber_g": 18.2,
+          "calorie_difference": 315.8,
+          "calorie_diff_percent": 16.3,
+          "macro_score": 25.5
+        },
+        {
+          "day": "Day 2",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "cá hồi áp chảo",
+                "food_category": "main_dish",
+                "serving_g": 200.0,
+                "calories": 430.0,
+                "protein_g": 44.0,
+                "carb_g": 0.0,
+                "fat_g": 26.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "bò xào hành tây",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 462.5,
+                "protein_g": 45.0,
+                "carb_g": 12.5,
+                "fat_g": 25.0,
+                "fiber_g": 2.0
+              },
+              {
+                "food_name": "rau lang xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 210.0,
+                "calories": 157.5,
+                "protein_g": 5.0,
+                "carb_g": 14.7,
+                "fat_g": 8.4,
+                "fiber_g": 4.6
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 133.5,
+                "protein_g": 1.7,
+                "carb_g": 34.5,
+                "fat_g": 0.4,
+                "fiber_g": 3.9
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "bò tái",
+                "food_category": "main_dish",
+                "serving_g": 220.0,
+                "calories": 352.0,
+                "protein_g": 61.6,
+                "carb_g": 0.0,
+                "fat_g": 11.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "nấm đùi gà xào rau củ",
+                "food_category": "vegetable",
+                "serving_g": 140.0,
+                "calories": 119.0,
+                "protein_g": 4.2,
+                "carb_g": 14.0,
+                "fat_g": 5.6,
+                "fiber_g": 3.5
+              },
+              {
+                "food_name": "phô mai cheddar",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 322.4,
+                "protein_g": 20.0,
+                "carb_g": 1.0,
+                "fat_g": 26.4,
+                "fiber_g": 0.0
+              }
+            ]
+          },
+          "total_calories": 2156.9,
+          "total_protein_g": 199.5,
+          "total_carb_g": 84.7,
+          "total_fat_g": 110.8,
+          "total_fiber_g": 14.0,
+          "calorie_difference": 215.2,
+          "calorie_diff_percent": 11.1,
+          "macro_score": 9.2
+        },
+        {
+          "day": "Day 3",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "yến mạch",
+                "food_category": "main_dish",
+                "serving_g": 290.0,
+                "calories": 435.0,
+                "protein_g": 14.5,
+                "carb_g": 78.3,
+                "fat_g": 8.7,
+                "fiber_g": 11.6
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cá rô phi chiên",
+                "food_category": "main_dish",
+                "serving_g": 200.0,
+                "calories": 460.0,
+                "protein_g": 40.0,
+                "carb_g": 0.0,
+                "fat_g": 32.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "bánh canh",
+                "food_category": "vegetable",
+                "serving_g": 130.0,
+                "calories": 156.0,
+                "protein_g": 7.2,
+                "carb_g": 23.4,
+                "fat_g": 3.6,
+                "fiber_g": 0.9
+              },
+              {
+                "food_name": "phô mai cheddar",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 322.4,
+                "protein_g": 20.0,
+                "carb_g": 1.0,
+                "fat_g": 26.4,
+                "fiber_g": 0.0
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cá hồi áp chảo",
+                "food_category": "main_dish",
+                "serving_g": 160.0,
+                "calories": 344.0,
+                "protein_g": 35.2,
+                "carb_g": 0.0,
+                "fat_g": 20.8,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "rau cải xào",
+                "food_category": "vegetable",
+                "serving_g": 180.0,
+                "calories": 117.0,
+                "protein_g": 4.1,
+                "carb_g": 9.0,
+                "fat_g": 7.2,
+                "fiber_g": 3.2
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 130.0,
+                "calories": 115.7,
+                "protein_g": 1.4,
+                "carb_g": 29.9,
+                "fat_g": 0.4,
+                "fiber_g": 3.4
+              }
+            ]
+          },
+          "total_calories": 2130.1,
+          "total_protein_g": 140.4,
+          "total_carb_g": 149.6,
+          "total_fat_g": 107.1,
+          "total_fiber_g": 19.1,
+          "calorie_difference": 188.3,
+          "calorie_diff_percent": 9.7,
+          "macro_score": 31.6
+        },
+        {
+          "day": "Day 4",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "nem chua",
+                "food_category": "main_dish",
+                "serving_g": 230.0,
+                "calories": 437.0,
+                "protein_g": 46.0,
+                "carb_g": 11.5,
+                "fat_g": 23.0,
+                "fiber_g": 1.1
+              },
+              {
+                "food_name": "sữa chua yến mạch",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 250.0,
+                "protein_g": 10.0,
+                "carb_g": 36.0,
+                "fat_g": 6.0,
+                "fiber_g": 4.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cá lóc kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 310.0,
+                "calories": 465.0,
+                "protein_g": 58.9,
+                "carb_g": 6.2,
+                "fat_g": 21.7,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "canh rau ngót",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 7.5,
+                "carb_g": 10.0,
+                "fat_g": 2.0,
+                "fiber_g": 4.5
+              },
+              {
+                "food_name": "bánh táo nướng",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 192.0,
+                "protein_g": 2.4,
+                "carb_g": 28.0,
+                "fat_g": 8.0,
+                "fiber_g": 1.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "bánh pancake yến mạch",
+                "food_category": "main_dish",
+                "serving_g": 180.0,
+                "calories": 351.0,
+                "protein_g": 14.4,
+                "carb_g": 52.2,
+                "fat_g": 9.9,
+                "fiber_g": 5.4
+              },
+              {
+                "food_name": "salad cầu vồng",
+                "food_category": "vegetable",
+                "serving_g": 210.0,
+                "calories": 115.5,
+                "protein_g": 3.2,
+                "carb_g": 16.8,
+                "fat_g": 4.2,
+                "fiber_g": 5.2
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 130.0,
+                "calories": 115.7,
+                "protein_g": 1.4,
+                "carb_g": 29.9,
+                "fat_g": 0.4,
+                "fiber_g": 3.4
+              }
+            ]
+          },
+          "total_calories": 2013.7,
+          "total_protein_g": 143.8,
+          "total_carb_g": 190.6,
+          "total_fat_g": 75.2,
+          "total_fiber_g": 25.2,
+          "calorie_difference": 72.0,
+          "calorie_diff_percent": 3.7,
+          "macro_score": 52.2
+        },
+        {
+          "day": "Day 5",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "cá diêu hồng sốt cà",
+                "food_category": "main_dish",
+                "serving_g": 280.0,
+                "calories": 434.0,
+                "protein_g": 47.6,
+                "carb_g": 11.2,
+                "fat_g": 22.4,
+                "fiber_g": 2.0
+              },
+              {
+                "food_name": "sữa chua yến mạch",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 250.0,
+                "protein_g": 10.0,
+                "carb_g": 36.0,
+                "fat_g": 6.0,
+                "fiber_g": 4.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "bò xào nấm",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 472.5,
+                "protein_g": 48.6,
+                "carb_g": 10.8,
+                "fat_g": 24.3,
+                "fiber_g": 2.7
+              },
+              {
+                "food_name": "rau lang luộc",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 80.0,
+                "protein_g": 6.2,
+                "carb_g": 13.8,
+                "fat_g": 0.8,
+                "fiber_g": 6.2
+              },
+              {
+                "food_name": "bánh táo nướng",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 192.0,
+                "protein_g": 2.4,
+                "carb_g": 28.0,
+                "fat_g": 8.0,
+                "fiber_g": 1.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "ức gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 210.0,
+                "calories": 346.5,
+                "protein_g": 65.1,
+                "carb_g": 0.0,
+                "fat_g": 7.6,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "canh bí đỏ",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 112.5,
+                "protein_g": 3.8,
+                "carb_g": 20.0,
+                "fat_g": 3.0,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "hạt điều",
+                "food_category": "dessert",
+                "serving_g": 80.0,
+                "calories": 442.4,
+                "protein_g": 14.4,
+                "carb_g": 24.0,
+                "fat_g": 35.2,
+                "fiber_g": 2.6
+              }
+            ]
+          },
+          "total_calories": 2329.9,
+          "total_protein_g": 198.1,
+          "total_carb_g": 143.8,
+          "total_fat_g": 107.3,
+          "total_fiber_g": 22.9,
+          "calorie_difference": 388.2,
+          "calorie_diff_percent": 20.0,
+          "macro_score": 15.8
+        },
+        {
+          "day": "Day 6",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "tôm rim mắm",
+                "food_category": "main_dish",
+                "serving_g": 280.0,
+                "calories": 434.0,
+                "protein_g": 50.4,
+                "carb_g": 22.4,
+                "fat_g": 14.0,
+                "fiber_g": 0.6
+              },
+              {
+                "food_name": "sữa chua yến mạch",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 250.0,
+                "protein_g": 10.0,
+                "carb_g": 36.0,
+                "fat_g": 6.0,
+                "fiber_g": 4.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "ếch xào sả ớt",
+                "food_category": "main_dish",
+                "serving_g": 300.0,
+                "calories": 465.0,
+                "protein_g": 51.0,
+                "carb_g": 9.0,
+                "fat_g": 24.0,
+                "fiber_g": 1.5
+              },
+              {
+                "food_name": "su su xào",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 150.0,
+                "protein_g": 3.0,
+                "carb_g": 20.0,
+                "fat_g": 7.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "chanh dây",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 145.5,
+                "protein_g": 3.3,
+                "carb_g": 34.5,
+                "fat_g": 1.0,
+                "fiber_g": 15.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cá thu sốt cà thua",
+                "food_category": "main_dish",
+                "serving_g": 190.0,
+                "calories": 351.5,
+                "protein_g": 34.2,
+                "carb_g": 7.6,
+                "fat_g": 20.9,
+                "fiber_g": 1.5
+              },
+              {
+                "food_name": "Salad rau cải mầm",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 5.0,
+                "carb_g": 12.5,
+                "fat_g": 2.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "chanh dây",
+                "food_category": "dessert",
+                "serving_g": 120.0,
+                "calories": 116.4,
+                "protein_g": 2.6,
+                "carb_g": 27.6,
+                "fat_g": 0.8,
+                "fiber_g": 12.5
+              }
+            ]
+          },
+          "total_calories": 1999.9,
+          "total_protein_g": 159.5,
+          "total_carb_g": 169.6,
+          "total_fat_g": 76.7,
+          "total_fiber_g": 45.7,
+          "calorie_difference": 58.2,
+          "calorie_diff_percent": 3.0,
+          "macro_score": 41.8
+        },
+        {
+          "day": "Day 7",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "gỏi cá trích",
+                "food_category": "main_dish",
+                "serving_g": 300.0,
+                "calories": 435.0,
+                "protein_g": 48.0,
+                "carb_g": 15.0,
+                "fat_g": 21.0,
+                "fiber_g": 3.6
+              },
+              {
+                "food_name": "sữa chua hy lạp",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 180.0,
+                "protein_g": 18.0,
+                "carb_g": 8.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cá basa kho",
+                "food_category": "main_dish",
+                "serving_g": 300.0,
+                "calories": 465.0,
+                "protein_g": 51.0,
+                "carb_g": 6.0,
+                "fat_g": 24.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "canh rau dền",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 87.5,
+                "protein_g": 5.0,
+                "carb_g": 12.5,
+                "fat_g": 1.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "bơ",
+                "food_category": "dessert",
+                "serving_g": 100.0,
+                "calories": 160.0,
+                "protein_g": 2.0,
+                "carb_g": 9.0,
+                "fat_g": 15.0,
+                "fiber_g": 7.0
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "tôm hấp",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 346.5,
+                "protein_g": 73.5,
+                "carb_g": 1.8,
+                "fat_g": 4.2,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad trộn cà chua",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 112.5,
+                "protein_g": 3.0,
+                "carb_g": 15.0,
+                "fat_g": 5.0,
+                "fiber_g": 4.5
+              },
+              {
+                "food_name": "ổi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 102.0,
+                "protein_g": 3.9,
+                "carb_g": 21.0,
+                "fat_g": 1.5,
+                "fiber_g": 8.1
+              }
+            ]
+          },
+          "total_calories": 1888.5,
+          "total_protein_g": 204.4,
+          "total_carb_g": 88.3,
+          "total_fat_g": 80.2,
+          "total_fiber_g": 28.2,
+          "calorie_difference": -53.2,
+          "calorie_diff_percent": 2.7,
+          "macro_score": 24.9
+        }
+      ]
+    },
+    "explanation": "📊 **Tổng quan**: BMI của bạn là 18.75 (bình thường). Chỉ số BMI của bạn ở mức bình thường, đây là nền tảng tốt để duy trì hoặc cải thiện thể chất.\n\n🔥 **Năng lượng**: BMR ~ 1194.0 kcal, TDEE ~ 1641.75 kcal. Để tăng cơ, mức calo mục tiêu (1941.75 kcal) cao hơn TDEE (1641.75 kcal) khoảng 300 kcal — đủ để cơ thể có dư năng lượng hỗ trợ phát triển cơ.\n\n🥗 **Phân bổ macro**: Macro được chia: protein 86.4g, carb 277.7g, fat 53.9g. Lượng protein theo trọng lượng cơ thể (để bảo vệ/phát triển cơ), fat chiếm khoảng 25% calo (đủ cho hormone), phần còn lại là carb.\n\n🏋️ **Lịch tập**: Model gợi ý kiểu lịch tập: **full_body** (độ tin cậy 90%) — tập toàn thân trong 1 buổi (full body). Với 3 buổi/tuần, mục tiêu tăng cơ, trình độ beginner, và nơi tập: **ở nhà, phòng tập**. Lịch tập được lọc để các bài có thể thực hiện được ở nhà.\n\n🍱 **Thực đơn**: Thực đơn ưu tiên những món có nguyên liệu bạn thích (sữa chua hy lạp, yến mạch, chuối, cá hồi) và lựa chọn từ dataset món ăn Việt Nam, không hard-code. Cấu trúc bữa: **sáng** 1 món chính + 1 nước uống; **trưa & tối** 1 món chính + 1 món rau + 1 món tráng miệng. Phân bổ calo 30% sáng / 40% trưa / 30% tối.\n\n⚠️ Lưu ý: Calo và dinh dưỡng chỉ là ước tính trung bình. Mức tiêu hao thực tế và nhu cầu của bạn có thể khác — hãy điều chỉnh khẩu phần và bài tập dựa trên phản hồi cơ thể, và tham vấn bác sĩ hoặc HLV chuyên môn khi cần.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc huấn luyện viên chuyên môn."
+  },
+  "User 3 - Nam duy trì, tập ở phòng tập": {
+    "user_input": {
+      "age": 30,
+      "gender": "male",
+      "height_cm": 175,
+      "weight_kg": 68,
+      "activity_level": "active",
+      "workout_days_per_week": 5,
+      "goal": "maintain",
+      "training_level": "intermediate",
+      "workout_location": "phòng tập",
+      "favorite_exercises": [
+        "bench press",
+        "row",
+        "deadlift"
+      ],
+      "disliked_exercises": [],
+      "favorite_ingredients": [
+        "cơm gạo lứt",
+        "thịt bò",
+        "trứng",
+        "rau xanh"
+      ],
+      "disliked_foods": []
+    },
+    "health_metrics": {
+      "bmi": 22.2,
+      "bmi_status": "normal",
+      "bmr": 1628.75,
+      "tdee": 2809.59,
+      "target_calories": 2809.59,
+      "macro": {
+        "protein_g": 108.8,
+        "carb_g": 418.0,
+        "fat_g": 78.0
+      }
+    },
+    "workout_prediction": {
+      "plan_type": "full_body",
+      "confidence": 0.315,
+      "top_3": [
+        {
+          "plan_type": "full_body",
+          "probability": 0.315
+        },
+        {
+          "plan_type": "fat_loss_cardio_strength",
+          "probability": 0.29
+        },
+        {
+          "plan_type": "upper_lower",
+          "probability": 0.245
+        }
+      ]
+    },
+    "workout_plan": {
+      "plan_type": "full_body",
+      "prediction": {
+        "plan_type": "full_body",
+        "confidence": 0.315,
+        "top_3": [
+          {
+            "plan_type": "full_body",
+            "probability": 0.315
+          },
+          {
+            "plan_type": "fat_loss_cardio_strength",
+            "probability": 0.29
+          },
+          {
+            "plan_type": "upper_lower",
+            "probability": 0.245
+          }
+        ]
+      },
+      "workout_days_per_week": 5,
+      "workout_location": "phòng tập",
+      "weekly_schedule": [
+        {
+          "day": "Day 1",
+          "focus": "Full Body",
+          "estimated_duration_min": 38,
+          "estimated_calories_burn": 195,
+          "exercises": [
+            {
+              "exercise_name": "Máy chèo thuyền",
+              "exercise_name_en": "rowing machine",
+              "muscle_group": "full_body",
+              "exercise_location": "phòng tập",
+              "equipment": "cardio_machine",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Ép ngực tạ đơn nằm (nhịp chậm)",
+              "exercise_name_en": "dumbbell bench press tempo",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Ép ngực tạ đơn nằm",
+              "exercise_name_en": "dumbbell bench press",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Chèo tạ đòn",
+              "exercise_name_en": "barbell row",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "barbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Chèo bằng dây kháng lực",
+              "exercise_name_en": "resistance band row",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "resistance_band",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            }
+          ]
+        },
+        {
+          "day": "Day 2",
+          "focus": "Full Body",
+          "estimated_duration_min": 50,
+          "estimated_calories_burn": 323,
+          "exercises": [
+            {
+              "exercise_name": "Ép ngực tạ đòn",
+              "exercise_name_en": "bench press",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "barbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Chèo cáp ngồi",
+              "exercise_name_en": "seated cable row",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "cable",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Chèo tạ đơn",
+              "exercise_name_en": "dumbbell row",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Dây chiến đấu (Battle Rope)",
+              "exercise_name_en": "battle rope",
+              "muscle_group": "full_body",
+              "exercise_location": "phòng tập",
+              "equipment": "none",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Squat Thrust",
+              "exercise_name_en": "squat thrust",
+              "muscle_group": "full_body",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            }
+          ]
+        },
+        {
+          "day": "Day 3",
+          "focus": "Rest",
+          "estimated_duration_min": 12,
+          "estimated_calories_burn": 40,
+          "exercises": [
+            {
+              "exercise_name": "Nghỉ / Vận động nhẹ (Mobility)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "Tập kéo giãn nhẹ 10-15 phút (mobility flow, mở hông)."
+            }
+          ]
+        },
+        {
+          "day": "Day 4",
+          "focus": "Full Body",
+          "estimated_duration_min": 50,
+          "estimated_calories_burn": 303,
+          "exercises": [
+            {
+              "exercise_name": "Chèo cáp ngồi (nhịp chậm)",
+              "exercise_name_en": "seated cable row tempo",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "cable",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Chèo tạ đơn (nhịp chậm)",
+              "exercise_name_en": "dumbbell row tempo",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Xoay tạ bầu (Kettlebell Swing)",
+              "exercise_name_en": "kettlebell swing",
+              "muscle_group": "full_body",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Squat Thrust (nhịp chậm)",
+              "exercise_name_en": "squat thrust tempo",
+              "muscle_group": "full_body",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Cardio: giữ nhịp tim 60-75% max.",
+              "duration_min": 15,
+              "rest_seconds": 30
+            },
+            {
+              "exercise_name": "Bay ngực cáp (nhịp chậm)",
+              "exercise_name_en": "cable chest fly tempo",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "cable",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            }
+          ]
+        },
+        {
+          "day": "Day 5",
+          "focus": "Full Body",
+          "estimated_duration_min": 26,
+          "estimated_calories_burn": 74,
+          "exercises": [
+            {
+              "exercise_name": "Ép ngực tạ đơn nghiêng",
+              "exercise_name_en": "incline dumbbell press",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "dumbbell",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Ép ngực máy (nhịp chậm)",
+              "exercise_name_en": "chest press machine tempo",
+              "muscle_group": "chest",
+              "exercise_location": "phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Kéo xà hỗ trợ (nhịp chậm)",
+              "exercise_name_en": "assisted pull up tempo",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Kéo cáp về phía mặt",
+              "exercise_name_en": "face pull",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "cable",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Nâng gót chân (nhịp chậm)",
+              "exercise_name_en": "calf raise tempo",
+              "muscle_group": "legs",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            }
+          ]
+        },
+        {
+          "day": "Day 6",
+          "focus": "Rest",
+          "estimated_duration_min": 12,
+          "estimated_calories_burn": 40,
+          "exercises": [
+            {
+              "exercise_name": "Nghỉ / Vận động nhẹ (Mobility)",
+              "exercise_name_en": "Rest / Active Recovery",
+              "muscle_group": "mobility",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "none",
+              "sets": 1,
+              "reps": "—",
+              "rest_seconds": 0,
+              "note": "Tập kéo giãn nhẹ 10-15 phút (mobility flow, mở hông)."
+            }
+          ]
+        },
+        {
+          "day": "Day 7",
+          "focus": "Full Body",
+          "estimated_duration_min": 26,
+          "estimated_calories_burn": 88,
+          "exercises": [
+            {
+              "exercise_name": "Hít đất (nhịp chậm)",
+              "exercise_name_en": "push up tempo",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Hít đất",
+              "exercise_name_en": "push up",
+              "muscle_group": "chest",
+              "exercise_location": "ở nhà, phòng tập",
+              "equipment": "bodyweight",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Kéo xà xuống (Lat Pulldown)",
+              "exercise_name_en": "lat pulldown",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Kéo xà hỗ trợ",
+              "exercise_name_en": "assisted pull up",
+              "muscle_group": "back",
+              "exercise_location": "phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            },
+            {
+              "exercise_name": "Duỗi chân bằng máy",
+              "exercise_name_en": "leg extension",
+              "muscle_group": "legs",
+              "exercise_location": "phòng tập",
+              "equipment": "machine",
+              "note": "Giữ form chuẩn, kiểm soát nhịp thở.",
+              "sets": 3,
+              "reps": "10-12",
+              "rest_seconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    "meal_plan": {
+      "target_calories": 2809.59,
+      "macro_target": {
+        "protein_g": 108.8,
+        "carb_g": 418.0,
+        "fat_g": 78.0
+      },
+      "meal_structure": {
+        "breakfast": "1 món chính + 1 nước uống",
+        "lunch": "1 món chính + 1 món rau + 1 món tráng miệng",
+        "dinner": "1 món chính + 1 món rau + 1 món tráng miệng"
+      },
+      "weekly_meal_plan": [
+        {
+          "day": "Day 1",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 595.0,
+                "protein_g": 42.0,
+                "carb_g": 10.5,
+                "fat_g": 42.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "nước sâm bổ lượng",
+                "food_category": "drink",
+                "serving_g": 260.0,
+                "calories": 208.0,
+                "protein_g": 2.6,
+                "carb_g": 46.8,
+                "fat_g": 0.5,
+                "fiber_g": 3.9
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "bánh mì trứng",
+                "food_category": "main_dish",
+                "serving_g": 290.0,
+                "calories": 681.5,
+                "protein_g": 26.1,
+                "carb_g": 84.1,
+                "fat_g": 26.1,
+                "fiber_g": 4.1
+              },
+              {
+                "food_name": "bánh canh",
+                "food_category": "vegetable",
+                "serving_g": 190.0,
+                "calories": 228.0,
+                "protein_g": 10.4,
+                "carb_g": 34.2,
+                "fat_g": 5.3,
+                "fiber_g": 1.3
+              },
+              {
+                "food_name": "bánh táo nướng",
+                "food_category": "dessert",
+                "serving_g": 90.0,
+                "calories": 216.0,
+                "protein_g": 2.7,
+                "carb_g": 31.5,
+                "fat_g": 9.0,
+                "fiber_g": 1.8
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "trứng vịt lộn",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 499.5,
+                "protein_g": 35.1,
+                "carb_g": 4.1,
+                "fat_g": 37.8,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 140.0,
+                "calories": 168.0,
+                "protein_g": 9.8,
+                "carb_g": 7.0,
+                "fat_g": 11.2,
+                "fiber_g": 2.1
+              },
+              {
+                "food_name": "bơ",
+                "food_category": "dessert",
+                "serving_g": 110.0,
+                "calories": 176.0,
+                "protein_g": 2.2,
+                "carb_g": 9.9,
+                "fat_g": 16.5,
+                "fiber_g": 7.7
+              }
+            ]
+          },
+          "total_calories": 2772.0,
+          "total_protein_g": 130.9,
+          "total_carb_g": 228.1,
+          "total_fat_g": 148.4,
+          "total_fiber_g": 20.9,
+          "calorie_difference": -37.6,
+          "calorie_diff_percent": 1.3,
+          "macro_score": 51.2
+        },
+        {
+          "day": "Day 2",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng vịt lộn",
+                "food_category": "main_dish",
+                "serving_g": 340.0,
+                "calories": 629.0,
+                "protein_g": 44.2,
+                "carb_g": 5.1,
+                "fat_g": 47.6,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa hạt",
+                "food_category": "drink",
+                "serving_g": 320.0,
+                "calories": 208.0,
+                "protein_g": 6.4,
+                "carb_g": 16.0,
+                "fat_g": 12.8,
+                "fiber_g": 3.2
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cơm gạo lứt",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 388.5,
+                "protein_g": 9.1,
+                "carb_g": 80.5,
+                "fat_g": 3.1,
+                "fiber_g": 6.3
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 190.0,
+                "calories": 228.0,
+                "protein_g": 13.3,
+                "carb_g": 9.5,
+                "fat_g": 15.2,
+                "fiber_g": 2.8
+              },
+              {
+                "food_name": "chanh dây",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 145.5,
+                "protein_g": 3.3,
+                "carb_g": 34.5,
+                "fat_g": 1.0,
+                "fiber_g": 15.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cơm chiên trứng",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 499.5,
+                "protein_g": 16.2,
+                "carb_g": 72.9,
+                "fat_g": 16.2,
+                "fiber_g": 2.2
+              },
+              {
+                "food_name": "nấm đùi gà xào rau củ",
+                "food_category": "vegetable",
+                "serving_g": 200.0,
+                "calories": 170.0,
+                "protein_g": 6.0,
+                "carb_g": 20.0,
+                "fat_g": 8.0,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "kiwi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 91.5,
+                "protein_g": 1.7,
+                "carb_g": 22.5,
+                "fat_g": 0.8,
+                "fiber_g": 4.5
+              }
+            ]
+          },
+          "total_calories": 2360.0,
+          "total_protein_g": 100.2,
+          "total_carb_g": 261.0,
+          "total_fat_g": 104.7,
+          "total_fiber_g": 39.6,
+          "calorie_difference": -449.6,
+          "calorie_diff_percent": 16.0,
+          "macro_score": 75.3
+        },
+        {
+          "day": "Day 3",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 542.5,
+                "protein_g": 45.5,
+                "carb_g": 3.9,
+                "fat_g": 38.5,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa chua yến mạch",
+                "food_category": "drink",
+                "serving_g": 200.0,
+                "calories": 250.0,
+                "protein_g": 10.0,
+                "carb_g": 36.0,
+                "fat_g": 6.0,
+                "fiber_g": 4.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cơm chiên trứng",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 647.5,
+                "protein_g": 21.0,
+                "carb_g": 94.5,
+                "fat_g": 21.0,
+                "fiber_g": 2.8
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 190.0,
+                "calories": 228.0,
+                "protein_g": 13.3,
+                "carb_g": 9.5,
+                "fat_g": 15.2,
+                "fiber_g": 2.8
+              },
+              {
+                "food_name": "chuối",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 133.5,
+                "protein_g": 1.7,
+                "carb_g": 34.5,
+                "fat_g": 0.4,
+                "fiber_g": 3.9
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "bánh mì trứng",
+                "food_category": "main_dish",
+                "serving_g": 220.0,
+                "calories": 517.0,
+                "protein_g": 19.8,
+                "carb_g": 63.8,
+                "fat_g": 19.8,
+                "fiber_g": 3.1
+              },
+              {
+                "food_name": "rau cải xào",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 162.5,
+                "protein_g": 5.8,
+                "carb_g": 12.5,
+                "fat_g": 10.0,
+                "fiber_g": 4.5
+              },
+              {
+                "food_name": "nho",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 103.5,
+                "protein_g": 1.0,
+                "carb_g": 27.0,
+                "fat_g": 0.3,
+                "fiber_g": 1.4
+              }
+            ]
+          },
+          "total_calories": 2584.5,
+          "total_protein_g": 118.1,
+          "total_carb_g": 281.7,
+          "total_fat_g": 111.2,
+          "total_fiber_g": 22.5,
+          "calorie_difference": -225.1,
+          "calorie_diff_percent": 8.0,
+          "macro_score": 74.0
+        },
+        {
+          "day": "Day 4",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "bánh mì trứng",
+                "food_category": "main_dish",
+                "serving_g": 270.0,
+                "calories": 634.5,
+                "protein_g": 24.3,
+                "carb_g": 78.3,
+                "fat_g": 24.3,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "sữa tươi không đường",
+                "food_category": "drink",
+                "serving_g": 340.0,
+                "calories": 210.8,
+                "protein_g": 10.9,
+                "carb_g": 16.3,
+                "fat_g": 11.6,
+                "fiber_g": 0.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 595.0,
+                "protein_g": 42.0,
+                "carb_g": 10.5,
+                "fat_g": 42.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad cầu vồng",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 137.5,
+                "protein_g": 3.8,
+                "carb_g": 20.0,
+                "fat_g": 5.0,
+                "fiber_g": 6.2
+              },
+              {
+                "food_name": "dứa",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 75.0,
+                "protein_g": 0.8,
+                "carb_g": 19.5,
+                "fat_g": 0.2,
+                "fiber_g": 2.1
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 330.0,
+                "calories": 511.5,
+                "protein_g": 42.9,
+                "carb_g": 3.6,
+                "fat_g": 36.3,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "salad trứng",
+                "food_category": "vegetable",
+                "serving_g": 140.0,
+                "calories": 168.0,
+                "protein_g": 9.8,
+                "carb_g": 7.0,
+                "fat_g": 11.2,
+                "fiber_g": 2.1
+              },
+              {
+                "food_name": "ổi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 102.0,
+                "protein_g": 3.9,
+                "carb_g": 21.0,
+                "fat_g": 1.5,
+                "fiber_g": 8.1
+              }
+            ]
+          },
+          "total_calories": 2434.3,
+          "total_protein_g": 138.4,
+          "total_carb_g": 176.2,
+          "total_fat_g": 132.1,
+          "total_fiber_g": 22.3,
+          "calorie_difference": -375.3,
+          "calorie_diff_percent": 13.4,
+          "macro_score": 51.0
+        },
+        {
+          "day": "Day 5",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng vịt lộn",
+                "food_category": "main_dish",
+                "serving_g": 340.0,
+                "calories": 629.0,
+                "protein_g": 44.2,
+                "carb_g": 5.1,
+                "fat_g": 47.6,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sữa bắp",
+                "food_category": "drink",
+                "serving_g": 280.0,
+                "calories": 210.0,
+                "protein_g": 5.6,
+                "carb_g": 36.4,
+                "fat_g": 5.0,
+                "fiber_g": 2.8
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "trứng kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 595.0,
+                "protein_g": 42.0,
+                "carb_g": 10.5,
+                "fat_g": 42.0,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "rau lang xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 187.5,
+                "protein_g": 6.0,
+                "carb_g": 17.5,
+                "fat_g": 10.0,
+                "fiber_g": 5.5
+              },
+              {
+                "food_name": "xoài",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 90.0,
+                "protein_g": 1.2,
+                "carb_g": 22.5,
+                "fat_g": 0.6,
+                "fiber_g": 2.4
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cơm gạo lứt",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 388.5,
+                "protein_g": 9.1,
+                "carb_g": 80.5,
+                "fat_g": 3.1,
+                "fiber_g": 6.3
+              },
+              {
+                "food_name": "salad trộn cà chua",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 112.5,
+                "protein_g": 3.0,
+                "carb_g": 15.0,
+                "fat_g": 5.0,
+                "fiber_g": 4.5
+              },
+              {
+                "food_name": "táo đỏ",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 78.0,
+                "protein_g": 0.4,
+                "carb_g": 21.0,
+                "fat_g": 0.3,
+                "fiber_g": 3.6
+              }
+            ]
+          },
+          "total_calories": 2290.5,
+          "total_protein_g": 111.5,
+          "total_carb_g": 208.5,
+          "total_fat_g": 113.6,
+          "total_fiber_g": 25.1,
+          "calorie_difference": -519.1,
+          "calorie_diff_percent": 18.5,
+          "macro_score": 70.3
+        },
+        {
+          "day": "Day 6",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "trứng gà luộc",
+                "food_category": "main_dish",
+                "serving_g": 350.0,
+                "calories": 542.5,
+                "protein_g": 45.5,
+                "carb_g": 3.9,
+                "fat_g": 38.5,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "sinh tố",
+                "food_category": "drink",
+                "serving_g": 220.0,
+                "calories": 209.0,
+                "protein_g": 4.4,
+                "carb_g": 39.6,
+                "fat_g": 4.4,
+                "fiber_g": 4.0
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "cá rô phi chiên",
+                "food_category": "main_dish",
+                "serving_g": 290.0,
+                "calories": 667.0,
+                "protein_g": 58.0,
+                "carb_g": 0.0,
+                "fat_g": 46.4,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "rau muống xào tỏi",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 200.0,
+                "protein_g": 6.2,
+                "carb_g": 17.5,
+                "fat_g": 11.2,
+                "fiber_g": 6.2
+              },
+              {
+                "food_name": "mận hà nội",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 69.0,
+                "protein_g": 1.0,
+                "carb_g": 16.5,
+                "fat_g": 0.4,
+                "fiber_g": 2.1
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "cơm tấm",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 512.5,
+                "protein_g": 21.2,
+                "carb_g": 62.5,
+                "fat_g": 20.0,
+                "fiber_g": 2.5
+              },
+              {
+                "food_name": "su su xào",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 150.0,
+                "protein_g": 3.0,
+                "carb_g": 20.0,
+                "fat_g": 7.5,
+                "fiber_g": 5.0
+              },
+              {
+                "food_name": "bưởi",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 57.0,
+                "protein_g": 1.2,
+                "carb_g": 15.0,
+                "fat_g": 0.2,
+                "fiber_g": 2.4
+              }
+            ]
+          },
+          "total_calories": 2407.0,
+          "total_protein_g": 140.5,
+          "total_carb_g": 175.0,
+          "total_fat_g": 128.6,
+          "total_fiber_g": 22.2,
+          "calorie_difference": -402.6,
+          "calorie_diff_percent": 14.3,
+          "macro_score": 51.4
+        },
+        {
+          "day": "Day 7",
+          "meals": {
+            "breakfast": [
+              {
+                "food_name": "bánh mì thịt chả",
+                "food_category": "main_dish",
+                "serving_g": 260.0,
+                "calories": 637.0,
+                "protein_g": 26.0,
+                "carb_g": 80.6,
+                "fat_g": 23.4,
+                "fiber_g": 3.9
+              },
+              {
+                "food_name": "sữa đậu",
+                "food_category": "drink",
+                "serving_g": 350.0,
+                "calories": 189.0,
+                "protein_g": 11.5,
+                "carb_g": 21.0,
+                "fat_g": 6.3,
+                "fiber_g": 2.1
+              }
+            ],
+            "lunch": [
+              {
+                "food_name": "thịt kho tộ",
+                "food_category": "main_dish",
+                "serving_g": 260.0,
+                "calories": 676.0,
+                "protein_g": 36.4,
+                "carb_g": 10.4,
+                "fat_g": 54.6,
+                "fiber_g": 0.0
+              },
+              {
+                "food_name": "canh bí đỏ",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 112.5,
+                "protein_g": 3.8,
+                "carb_g": 20.0,
+                "fat_g": 3.0,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "táo xanh",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 78.0,
+                "protein_g": 0.4,
+                "carb_g": 21.0,
+                "fat_g": 0.3,
+                "fiber_g": 3.6
+              }
+            ],
+            "dinner": [
+              {
+                "food_name": "gà nướng cơm lam",
+                "food_category": "main_dish",
+                "serving_g": 250.0,
+                "calories": 512.5,
+                "protein_g": 30.0,
+                "carb_g": 55.0,
+                "fat_g": 17.5,
+                "fiber_g": 2.5
+              },
+              {
+                "food_name": "canh chua",
+                "food_category": "vegetable",
+                "serving_g": 250.0,
+                "calories": 95.0,
+                "protein_g": 3.8,
+                "carb_g": 17.5,
+                "fat_g": 1.2,
+                "fiber_g": 3.8
+              },
+              {
+                "food_name": "cam",
+                "food_category": "dessert",
+                "serving_g": 150.0,
+                "calories": 70.5,
+                "protein_g": 1.4,
+                "carb_g": 18.0,
+                "fat_g": 0.2,
+                "fiber_g": 3.6
+              }
+            ]
+          },
+          "total_calories": 2370.5,
+          "total_protein_g": 113.3,
+          "total_carb_g": 243.5,
+          "total_fat_g": 106.5,
+          "total_fiber_g": 23.3,
+          "calorie_difference": -439.1,
+          "calorie_diff_percent": 15.6,
+          "macro_score": 74.9
+        }
+      ]
+    },
+    "explanation": "📊 **Tổng quan**: BMI của bạn là 22.2 (bình thường). Chỉ số BMI của bạn ở mức bình thường, đây là nền tảng tốt để duy trì hoặc cải thiện thể chất.\n\n🔥 **Năng lượng**: BMR ~ 1628.75 kcal, TDEE ~ 2809.59 kcal. Để duy trì, mức calo mục tiêu (2809.59 kcal) bằng TDEE (2809.59 kcal) — vừa đủ cho hoạt động hàng ngày.\n\n🥗 **Phân bổ macro**: Macro được chia: protein 108.8g, carb 418.0g, fat 78.0g. Lượng protein theo trọng lượng cơ thể (để bảo vệ/phát triển cơ), fat chiếm khoảng 25% calo (đủ cho hormone), phần còn lại là carb.\n\n🏋️ **Lịch tập**: Model gợi ý kiểu lịch tập: **full_body** (độ tin cậy 32%) — tập toàn thân trong 1 buổi (full body). Với 5 buổi/tuần, mục tiêu duy trì vóc dáng, trình độ intermediate, và nơi tập: **phòng tập**. Lịch tập tận dụng cả thiết bị phòng tập (máy, tạ).\n\n🍱 **Thực đơn**: Thực đơn ưu tiên những món có nguyên liệu bạn thích (cơm gạo lứt, thịt bò, trứng, rau xanh) và lựa chọn từ dataset món ăn Việt Nam, không hard-code. Cấu trúc bữa: **sáng** 1 món chính + 1 nước uống; **trưa & tối** 1 món chính + 1 món rau + 1 món tráng miệng. Phân bổ calo 30% sáng / 40% trưa / 30% tối.\n\n⚠️ Lưu ý: Calo và dinh dưỡng chỉ là ước tính trung bình. Mức tiêu hao thực tế và nhu cầu của bạn có thể khác — hãy điều chỉnh khẩu phần và bài tập dựa trên phản hồi cơ thể, và tham vấn bác sĩ hoặc HLV chuyên môn khi cần.",
+    "warning": "Thông tin chỉ mang tính tham khảo, không thay thế tư vấn y tế hoặc huấn luyện viên chuyên môn."
+  }
+}

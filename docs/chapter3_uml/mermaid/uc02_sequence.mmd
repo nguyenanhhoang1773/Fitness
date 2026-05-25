@@ -1,0 +1,11 @@
+sequenceDiagram
+  User->>MobileApp: Submit plan form
+  MobileApp->>PlanService: POST /generate
+  PlanService->>MLArtifacts: Use trained models and metadata
+  PlanService->>MobileApp: Return generated plan
+  MobileApp->>MobileApp: Map response to AIPlan
+  MobileApp->>BackendAPI: POST /api/ai-plan
+  BackendAPI->>MongoDB: Upsert SavedAIPlan
+  MongoDB->>BackendAPI: Save result
+  BackendAPI->>MobileApp: Success
+  MobileApp->>User: Display plan

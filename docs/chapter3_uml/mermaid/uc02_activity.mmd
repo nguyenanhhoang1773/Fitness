@@ -1,0 +1,22 @@
+flowchart TD
+  Start([Start])
+  S1["Mở modal tạo kế hoạch AI"]
+  Start --> S1
+  S2["Nhập thông tin cá nhân và mục tiêu"]
+  S1 --> S2
+  S3["Gửi request đến FastAPI Plan Service"]
+  S2 --> S3
+  S4["Validate input"]
+  S3 --> S4
+  S5["Tính BMI, BMR, TDEE, target calories, macro"]
+  S4 --> S5
+  S6["Sinh workout plan và meal plan"]
+  S5 --> S6
+  S7["Map response thành AIPlan"]
+  S6 --> S7
+  S8["Lưu kế hoạch qua Backend API"]
+  S7 --> S8
+  S9["Hiển thị kế hoạch"]
+  S8 --> S9
+  End([End])
+  S9 --> End

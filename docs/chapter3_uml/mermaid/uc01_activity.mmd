@@ -1,0 +1,18 @@
+flowchart TD
+  Start([Start])
+  S1["Mở FitnessApp"]
+  Start --> S1
+  S2["Chọn đăng nhập / đăng ký"]
+  S1 --> S2
+  S3["Nhập thông tin xác thực"]
+  S2 --> S3
+  S4["Clerk xác thực thông tin"]
+  S3 --> S4
+  S5["Ứng dụng nhận session token"]
+  S4 --> S5
+  S6["Backend giải mã JWT và lấy userId"]
+  S5 --> S6
+  S7["Điều hướng vào màn hình chính"]
+  S6 --> S7
+  End([End])
+  S7 --> End

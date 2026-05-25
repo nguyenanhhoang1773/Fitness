@@ -1,0 +1,17 @@
+@startuml
+title Sequence Diagram - UC03 Xem kế hoạch trong ngày và đánh dấu hoàn thành bài tập
+actor "Người dùng" as User
+participant "Mobile App" as MobileApp
+participant "Backend API" as BackendAPI
+participant "MongoDB" as MongoDB
+User -> MobileApp: Open Home screen
+MobileApp -> BackendAPI: GET /api/ai-plan/latest if needed
+BackendAPI -> MongoDB: Find SavedAIPlan
+MongoDB -> BackendAPI: Return plan
+BackendAPI -> MobileApp: Return planData
+User -> MobileApp: Select day and complete exercise
+MobileApp -> BackendAPI: POST /api/completions
+BackendAPI -> MongoDB: Upsert DayCompletion
+BackendAPI -> MobileApp: Return success
+MobileApp -> User: Update UI
+@enduml

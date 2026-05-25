@@ -1,0 +1,19 @@
+@startuml
+title Sequence Diagram - UC02 Tạo kế hoạch tập luyện và thực đơn bằng AI
+actor "Người dùng" as User
+participant "Mobile App" as MobileApp
+participant "FastAPI Plan Service" as PlanService
+participant "ML Artifacts" as MLArtifacts
+participant "Backend API" as BackendAPI
+participant "MongoDB" as MongoDB
+User -> MobileApp: Submit plan form
+MobileApp -> PlanService: POST /generate
+PlanService -> MLArtifacts: Use trained models and metadata
+PlanService -> MobileApp: Return generated plan
+MobileApp -> MobileApp: Map response to AIPlan
+MobileApp -> BackendAPI: POST /api/ai-plan
+BackendAPI -> MongoDB: Upsert SavedAIPlan
+MongoDB -> BackendAPI: Save result
+BackendAPI -> MobileApp: Success
+MobileApp -> User: Display plan
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+title Activity Diagram - UC06 Chat với AI Fitness Assistant
+start
+:Mở chat bubble;
+:Nhập câu hỏi;
+:Gửi message đến Backend API;
+:Truy xuất knowledge context;
+:Gọi OpenAI hoặc Anthropic;
+if (AI provider phản hồi?) then (Có)
+else (Không)
+:Hiển thị lỗi chatbot;
+stop
+endif
+:Nhận phản hồi AI;
+:Hiển thị câu trả lời;
+stop
+@enduml

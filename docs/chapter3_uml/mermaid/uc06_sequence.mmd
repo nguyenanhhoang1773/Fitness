@@ -1,0 +1,8 @@
+sequenceDiagram
+  User->>MobileApp: Send chat message
+  MobileApp->>BackendAPI: POST /api/chatbot or /api/ai/chat
+  BackendAPI->>BackendAPI: Retrieve knowledge context
+  BackendAPI->>AIProvider: Send prompt and context
+  AIProvider->>BackendAPI: Return response
+  BackendAPI->>MobileApp: Return reply/stream
+  MobileApp->>User: Display answer

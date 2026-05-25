@@ -1,0 +1,14 @@
+@startuml
+title Sequence Diagram - UC01 Đăng ký / Đăng nhập
+actor "Người dùng" as User
+participant "Mobile App" as MobileApp
+participant "Clerk" as Clerk
+participant "Backend API" as BackendAPI
+User -> MobileApp: Mở app và nhập thông tin đăng nhập
+MobileApp -> Clerk: Authenticate
+Clerk -> MobileApp: Return session token
+MobileApp -> BackendAPI: Request protected data with JWT
+BackendAPI -> BackendAPI: Decode JWT and extract sub
+BackendAPI -> MobileApp: Return user data
+MobileApp -> User: Show main tabs
+@enduml

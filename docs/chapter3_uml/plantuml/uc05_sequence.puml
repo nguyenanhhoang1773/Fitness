@@ -1,0 +1,15 @@
+@startuml
+title Sequence Diagram - UC05 Tra cứu thư viện bài tập và món ăn
+actor "Người dùng" as User
+participant "Mobile App" as MobileApp
+participant "Backend API" as BackendAPI
+participant "MongoDB" as MongoDB
+User -> MobileApp: Apply filters/search
+MobileApp -> BackendAPI: GET /api/exercises or /api/foods
+BackendAPI -> MongoDB: Query with filters and pagination
+MongoDB -> BackendAPI: Return matching documents
+BackendAPI -> MobileApp: Return items and total
+MobileApp -> User: Render cards
+User -> MobileApp: Tap item
+MobileApp -> User: Show detail sheet
+@enduml
