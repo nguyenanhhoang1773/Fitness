@@ -11,7 +11,7 @@ import type { AIPlan, Exercise, WorkoutDay, FoodItem, DayMeals } from '../../sto
 // ─── Constants ────────────────────────────────────────────────────────────────
 
 const PLAN_SERVICE_URL = process.env.EXPO_PUBLIC_PLAN_SERVICE_URL ?? 'http://localhost:8000'
-const DAY_LABELS       = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+const DAY_LABELS       = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7']
 
 const GOAL_OPTIONS = [
   { key: 'giảm cân',        label: 'Giảm cân' },
@@ -36,12 +36,24 @@ const LOCATION_OPTIONS = [
 
 // ─── Utilities (shared plan mapping logic) ────────────────────────────────────
 
-function getMondayOfWeek(): Date {
-  const now  = new Date()
-  const diff = now.getDay() === 0 ? -6 : 1 - now.getDay()
-  const d    = new Date(now)
-  d.setDate(now.getDate() + diff)
+function startOfDay(from = new Date()): Date {
+  const d = new Date(from)
+  d.setHours(0, 0, 0, 0)
   return d
+}
+
+function addDays(from: Date, days: number): Date {
+  const d = new Date(from)
+  d.setDate(from.getDate() + days)
+  return d
+}
+
+function toDateStr(d: Date): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}
+
+function getDayLabel(d: Date): string {
+  return DAY_LABELS[d.getDay()]
 }
 
 function translateMuscle(group: string): string {
@@ -76,13 +88,13 @@ function deriveFocus(exercises: Exercise[]): string {
   return 'Toàn thân'
 }
 
-export function mapApiResponse(data: any): AIPlan {
-  const monday = getMondayOfWeek()
+export function mapApiResponse(data: any, planStart = new Date()): AIPlan {
+  const startDate = startOfDay(planStart)
 
   const workout_days: WorkoutDay[] = Object.entries(data.workout_plan)
     .sort(([a], [b]) => parseInt(a) - parseInt(b))
     .map(([, d]: [string, any], idx) => {
-      const date    = new Date(monday); date.setDate(monday.getDate() + idx)
+      const date    = addDays(startDate, idx)
       const isRest  = d.type === 'rest'
       const exercises: Exercise[] = isRest ? [] : (d.exercises ?? []).map((ex: any) => ({
         id:            ex.exercise_id ?? '',
@@ -94,8 +106,9 @@ export function mapApiResponse(data: any): AIPlan {
         calories_burn: ex.calories_burn ?? 0,
       }))
       return {
-        label:    DAY_LABELS[idx],
+        label:    getDayLabel(date),
         num:      date.getDate(),
+        date:     toDateStr(date),
         type:     d.type,
         focus:    isRest ? 'Nghỉ ngơi' : deriveFocus(exercises),
         duration: exercises.reduce((s, e) => s + e.duration_min, 0),
@@ -107,10 +120,11 @@ export function mapApiResponse(data: any): AIPlan {
   const meal_days: DayMeals[] = Object.entries(data.meal_plan)
     .sort(([a], [b]) => parseInt(a) - parseInt(b))
     .map(([, d]: [string, any], idx) => {
-      const date = new Date(monday); date.setDate(monday.getDate() + idx)
+      const date = addDays(startDate, idx)
       return {
-        label:            DAY_LABELS[idx],
+        label:            getDayLabel(date),
         num:              date.getDate(),
+        date:             toDateStr(date),
         breakfast:        mapFoodItems(d.breakfast),
         lunch:            mapFoodItems(d.lunch),
         dinner:           mapFoodItems(d.dinner),
@@ -126,6 +140,8 @@ export function mapApiResponse(data: any): AIPlan {
     })
 
   return {
+    week_start: toDateStr(startDate),
+    created_at: new Date().toISOString(),
     health_metrics: {
       bmi:             data.health_metrics.bmi,
       bmi_status:      data.health_metrics.bmi_status,

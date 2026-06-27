@@ -16,20 +16,37 @@ import ChatBubble from '../../components/chatbot/ChatBubble'
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
-const DAY_LABELS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+const DAY_LABELS = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7']
 
-function getMondayOfWeek(from = new Date()): Date {
-  const now  = new Date(from)
-  const diff = now.getDay() === 0 ? -6 : 1 - now.getDay()
-  const d    = new Date(now)
-  d.setDate(now.getDate() + diff)
+function startOfDay(from = new Date()): Date {
+  const d = new Date(from)
   d.setHours(0, 0, 0, 0)
   return d
 }
 
-function getTodayIdx(from = new Date()): number {
-  const d = from.getDay()
-  return d === 0 ? 6 : d - 1
+function addDays(from: Date, days: number): Date {
+  const d = new Date(from)
+  d.setDate(from.getDate() + days)
+  return d
+}
+
+function dateFromKey(value?: string): Date | null {
+  if (!value) return null
+  const [year, month, day] = value.split('-').map(Number)
+  if (!year || !month || !day) return null
+  return new Date(year, month - 1, day)
+}
+
+function getPlanDates(plan: AIPlan | null, fallback = new Date()): Date[] {
+  const firstDate = dateFromKey(plan?.week_start)
+    ?? dateFromKey(plan?.workout_days?.[0]?.date)
+    ?? startOfDay(fallback)
+  return Array.from({ length: 7 }, (_, idx) => addDays(firstDate, idx))
+}
+
+function getDateIdxInPlan(dates: Date[], date = new Date()): number {
+  const key = toDateStr(date)
+  return dates.findIndex(day => toDateStr(day) === key)
 }
 
 function getMealStyle(type: string) {
@@ -83,7 +100,7 @@ function WeekStrip({
             onPress={() => onSelect(idx)}
             activeOpacity={0.75}
           >
-            <Text style={[s.stripLabel, isSelected && s.stripLabelActive]}>{DAY_LABELS[idx]}</Text>
+            <Text style={[s.stripLabel, isSelected && s.stripLabelActive]}>{wDay?.label ?? DAY_LABELS[date.getDay()]}</Text>
             <Text style={[s.stripNum,   isSelected && s.stripNumActive]}>{date.getDate()}</Text>
             {hasDot
               ? <View style={[s.stripDot, isSelected && { backgroundColor: '#fff' }]} />
@@ -107,8 +124,9 @@ export default function HomeScreen() {
   const authFetchRef           = useRef(authFetch)
   const [now, setNow]          = useState(() => new Date())
   const todayKey               = toDateStr(now)
-  const todayIdx               = getTodayIdx(now)
-  const [selectedIdx, setSelectedIdx] = useState(() => getTodayIdx())
+  const weekDates              = getPlanDates(aiPlan, now)
+  const todayIdx               = getDateIdxInPlan(weekDates, now)
+  const [selectedIdx, setSelectedIdx] = useState(0)
 
   useEffect(() => {
     authFetchRef.current = authFetch
@@ -124,7 +142,6 @@ export default function HomeScreen() {
   useFocusEffect(useCallback(() => {
     const freshNow = new Date()
     setNow(freshNow)
-    setSelectedIdx(getTodayIdx(freshNow))
     refreshLatestPlan()
     const refreshTimer = setInterval(refreshLatestPlan, 30000)
     return () => clearInterval(refreshTimer)
@@ -139,17 +156,14 @@ export default function HomeScreen() {
   }, [])
 
   useEffect(() => {
-    setSelectedIdx(getTodayIdx(now))
-  }, [todayKey])
+    const idx = getDateIdxInPlan(weekDates, now)
+    setSelectedIdx(idx >= 0 ? idx : 0)
+  }, [todayKey, aiPlan?.week_start])
 
   const [showGenerate, setShowGenerate]         = useState(false)
   const [completedSet,     setCompletedSet]     = useState<Set<string>>(new Set())
   const [showCongrats,     setShowCongrats]     = useState(false)
 
-  const monday    = getMondayOfWeek(now)
-  const weekDates = Array.from({ length: 7 }, (_, i) => {
-    const d = new Date(monday); d.setDate(monday.getDate() + i); return d
-  })
   const selectedDate = weekDates[selectedIdx] ? toDateStr(weekDates[selectedIdx]) : ''
   const canCheckToday = selectedDate === todayKey
 

@@ -37,20 +37,37 @@ type FoodCandidate = {
 
 // ─── Constants ────────────────────────────────────────────────────────────────
 
-const DAY_LABELS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+const DAY_LABELS = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7']
 
-function getMondayOfWeek(from = new Date()): Date {
-  const now  = new Date(from)
-  const diff = now.getDay() === 0 ? -6 : 1 - now.getDay()
-  const d    = new Date(now)
-  d.setDate(now.getDate() + diff)
+function startOfDay(from = new Date()): Date {
+  const d = new Date(from)
   d.setHours(0, 0, 0, 0)
   return d
 }
 
-function getTodayIdx(from = new Date()): number {
-  const d = from.getDay()
-  return d === 0 ? 6 : d - 1
+function addDays(from: Date, days: number): Date {
+  const d = new Date(from)
+  d.setDate(from.getDate() + days)
+  return d
+}
+
+function dateFromKey(value?: string): Date | null {
+  if (!value) return null
+  const [year, month, day] = value.split('-').map(Number)
+  if (!year || !month || !day) return null
+  return new Date(year, month - 1, day)
+}
+
+function getPlanDates(plan: AIPlan | null, fallback = new Date()): Date[] {
+  const firstDate = dateFromKey(plan?.week_start)
+    ?? dateFromKey(plan?.workout_days?.[0]?.date)
+    ?? startOfDay(fallback)
+  return Array.from({ length: 7 }, (_, idx) => addDays(firstDate, idx))
+}
+
+function getDateIdxInPlan(dates: Date[], date = new Date()): number {
+  const key = toDateStr(date)
+  return dates.findIndex(day => toDateStr(day) === key)
 }
 
 function toDateStr(d: Date): string {
@@ -113,15 +130,12 @@ export default function MyPlanScreen() {
 
   const [now, setNow] = useState(() => new Date())
   const todayKey      = toDateStr(now)
-  const todayIdx      = getTodayIdx(now)
-  const monday        = getMondayOfWeek(now)
-  const weekDates     = Array.from({ length: 7 }, (_, i) => {
-    const d = new Date(monday); d.setDate(monday.getDate() + i); return d
-  })
+  const weekDates     = getPlanDates(aiPlan, now)
+  const todayIdx      = getDateIdxInPlan(weekDates, now)
   const weekRange     = `${toShortDate(weekDates[0])} - ${toShortDate(weekDates[6])}`
 
   const [tab,          setTab]          = useState<'workout' | 'meal'>('workout')
-  const [expandedDay,  setExpanded]     = useState<number | null>(() => getTodayIdx())
+  const [expandedDay,  setExpanded]     = useState<number | null>(0)
   const [showModal,    setShowModal]    = useState(false)
   const [editMeal,     setEditMeal]     = useState<EditMealState | null>(null)
   const [replaceItem,  setReplaceItem]  = useState<ReplaceState | null>(null)
@@ -145,7 +159,6 @@ export default function MyPlanScreen() {
   useFocusEffect(useCallback(() => {
     const freshNow = new Date()
     setNow(freshNow)
-    setExpanded(getTodayIdx(freshNow))
     refreshLatestPlan()
     const refreshTimer = setInterval(refreshLatestPlan, 30000)
     return () => clearInterval(refreshTimer)
@@ -160,8 +173,9 @@ export default function MyPlanScreen() {
   }, [])
 
   useEffect(() => {
-    setExpanded(getTodayIdx(now))
-  }, [todayKey])
+    const idx = getDateIdxInPlan(weekDates, now)
+    setExpanded(idx >= 0 ? idx : 0)
+  }, [todayKey, aiPlan?.week_start])
 
   // ── Derived stats ─────────────────────────────────────────────────────────
   const totalWorkoutDays = aiPlan?.workout_days.filter(d => d.type === 'workout').length ?? 0
@@ -564,7 +578,7 @@ export default function MyPlanScreen() {
                 activeOpacity={0.72}
               >
                 <View style={[s.dayBadge, !isRest && { backgroundColor: '#1E1B4B' }]}>
-                  <Text style={[s.dayBadgeLabel, !isRest && { color: '#a78bfa' }]}>{DAY_LABELS[idx] ?? wDay.label}</Text>
+                  <Text style={[s.dayBadgeLabel, !isRest && { color: '#a78bfa' }]}>{wDay.label ?? DAY_LABELS[currentDate.getDay()]}</Text>
                   <Text style={[s.dayBadgeNum,   !isRest && { color: '#fff' }]}>{currentDate.getDate()}</Text>
                 </View>
                 <View style={s.dayMid}>

@@ -8,7 +8,7 @@ export type Exercise = {
 }
 
 export type WorkoutDay = {
-  label: string; num: number; type: 'workout' | 'rest'
+  label: string; num: number; date?: string; type: 'workout' | 'rest'
   focus: string; duration: number; calBurn: number; exercises: Exercise[]
 }
 
@@ -19,7 +19,7 @@ export type FoodItem = {
 }
 
 export type DayMeals = {
-  label: string; num: number
+  label: string; num: number; date?: string
   breakfast: FoodItem[]; lunch: FoodItem[]; dinner: FoodItem[]
   total_calories: number; total_protein_g: number; total_carb_g: number
   total_fat_g: number; total_fiber_g: number
@@ -32,6 +32,8 @@ export type WeeklySummary = {
 }
 
 export type AIPlan = {
+  week_start?: string
+  created_at?: string
   health_metrics: {
     bmi: number; bmi_status: string; bmr: number; tdee: number
     target_calories: number
