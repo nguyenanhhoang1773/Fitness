@@ -193,12 +193,11 @@ export default function GeneratePlanModal({ visible, onClose, onSuccess }: Props
       }
       const data   = await resp.json()
       const mapped = mapApiResponse(data)
-      onSuccess(mapped)
-      // Save to DB in background (don't block UI)
-      authFetch('/api/ai-plan', {
+      const saved = await authFetch<{ planData: AIPlan }>('/api/ai-plan', {
         method: 'POST',
         body:   JSON.stringify({ planData: mapped }),
-      }).catch(() => {}) // silent — offline/unauthed still works
+      })
+      onSuccess(saved.planData ?? mapped)
     } catch (err: any) {
       setError(err.message ?? 'Không thể kết nối đến server. Kiểm tra plan service đang chạy.')
     } finally {

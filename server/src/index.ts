@@ -17,6 +17,7 @@ import scheduleRouter   from './routes/schedule'
 import chatbotRouter    from './routes/chatbot'
 import aiPlanRouter     from './routes/ai-plan'
 import completionsRouter from './routes/completions'
+import adminRouter      from './routes/admin'
 
 const app = express()
 
@@ -37,14 +38,16 @@ app.use('/api/schedule',  scheduleRouter)
 app.use('/api/chatbot',   chatbotRouter)
 app.use('/api/ai-plan',    aiPlanRouter)
 app.use('/api/completions', completionsRouter)
+app.use('/api/admin',      adminRouter)
 
 app.use(errorHandler)
 
 const PORT = process.env.PORT ?? 3001
+const HOST = process.env.HOST ?? '0.0.0.0'
 
 connectDB()
   .then(() => {
-    app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`))
+    app.listen(Number(PORT), HOST, () => console.log(`Server running on http://${HOST}:${PORT}`))
   })
   .catch(err => {
     console.error('Failed to connect to MongoDB:', err)

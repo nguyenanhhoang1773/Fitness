@@ -1,18 +1,18 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useCallback, useRef } from 'react'
 import {
   View, Text, ScrollView, TouchableOpacity, TextInput,
   StyleSheet, SafeAreaView, StatusBar, Modal, KeyboardAvoidingView, Platform,
+  ActivityIndicator,
 } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
+import { useFocusEffect } from '@react-navigation/native'
+import { useAuth } from '@clerk/clerk-expo'
+import { useRouter } from 'expo-router'
 import { colors } from '../../constants/colors'
 import { useApi } from '../../lib/api'
 import { useAppStore } from '../../store/useAppStore'
-import type { AIPlan, FoodItem } from '../../store/useAppStore'
+import type { AIPlan, Exercise, FoodItem } from '../../store/useAppStore'
 import GeneratePlanModal from '../../components/ai/GeneratePlanModal'
-import ExerciseDetailSheet from '../../components/detail/ExerciseDetailSheet'
-import FoodDetailSheet from '../../components/detail/FoodDetailSheet'
-import type { ExerciseDetailItem } from '../../components/detail/ExerciseDetailSheet'
-import type { FoodDetailItem } from '../../components/detail/FoodDetailSheet'
 
 // ─── Local types ──────────────────────────────────────────────────────────────
 
@@ -21,9 +21,45 @@ type EditMealState = {
   itemIdx: number; serving: string; originalItem: FoodItem
 }
 
+type ReplaceState =
+  | { kind: 'exercise'; dayLabel: string; itemIdx: number; originalItem: Exercise }
+  | { kind: 'food'; dayLabel: string; mealType: 'breakfast' | 'lunch' | 'dinner'; itemIdx: number; originalItem: FoodItem }
+
+type ExerciseCandidate = {
+  _id: string; name: string; name_vi?: string; muscle_group: string; difficulty: string
+  equipment: string; calories_burn_per_min: number
+}
+
+type FoodCandidate = {
+  _id?: string; food_id?: number; name: string; category: string
+  calories_100g: number; protein_100g: number; carb_100g: number; fat_100g: number; fiber_100g?: number
+}
+
 // ─── Constants ────────────────────────────────────────────────────────────────
 
 const DAY_LABELS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
+
+function getMondayOfWeek(from = new Date()): Date {
+  const now  = new Date(from)
+  const diff = now.getDay() === 0 ? -6 : 1 - now.getDay()
+  const d    = new Date(now)
+  d.setDate(now.getDate() + diff)
+  d.setHours(0, 0, 0, 0)
+  return d
+}
+
+function getTodayIdx(from = new Date()): number {
+  const d = from.getDay()
+  return d === 0 ? 6 : d - 1
+}
+
+function toDateStr(d: Date): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}
+
+function toShortDate(d: Date): string {
+  return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`
+}
 
 const GOAL_ADJUSTMENT: Record<string, number> = {
   'giảm cân': -400, 'tăng cân': +350, 'tăng cơ giảm mỡ': -100, 'duy trì': 0,
@@ -71,22 +107,61 @@ const FOOD_CATEGORY_CFG: Record<string, FoodCategoryCfg> = {
 export default function MyPlanScreen() {
   const { aiPlan, setAIPlan } = useAppStore()
   const { authFetch }         = useApi()
+  const { isSignedIn }        = useAuth()
+  const router                = useRouter()
+  const authFetchRef          = useRef(authFetch)
 
-  // Load saved plan from DB on first mount if Zustand is empty
-  useEffect(() => {
-    if (aiPlan) return
-    authFetch<{ planData: AIPlan }>('/api/ai-plan/latest')
-      .then(data => { if (data?.planData) setAIPlan(data.planData) })
-      .catch(() => {})
-  }, [])
+  const [now, setNow] = useState(() => new Date())
+  const todayKey      = toDateStr(now)
+  const todayIdx      = getTodayIdx(now)
+  const monday        = getMondayOfWeek(now)
+  const weekDates     = Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(monday); d.setDate(monday.getDate() + i); return d
+  })
+  const weekRange     = `${toShortDate(weekDates[0])} - ${toShortDate(weekDates[6])}`
 
   const [tab,          setTab]          = useState<'workout' | 'meal'>('workout')
-  const [expandedDay,  setExpanded]     = useState<number | null>(null)
+  const [expandedDay,  setExpanded]     = useState<number | null>(() => getTodayIdx())
   const [showModal,    setShowModal]    = useState(false)
   const [editMeal,     setEditMeal]     = useState<EditMealState | null>(null)
+  const [replaceItem,  setReplaceItem]  = useState<ReplaceState | null>(null)
+  const [replaceQuery, setReplaceQuery] = useState('')
+  const [replaceLoading, setReplaceLoading] = useState(false)
+  const [exerciseOptions, setExerciseOptions] = useState<ExerciseCandidate[]>([])
+  const [foodOptions, setFoodOptions] = useState<FoodCandidate[]>([])
   const [showInsights, setShowInsights] = useState(false)
-  const [selectedExercise, setSelectedExercise] = useState<ExerciseDetailItem | null>(null)
-  const [selectedFood,     setSelectedFood]     = useState<FoodDetailItem | null>(null)
+
+  useEffect(() => {
+    authFetchRef.current = authFetch
+  }, [authFetch])
+
+  const refreshLatestPlan = useCallback(() => {
+    if (!isSignedIn) return
+    authFetchRef.current<{ planData: AIPlan }>('/api/ai-plan/latest')
+      .then(data => { if (data?.planData) setAIPlan(data.planData) })
+      .catch(() => {})
+  }, [isSignedIn, setAIPlan])
+
+  useFocusEffect(useCallback(() => {
+    const freshNow = new Date()
+    setNow(freshNow)
+    setExpanded(getTodayIdx(freshNow))
+    refreshLatestPlan()
+    const refreshTimer = setInterval(refreshLatestPlan, 30000)
+    return () => clearInterval(refreshTimer)
+  }, [refreshLatestPlan]))
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      const freshNow = new Date()
+      setNow(prev => toDateStr(prev) === toDateStr(freshNow) ? prev : freshNow)
+    }, 60000)
+    return () => clearInterval(timer)
+  }, [])
+
+  useEffect(() => {
+    setExpanded(getTodayIdx(now))
+  }, [todayKey])
 
   // ── Derived stats ─────────────────────────────────────────────────────────
   const totalWorkoutDays = aiPlan?.workout_days.filter(d => d.type === 'workout').length ?? 0
@@ -112,6 +187,48 @@ export default function MyPlanScreen() {
   function openEditMeal(dayLabel: string, mealType: 'breakfast' | 'lunch' | 'dinner', itemIdx: number, item: FoodItem) {
     setEditMeal({ dayLabel, mealType, itemIdx, serving: String(item.serving_g), originalItem: item })
   }
+
+  function openReplaceItem(state: ReplaceState) {
+    setReplaceItem(state)
+    setReplaceQuery('')
+    setExerciseOptions([])
+    setFoodOptions([])
+  }
+
+  useEffect(() => {
+    if (!replaceItem) return
+    let cancelled = false
+    const timer = setTimeout(() => {
+      setReplaceLoading(true)
+      const path = replaceItem.kind === 'exercise'
+        ? `/api/exercises?${new URLSearchParams({
+            limit: '30',
+            ...(replaceQuery ? { name: replaceQuery } : {}),
+          })}`
+        : `/api/foods?${new URLSearchParams({
+            limit: '30',
+            ...(replaceQuery ? { name: replaceQuery } : {}),
+          })}`
+
+      authFetchRef.current<any>(path)
+        .then(data => {
+          if (cancelled) return
+          if (replaceItem.kind === 'exercise') setExerciseOptions(data.items ?? [])
+          else setFoodOptions(data.items ?? [])
+        })
+        .catch(() => {
+          if (cancelled) return
+          if (replaceItem.kind === 'exercise') setExerciseOptions([])
+          else setFoodOptions([])
+        })
+        .finally(() => { if (!cancelled) setReplaceLoading(false) })
+    }, 250)
+
+    return () => {
+      cancelled = true
+      clearTimeout(timer)
+    }
+  }, [replaceItem, replaceQuery])
 
   function applyMealEdit() {
     if (!editMeal || !aiPlan) return
@@ -149,9 +266,112 @@ export default function MyPlanScreen() {
     setEditMeal(null)
   }
 
+  function applyExerciseReplace(candidate: ExerciseCandidate) {
+    if (!replaceItem || replaceItem.kind !== 'exercise' || !aiPlan) return
+    const duration = replaceItem.originalItem.duration_min
+    const calPerMin = Number(candidate.calories_burn_per_min) || 0
+    const updatedExercise: Exercise = {
+      id: candidate._id,
+      name: candidate.name_vi || candidate.name,
+      muscle: candidate.muscle_group || replaceItem.originalItem.muscle,
+      difficulty: candidate.difficulty || replaceItem.originalItem.difficulty,
+      equipment: candidate.equipment || replaceItem.originalItem.equipment,
+      duration_min: duration,
+      calories_burn: Math.round(calPerMin * duration),
+    }
+    const newPlan: AIPlan = {
+      ...aiPlan,
+      workout_days: aiPlan.workout_days.map(day => {
+        if (day.label !== replaceItem.dayLabel) return day
+        const exercises = day.exercises.map((ex, idx) =>
+          idx === replaceItem.itemIdx ? updatedExercise : ex,
+        )
+        return {
+          ...day,
+          exercises,
+          calBurn: exercises.reduce((sum, ex) => sum + ex.calories_burn, 0),
+        }
+      }),
+    }
+    setAIPlan(newPlan)
+    setReplaceItem(null)
+  }
+
+  function applyFoodReplace(candidate: FoodCandidate) {
+    if (!replaceItem || replaceItem.kind !== 'food' || !aiPlan) return
+    const serving = replaceItem.originalItem.serving_g
+    const ratio = serving / 100
+    const round1 = (n: number) => Math.round(n * 10) / 10
+    const updatedFood: FoodItem = {
+      food_id: candidate.food_id ?? replaceItem.originalItem.food_id,
+      name: candidate.name,
+      serving_g: serving,
+      calories: round1((candidate.calories_100g ?? 0) * ratio),
+      protein_g: round1((candidate.protein_100g ?? 0) * ratio),
+      carb_g: round1((candidate.carb_100g ?? 0) * ratio),
+      fat_g: round1((candidate.fat_100g ?? 0) * ratio),
+      fiber_g: round1((candidate.fiber_100g ?? 0) * ratio),
+      category: candidate.category || replaceItem.originalItem.category,
+    }
+    const newPlan: AIPlan = {
+      ...aiPlan,
+      meal_days: aiPlan.meal_days.map(day => {
+        if (day.label !== replaceItem.dayLabel) return day
+        const updated = day[replaceItem.mealType].map((item, idx) =>
+          idx === replaceItem.itemIdx ? updatedFood : item,
+        )
+        const updDay = { ...day, [replaceItem.mealType]: updated }
+        const all = [...updDay.breakfast, ...updDay.lunch, ...updDay.dinner]
+        return {
+          ...updDay,
+          total_calories: round1(all.reduce((s, f) => s + f.calories, 0)),
+          total_protein_g: round1(all.reduce((s, f) => s + f.protein_g, 0)),
+          total_carb_g: round1(all.reduce((s, f) => s + f.carb_g, 0)),
+          total_fat_g: round1(all.reduce((s, f) => s + f.fat_g, 0)),
+          total_fiber_g: round1(all.reduce((s, f) => s + (f.fiber_g ?? 0), 0)),
+        }
+      }),
+    }
+    setAIPlan(newPlan)
+    setReplaceItem(null)
+  }
+
   const previewCalories = editMeal
     ? Math.round(editMeal.originalItem.calories * (parseFloat(editMeal.serving) / editMeal.originalItem.serving_g) * 10) / 10
     : 0
+
+  const openExerciseDetail = useCallback((ex: {
+    name: string; muscle: string; difficulty: string; equipment: string; duration_min: number; calories_burn: number
+  }) => {
+    router.push({
+      pathname: '/exercise-detail',
+      params: {
+        name: ex.name,
+        muscle: ex.muscle,
+        difficulty: ex.difficulty,
+        equipment: ex.equipment,
+        duration: String(ex.duration_min ?? 0),
+        caloriesBurn: String(ex.calories_burn ?? 0),
+      },
+    } as any)
+  }, [router])
+
+  const openFoodDetail = useCallback((food: FoodItem) => {
+    router.push({
+      pathname: '/food-detail',
+      params: {
+        name: food.name,
+        category: food.category ?? '',
+        serving: String(food.serving_g ?? 0),
+        calories: String(food.calories ?? 0),
+        protein: String(food.protein_g ?? 0),
+        carbs: String(food.carb_g ?? 0),
+        fat: String(food.fat_g ?? 0),
+        fiber: String(food.fiber_g ?? 0),
+        isPerHundredG: 'false',
+      },
+    } as any)
+  }, [router])
 
   // ── Render ────────────────────────────────────────────────────────────────
 
@@ -168,7 +388,7 @@ export default function MyPlanScreen() {
           </TouchableOpacity>
           <View style={{ alignItems: 'center' }}>
             <Text style={s.weekLabel}>Kế hoạch của tôi</Text>
-            {aiPlan && <Text style={s.weekRange}>{aiPlan.plan_label} · {aiPlan.workout_location}</Text>}
+            {aiPlan && <Text style={s.weekRange}>{weekRange} · {aiPlan.workout_location}</Text>}
           </View>
           <TouchableOpacity style={s.weekArrow}>
             <Ionicons name="chevron-forward-outline" size={20} color={colors.dark} />
@@ -326,25 +546,26 @@ export default function MyPlanScreen() {
         )}
 
         {/* Day list */}
-        {aiPlan?.workout_days.map(wDay => {
-          const mDay   = aiPlan.meal_days.find(m => m.label === wDay.label)!
-          const isOpen = expandedDay === wDay.num
-          const isRest = wDay.focus === 'Nghỉ ngơi'
+        {aiPlan?.workout_days.map((wDay, idx) => {
+          const currentDate = weekDates[idx] ?? new Date()
+          const mDay   = aiPlan.meal_days[idx] ?? aiPlan.meal_days.find(m => m.label === wDay.label)
+          const isOpen = expandedDay === idx
+          const isRest = wDay.type === 'rest' || wDay.focus === 'Nghỉ ngơi'
           const count  = tab === 'workout'
             ? (isRest ? 0 : wDay.exercises.length)
             : (mDay ? mDay.breakfast.length + mDay.lunch.length + mDay.dinner.length : 0)
           const focusCfg = FOCUS_CFG[wDay.focus] ?? { icon: 'ellipse-outline' as any, color: colors.textMuted }
 
           return (
-            <View key={wDay.num} style={s.dayCard}>
+            <View key={`${wDay.label}-${idx}`} style={[s.dayCard, idx === todayIdx && s.dayCardToday]}>
               <TouchableOpacity
                 style={s.dayRow}
-                onPress={() => setExpanded(isOpen ? null : wDay.num)}
+                onPress={() => setExpanded(isOpen ? null : idx)}
                 activeOpacity={0.72}
               >
                 <View style={[s.dayBadge, !isRest && { backgroundColor: '#1E1B4B' }]}>
-                  <Text style={[s.dayBadgeLabel, !isRest && { color: '#a78bfa' }]}>{wDay.label}</Text>
-                  <Text style={[s.dayBadgeNum,   !isRest && { color: '#fff' }]}>{wDay.num}</Text>
+                  <Text style={[s.dayBadgeLabel, !isRest && { color: '#a78bfa' }]}>{DAY_LABELS[idx] ?? wDay.label}</Text>
+                  <Text style={[s.dayBadgeNum,   !isRest && { color: '#fff' }]}>{currentDate.getDate()}</Text>
                 </View>
                 <View style={s.dayMid}>
                   <View style={s.focusRow}>
@@ -368,10 +589,12 @@ export default function MyPlanScreen() {
                 <View style={s.detail}>
                   {tab === 'workout' ? (
                     wDay.exercises.map((ex, i) => (
-                      <ExerciseRow key={i} ex={ex} onPress={() => setSelectedExercise({
-                        name: ex.name, muscle: ex.muscle, difficulty: ex.difficulty,
-                        equipment: ex.equipment, duration_min: ex.duration_min, calories_burn: ex.calories_burn,
-                      })} />
+                      <ExerciseRow
+                        key={i}
+                        ex={ex}
+                        onPress={() => openExerciseDetail(ex)}
+                        onReplace={() => openReplaceItem({ kind: 'exercise', dayLabel: wDay.label, itemIdx: i, originalItem: ex })}
+                      />
                     ))
                   ) : (
                     mDay && (
@@ -400,13 +623,7 @@ export default function MyPlanScreen() {
                                 return (
                                   <TouchableOpacity
                                     key={i} style={s.foodCard} activeOpacity={0.78}
-                                    onPress={() => setSelectedFood({
-                                      name: f.name, category: f.category,
-                                      serving_g: f.serving_g, calories: f.calories,
-                                      protein_g: f.protein_g, carb_g: f.carb_g,
-                                      fat_g: f.fat_g, fiber_g: f.fiber_g,
-                                      isPerHundredG: false,
-                                    })}
+                                    onPress={() => openFoodDetail(f)}
                                   >
                                     <View style={[s.foodIconCircle, { backgroundColor: foodCfg.iconBg }]}>
                                       <Ionicons name={foodCfg.icon} size={16} color={foodCfg.iconColor} />
@@ -428,6 +645,13 @@ export default function MyPlanScreen() {
                                       <Text style={s.foodMeta}>{f.serving_g}g</Text>
                                       <Text style={s.foodCal}>{f.calories} kcal</Text>
                                       <TouchableOpacity
+                                        style={s.swapBtn}
+                                        onPress={(e) => { e.stopPropagation?.(); openReplaceItem({ kind: 'food', dayLabel: mDay.label, mealType: type, itemIdx: i, originalItem: f }) }}
+                                        activeOpacity={0.7}
+                                      >
+                                        <Ionicons name="swap-horizontal-outline" size={13} color="#10B981" />
+                                      </TouchableOpacity>
+                                      <TouchableOpacity
                                         style={s.editBtn}
                                         onPress={(e) => { e.stopPropagation?.(); openEditMeal(mDay.label, type, i, f) }}
                                         activeOpacity={0.7}
@@ -441,6 +665,41 @@ export default function MyPlanScreen() {
                             </View>
                           )
                         })}
+                        {(() => {
+                          const baseTarget = aiPlan.health_metrics.target_calories || 0
+                          const snackCalories = Math.max(
+                            0,
+                            Math.round(baseTarget - (mDay.total_calories || 0) + (mDay.workout_calories || 0)),
+                          )
+                          return (
+                            <View style={s.mealSection}>
+                              <View style={s.mealTypeHeader}>
+                                <View style={[s.mealTypeIconCircle, { backgroundColor: colors.iconPink }]}>
+                                  <Ionicons name="nutrition-outline" size={13} color="#DB2777" />
+                                </View>
+                                <Text style={[s.mealTypeText, { color: '#DB2777' }]}>Bữa phụ</Text>
+                                <View style={[s.mealCountBadge, { backgroundColor: colors.iconPink }]}>
+                                  <Text style={[s.mealCountText, { color: '#DB2777' }]}>gợi ý</Text>
+                                </View>
+                              </View>
+                              <View style={s.snackCard}>
+                                <View style={s.snackIconCircle}>
+                                  <Ionicons name="add-circle-outline" size={18} color="#DB2777" />
+                                </View>
+                                <View style={{ flex: 1 }}>
+                                  <Text style={s.snackTitle}>Calo có thể nạp thêm</Text>
+                                  <Text style={s.snackFormula}>
+                                    Mục tiêu {Math.round(baseTarget)} - đã ăn {Math.round(mDay.total_calories || 0)} + tập {Math.round(mDay.workout_calories || 0)}
+                                  </Text>
+                                </View>
+                                <View style={s.snackRight}>
+                                  <Text style={s.snackCalories}>{snackCalories}</Text>
+                                  <Text style={s.snackUnit}>kcal</Text>
+                                </View>
+                              </View>
+                            </View>
+                          )
+                        })()}
                         <View style={s.macroSummary}>
                           <Text style={s.macroItem}>P <Text style={{ color: '#4ADE80', fontWeight: '700' }}>{mDay.total_protein_g}g</Text></Text>
                           <Text style={s.macroItem}>C <Text style={{ color: '#FBBF24', fontWeight: '700' }}>{mDay.total_carb_g}g</Text></Text>
@@ -480,10 +739,6 @@ export default function MyPlanScreen() {
 
         <View style={{ height: 110 }} />
       </ScrollView>
-
-      {/* ── Detail Sheets ───────────────────────────────────────────────── */}
-      <ExerciseDetailSheet item={selectedExercise} onClose={() => setSelectedExercise(null)} />
-      <FoodDetailSheet     item={selectedFood}     onClose={() => setSelectedFood(null)} />
 
       {/* ── Generate Plan Modal ─────────────────────────────────────────── */}
       <GeneratePlanModal
@@ -535,6 +790,92 @@ export default function MyPlanScreen() {
           </View>
         </KeyboardAvoidingView>
       </Modal>
+
+      <Modal visible={replaceItem !== null} animationType="slide" transparent>
+        <View style={s.modalOverlay}>
+          <View style={[s.modalSheet, { maxHeight: '82%' }]}>
+            <View style={s.modalHandle} />
+            <View style={s.replaceHeader}>
+              <View style={{ flex: 1 }}>
+                <Text style={s.modalTitle}>
+                  {replaceItem?.kind === 'exercise' ? 'Thay doi bai tap' : 'Thay doi mon an'}
+                </Text>
+                <Text style={s.replaceSub} numberOfLines={1}>
+                  {replaceItem?.originalItem.name}
+                </Text>
+              </View>
+              <TouchableOpacity style={s.closeCircle} onPress={() => setReplaceItem(null)}>
+                <Ionicons name="close-outline" size={20} color={colors.dark} />
+              </TouchableOpacity>
+            </View>
+
+            <View style={s.replaceSearch}>
+              <Ionicons name="search-outline" size={16} color={colors.textMuted} />
+              <TextInput
+                style={s.replaceSearchInput}
+                placeholder={replaceItem?.kind === 'exercise' ? 'Tim bai tap...' : 'Tim mon an...'}
+                placeholderTextColor={colors.textMuted}
+                value={replaceQuery}
+                onChangeText={setReplaceQuery}
+              />
+              {replaceQuery.length > 0 ? (
+                <TouchableOpacity onPress={() => setReplaceQuery('')}>
+                  <Ionicons name="close-circle" size={16} color={colors.textMuted} />
+                </TouchableOpacity>
+              ) : null}
+            </View>
+
+            {replaceLoading ? (
+              <ActivityIndicator color={colors.primary} style={{ marginVertical: 24 }} />
+            ) : (
+              <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={s.replaceList}>
+                {replaceItem?.kind === 'exercise' ? (
+                  exerciseOptions.length ? exerciseOptions.map(item => {
+                    const name = item.name_vi || item.name
+                    const diffCfg = DIFFICULTY_CFG[item.difficulty] ?? DIFFICULTY_CFG.beginner
+                    return (
+                      <TouchableOpacity key={item._id} style={s.replaceOption} onPress={() => applyExerciseReplace(item)} activeOpacity={0.78}>
+                        <View style={[s.replaceIcon, { backgroundColor: colors.iconBlue }]}>
+                          <Ionicons name="barbell-outline" size={16} color="#3B82F6" />
+                        </View>
+                        <View style={{ flex: 1 }}>
+                          <Text style={s.replaceName} numberOfLines={1}>{name}</Text>
+                          <Text style={s.replaceMeta} numberOfLines={1}>
+                            {item.muscle_group || 'Workout'} · {EQUIPMENT_LABEL[item.equipment] || item.equipment || 'No equipment'}
+                          </Text>
+                        </View>
+                        <View style={[s.equipBadge, { backgroundColor: diffCfg.bg }]}>
+                          <Text style={[s.equipText, { color: diffCfg.text }]}>{diffCfg.label}</Text>
+                        </View>
+                      </TouchableOpacity>
+                    )
+                  }) : <Text style={s.replaceEmpty}>Khong co bai tap phu hop</Text>
+                ) : (
+                  foodOptions.length ? foodOptions.map(item => {
+                    const cat = item.category ?? 'Mon chinh'
+                    return (
+                      <TouchableOpacity key={item._id ?? item.name} style={s.replaceOption} onPress={() => applyFoodReplace(item)} activeOpacity={0.78}>
+                        <View style={[s.replaceIcon, { backgroundColor: colors.iconGreen }]}>
+                          <Ionicons name="restaurant-outline" size={16} color="#10B981" />
+                        </View>
+                        <View style={{ flex: 1 }}>
+                          <Text style={s.replaceName} numberOfLines={1}>{item.name}</Text>
+                          <Text style={s.replaceMeta} numberOfLines={1}>
+                            {Math.round(item.calories_100g ?? 0)} kcal/100g · P{Math.round(item.protein_100g ?? 0)} C{Math.round(item.carb_100g ?? 0)} F{Math.round(item.fat_100g ?? 0)}
+                          </Text>
+                        </View>
+                        <View style={s.foodCatBadge}>
+                          <Text style={s.foodCatText}>{cat}</Text>
+                        </View>
+                      </TouchableOpacity>
+                    )
+                  }) : <Text style={s.replaceEmpty}>Khong co mon an phu hop</Text>
+                )}
+              </ScrollView>
+            )}
+          </View>
+        </View>
+      </Modal>
     </SafeAreaView>
   )
 }
@@ -572,9 +913,10 @@ const DIFFICULTY_CFG: Record<string, { label: string; bg: string; text: string }
   advanced:     { label: 'Nâng cao',  bg: colors.pink,        text: '#DB2777' },
 }
 
-function ExerciseRow({ ex, onPress }: {
+function ExerciseRow({ ex, onPress, onReplace }: {
   ex: { name: string; muscle: string; difficulty: string; equipment: string; duration_min: number; calories_burn: number }
   onPress?: () => void
+  onReplace?: () => void
 }) {
   const icon     = MUSCLE_ICON[ex.muscle] ?? 'fitness-outline'
   const isCardio = ex.muscle === 'Cardio'
@@ -592,6 +934,15 @@ function ExerciseRow({ ex, onPress }: {
         <View style={[s.equipBadge, { backgroundColor: diffCfg.bg }]}>
           <Text style={[s.equipText, { color: diffCfg.text }]}>{diffCfg.label}</Text>
         </View>
+        {onReplace ? (
+          <TouchableOpacity
+            style={s.exSwapBtn}
+            onPress={(e) => { e.stopPropagation?.(); onReplace() }}
+            activeOpacity={0.75}
+          >
+            <Ionicons name="swap-horizontal-outline" size={14} color="#10B981" />
+          </TouchableOpacity>
+        ) : null}
       </View>
       <View style={s.exStatsRow}>
         {ex.duration_min > 0 && (
@@ -697,6 +1048,7 @@ const s = StyleSheet.create({
     backgroundColor: colors.surface, borderRadius: 20, marginBottom: 10, overflow: 'hidden',
     shadowColor: '#1A1A2E', shadowOffset: { width: 0, height: 1 }, shadowOpacity: 0.04, shadowRadius: 6, elevation: 1,
   },
+  dayCardToday: { borderWidth: 1.5, borderColor: colors.primary },
   dayRow:       { flexDirection: 'row', alignItems: 'center', paddingVertical: 14, paddingHorizontal: 16, gap: 14 },
   dayBadge:     { width: 50, height: 50, borderRadius: 25, backgroundColor: colors.iconPurple, alignItems: 'center', justifyContent: 'center' },
   dayBadgeLabel:{ fontSize: 10, fontWeight: '600', color: colors.primary },
@@ -713,6 +1065,7 @@ const s = StyleSheet.create({
   exName:       { fontSize: 13, fontWeight: '700', color: colors.dark },
   equipBadge:   { backgroundColor: '#EDE9FE', borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2, flexShrink: 0 },
   equipText:    { fontSize: 9, fontWeight: '700', color: colors.primary },
+  exSwapBtn:    { width: 28, height: 28, borderRadius: 14, backgroundColor: '#D1FAE5', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
   exStatsRow:   { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginBottom: 4 },
   exStatChip:   {
     flexDirection: 'row', alignItems: 'center', gap: 4,
@@ -742,7 +1095,19 @@ const s = StyleSheet.create({
   foodRight:      { alignItems: 'flex-end', gap: 2, flexShrink: 0 },
   foodMeta:       { fontSize: 10, color: colors.textMuted },
   foodCal:        { fontSize: 12, fontWeight: '700', color: colors.primary },
+  swapBtn:        { width: 28, height: 28, borderRadius: 14, backgroundColor: '#D1FAE5', alignItems: 'center', justifyContent: 'center', marginTop: 2 },
   editBtn:        { width: 28, height: 28, borderRadius: 14, backgroundColor: colors.iconPurple, alignItems: 'center', justifyContent: 'center', marginTop: 2 },
+  snackCard:      {
+    flexDirection: 'row', alignItems: 'center', gap: 10,
+    backgroundColor: '#FDF2F8', borderRadius: 14, padding: 12,
+    borderWidth: 1, borderColor: '#FCE7F3',
+  },
+  snackIconCircle:{ width: 38, height: 38, borderRadius: 19, backgroundColor: '#FCE7F3', alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
+  snackTitle:     { fontSize: 13, fontWeight: '800', color: colors.dark, marginBottom: 3 },
+  snackFormula:   { fontSize: 10, color: colors.textMuted, fontWeight: '600', lineHeight: 15 },
+  snackRight:     { alignItems: 'flex-end', flexShrink: 0 },
+  snackCalories:  { fontSize: 22, fontWeight: '900', color: '#DB2777', lineHeight: 26 },
+  snackUnit:      { fontSize: 10, color: '#DB2777', fontWeight: '800' },
   macroSummary:   { flexDirection: 'row', justifyContent: 'flex-end', gap: 12, paddingTop: 8, marginTop: 4, borderTopWidth: 1, borderTopColor: '#F1F5F9' },
   macroItem:      { fontSize: 12, color: colors.textMuted },
 
@@ -774,6 +1139,27 @@ const s = StyleSheet.create({
   editSaveText:       { fontSize: 15, fontWeight: '800', color: '#fff' },
   editCancelBtn:      { flex: 1, borderWidth: 1.5, borderColor: '#E8E4F5', borderRadius: 20, paddingVertical: 14, alignItems: 'center' },
   editCancelText:     { fontSize: 15, fontWeight: '700', color: colors.textMuted },
+  replaceHeader:      { flexDirection: 'row', alignItems: 'flex-start', gap: 12, marginBottom: 12 },
+  replaceSub:         { fontSize: 12, color: colors.textMuted, fontWeight: '600', marginTop: -12 },
+  closeCircle:        { width: 36, height: 36, borderRadius: 18, backgroundColor: colors.bg, alignItems: 'center', justifyContent: 'center' },
+  replaceSearch:      {
+    flexDirection: 'row', alignItems: 'center', gap: 8,
+    backgroundColor: colors.bg, borderRadius: 14,
+    paddingHorizontal: 12, paddingVertical: 10,
+    borderWidth: 1.5, borderColor: '#E8E4F5',
+    marginBottom: 12,
+  },
+  replaceSearchInput: { flex: 1, fontSize: 14, color: colors.dark, padding: 0 },
+  replaceList:        { gap: 8, paddingBottom: 18 },
+  replaceOption:      {
+    flexDirection: 'row', alignItems: 'center', gap: 10,
+    backgroundColor: '#FAFAFA', borderRadius: 14, padding: 12,
+    borderWidth: 1, borderColor: '#F1F5F9',
+  },
+  replaceIcon:        { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center', flexShrink: 0 },
+  replaceName:        { fontSize: 13, fontWeight: '800', color: colors.dark },
+  replaceMeta:        { fontSize: 11, color: colors.textMuted, fontWeight: '600', marginTop: 3 },
+  replaceEmpty:       { textAlign: 'center', color: colors.textMuted, fontSize: 13, fontWeight: '600', marginVertical: 28 },
 
   // Insight card
   insightCard:       { backgroundColor: colors.surface, borderRadius: 22, marginBottom: 14, overflow: 'hidden', shadowColor: '#1A1A2E', shadowOffset: { width: 0, height: 2 }, shadowOpacity: 0.06, shadowRadius: 8, elevation: 2 },

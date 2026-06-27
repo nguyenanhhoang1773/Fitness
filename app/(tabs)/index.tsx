@@ -1,9 +1,10 @@
-import React, { useState, useEffect, useCallback } from 'react'
+import React, { useState, useEffect, useCallback, useRef } from 'react'
 import {
   View, Text, ScrollView, TouchableOpacity, StyleSheet,
   SafeAreaView, StatusBar, Modal,
 } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
+import { useFocusEffect } from '@react-navigation/native'
 import { useUser, useAuth } from '@clerk/clerk-expo'
 import { useRouter } from 'expo-router'
 import { colors } from '../../constants/colors'
@@ -11,26 +12,23 @@ import { useApi } from '../../lib/api'
 import { useAppStore } from '../../store/useAppStore'
 import type { WorkoutDay, DayMeals, AIPlan } from '../../store/useAppStore'
 import GeneratePlanModal from '../../components/ai/GeneratePlanModal'
-import ExerciseDetailSheet from '../../components/detail/ExerciseDetailSheet'
-import FoodDetailSheet from '../../components/detail/FoodDetailSheet'
-import type { ExerciseDetailItem } from '../../components/detail/ExerciseDetailSheet'
-import type { FoodDetailItem } from '../../components/detail/FoodDetailSheet'
 import ChatBubble from '../../components/chatbot/ChatBubble'
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 const DAY_LABELS = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN']
 
-function getMondayOfWeek(): Date {
-  const now  = new Date()
+function getMondayOfWeek(from = new Date()): Date {
+  const now  = new Date(from)
   const diff = now.getDay() === 0 ? -6 : 1 - now.getDay()
   const d    = new Date(now)
   d.setDate(now.getDate() + diff)
+  d.setHours(0, 0, 0, 0)
   return d
 }
 
-function getTodayIdx(): number {
-  const d = new Date().getDay()
+function getTodayIdx(from = new Date()): number {
+  const d = from.getDay()
   return d === 0 ? 6 : d - 1
 }
 
@@ -106,28 +104,54 @@ export default function HomeScreen() {
   const { aiPlan, setAIPlan }  = useAppStore()
   const { authFetch }          = useApi()
   const router                 = useRouter()
-  const todayIdx               = getTodayIdx()
-  const [selectedIdx, setSelectedIdx]       = useState(todayIdx)
+  const authFetchRef           = useRef(authFetch)
+  const [now, setNow]          = useState(() => new Date())
+  const todayKey               = toDateStr(now)
+  const todayIdx               = getTodayIdx(now)
+  const [selectedIdx, setSelectedIdx] = useState(() => getTodayIdx())
 
-  // Load saved plan from DB once Clerk session is confirmed ready
   useEffect(() => {
-    if (!isSignedIn || aiPlan) return
-    authFetch<{ planData: AIPlan }>('/api/ai-plan/latest')
+    authFetchRef.current = authFetch
+  }, [authFetch])
+
+  const refreshLatestPlan = useCallback(() => {
+    if (!isSignedIn) return
+    authFetchRef.current<{ planData: AIPlan }>('/api/ai-plan/latest')
       .then(data => { if (data?.planData) setAIPlan(data.planData) })
       .catch(() => {})
-  }, [isSignedIn])
+  }, [isSignedIn, setAIPlan])
+
+  useFocusEffect(useCallback(() => {
+    const freshNow = new Date()
+    setNow(freshNow)
+    setSelectedIdx(getTodayIdx(freshNow))
+    refreshLatestPlan()
+    const refreshTimer = setInterval(refreshLatestPlan, 30000)
+    return () => clearInterval(refreshTimer)
+  }, [refreshLatestPlan]))
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      const freshNow = new Date()
+      setNow(prev => toDateStr(prev) === toDateStr(freshNow) ? prev : freshNow)
+    }, 60000)
+    return () => clearInterval(timer)
+  }, [])
+
+  useEffect(() => {
+    setSelectedIdx(getTodayIdx(now))
+  }, [todayKey])
 
   const [showGenerate, setShowGenerate]         = useState(false)
-  const [selectedExercise, setSelectedExercise] = useState<ExerciseDetailItem | null>(null)
-  const [selectedFood,     setSelectedFood]     = useState<FoodDetailItem | null>(null)
   const [completedSet,     setCompletedSet]     = useState<Set<string>>(new Set())
   const [showCongrats,     setShowCongrats]     = useState(false)
 
-  const monday    = getMondayOfWeek()
+  const monday    = getMondayOfWeek(now)
   const weekDates = Array.from({ length: 7 }, (_, i) => {
     const d = new Date(monday); d.setDate(monday.getDate() + i); return d
   })
   const selectedDate = weekDates[selectedIdx] ? toDateStr(weekDates[selectedIdx]) : ''
+  const canCheckToday = selectedDate === todayKey
 
   // Load completions for selected day
   useEffect(() => {
@@ -139,6 +163,7 @@ export default function HomeScreen() {
   }, [isSignedIn, selectedDate])
 
   const toggleExercise = useCallback((exId: string, total: number) => {
+    if (selectedDate !== todayKey) return
     setCompletedSet(prev => {
       const next = new Set(prev)
       if (next.has(exId)) {
@@ -153,10 +178,44 @@ export default function HomeScreen() {
       }).catch(() => {})
       return next
     })
-  }, [selectedDate, authFetch])
+  }, [selectedDate, todayKey, authFetch])
 
   const wDay = aiPlan?.workout_days?.[selectedIdx]
   const mDay = aiPlan?.meal_days?.[selectedIdx]
+  const openExerciseDetail = useCallback((ex: {
+    name: string; muscle: string; difficulty: string; equipment: string; duration_min: number; calories_burn: number
+  }) => {
+    router.push({
+      pathname: '/exercise-detail',
+      params: {
+        name: ex.name,
+        muscle: ex.muscle,
+        difficulty: ex.difficulty,
+        equipment: ex.equipment,
+        duration: String(ex.duration_min ?? 0),
+        caloriesBurn: String(ex.calories_burn ?? 0),
+      },
+    } as any)
+  }, [router])
+
+  const openFoodDetail = useCallback((food: {
+    name: string; category?: string; serving_g?: number; calories?: number; protein_g?: number; carb_g?: number; fat_g?: number; fiber_g?: number
+  }) => {
+    router.push({
+      pathname: '/food-detail',
+      params: {
+        name: food.name,
+        category: food.category ?? '',
+        serving: String(food.serving_g ?? 0),
+        calories: String(food.calories ?? 0),
+        protein: String(food.protein_g ?? 0),
+        carbs: String(food.carb_g ?? 0),
+        fat: String(food.fat_g ?? 0),
+        fiber: String(food.fiber_g ?? 0),
+        isPerHundredG: 'false',
+      },
+    } as any)
+  }, [router])
 
   return (
     <SafeAreaView style={s.root}>
@@ -311,6 +370,12 @@ export default function HomeScreen() {
                   )}
                 </View>
               </View>
+              {!canCheckToday && (
+                <View style={s.todayOnlyNote}>
+                  <Ionicons name="lock-closed-outline" size={13} color={colors.textMuted} />
+                  <Text style={s.todayOnlyText}>Chỉ có thể tick hoàn thành bài tập trong ngày hôm nay.</Text>
+                </View>
+              )}
               {wDay.exercises.map((ex, i) => {
                 const st      = getMuscleStyle(ex.muscle)
                 const exId    = String(i)
@@ -321,10 +386,7 @@ export default function HomeScreen() {
                     key={i}
                     style={[s.exCard, isDone && s.exCardDone]}
                     activeOpacity={0.78}
-                    onPress={() => setSelectedExercise({
-                      name: ex.name, muscle: ex.muscle, difficulty: ex.difficulty,
-                      equipment: ex.equipment, duration_min: ex.duration_min, calories_burn: ex.calories_burn,
-                    })}
+                    onPress={() => openExerciseDetail(ex)}
                   >
                     <View style={[s.exIcon, { backgroundColor: st.bg }, isDone && s.exIconDone]}>
                       <Ionicons name={st.icon} size={18} color={st.color} />
@@ -342,13 +404,14 @@ export default function HomeScreen() {
                       )}
                     </View>
                     <TouchableOpacity
-                      style={s.checkboxWrap}
+                      style={[s.checkboxWrap, !canCheckToday && s.checkboxDisabled]}
                       onPress={() => toggleExercise(exId, total)}
+                      disabled={!canCheckToday}
                       activeOpacity={0.7}
                       hitSlop={{ top: 10, right: 10, bottom: 10, left: 10 }}
                     >
                       {isDone
-                        ? <Ionicons name="checkmark-circle" size={26} color={colors.primary} />
+                        ? <Ionicons name="checkmark-circle" size={26} color={canCheckToday ? colors.primary : colors.textMuted} />
                         : <View style={s.checkboxEmpty} />
                       }
                     </TouchableOpacity>
@@ -381,13 +444,7 @@ export default function HomeScreen() {
                     {items.map((food, i) => (
                       <TouchableOpacity
                         key={i} style={s.foodRow} activeOpacity={0.72}
-                        onPress={() => setSelectedFood({
-                          name: food.name, category: food.category,
-                          serving_g: food.serving_g, calories: food.calories,
-                          protein_g: food.protein_g, carb_g: food.carb_g,
-                          fat_g: food.fat_g, fiber_g: food.fiber_g,
-                          isPerHundredG: false,
-                        })}
+                        onPress={() => openFoodDetail(food)}
                       >
                         <Text style={s.foodName} numberOfLines={1}>{food.name}</Text>
                         <View style={s.foodRight}>
@@ -447,15 +504,6 @@ export default function HomeScreen() {
           setAIPlan(plan)
           setShowGenerate(false)
         }}
-      />
-
-      <ExerciseDetailSheet
-        item={selectedExercise}
-        onClose={() => setSelectedExercise(null)}
-      />
-      <FoodDetailSheet
-        item={selectedFood}
-        onClose={() => setSelectedFood(null)}
       />
 
       <ChatBubble />
@@ -530,6 +578,13 @@ const s = StyleSheet.create({
   // Checkbox
   checkboxWrap:  { padding: 2, marginLeft: 4 },
   checkboxEmpty: { width: 24, height: 24, borderRadius: 12, borderWidth: 2, borderColor: '#DDD6FE' },
+  checkboxDisabled: { opacity: 0.45 },
+  todayOnlyNote: {
+    flexDirection: 'row', alignItems: 'center', gap: 6,
+    backgroundColor: '#F8FAFC', borderRadius: 12, paddingHorizontal: 10, paddingVertical: 8, marginBottom: 8,
+    borderWidth: 1, borderColor: '#E5E7EB',
+  },
+  todayOnlyText: { flex: 1, fontSize: 11, color: colors.textMuted, fontWeight: '600' },
 
   // Congrats modal
   congratsOverlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center', padding: 32 },

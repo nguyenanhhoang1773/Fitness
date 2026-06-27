@@ -8,10 +8,7 @@ import { Ionicons } from '@expo/vector-icons'
 import { useRouter } from 'expo-router'
 import { colors } from '../../constants/colors'
 import { API_URL } from '../../lib/api'
-import ExerciseDetailSheet from '../../components/detail/ExerciseDetailSheet'
-import FoodDetailSheet from '../../components/detail/FoodDetailSheet'
-import type { ExerciseDetailItem } from '../../components/detail/ExerciseDetailSheet'
-import type { FoodDetailItem } from '../../components/detail/FoodDetailSheet'
+import { normalizeImageUrl } from '../../lib/images'
 
 const { width: SCREEN_W } = Dimensions.get('window')
 const CARD_W   = (SCREEN_W - 32 - 12) / 2
@@ -29,7 +26,7 @@ type Exercise = {
 
 type Food = {
   _id: string; name: string
-  calories_100g: number; protein_100g: number; carb_100g: number; fat_100g: number
+  calories_100g: number; protein_100g: number; carb_100g: number; fat_100g: number; fiber_100g?: number
   suitable_meal: string[]; category: string; image_url: string
 }
 
@@ -122,9 +119,6 @@ export default function LibraryScreen() {
   const [loadingEx,   setLoadingEx]   = useState(true)
   const [loadingFood, setLoadingFood] = useState(true)
 
-  const [selectedExercise, setSelectedExercise] = useState<ExerciseDetailItem | null>(null)
-  const [selectedFood,     setSelectedFood]     = useState<FoodDetailItem | null>(null)
-
   const fetchExercises = useCallback(async (location: string, level: string) => {
     setLoadingEx(true)
     try {
@@ -152,6 +146,24 @@ export default function LibraryScreen() {
 
   useEffect(() => { fetchExercises(exLocation, exLevel) }, [exLocation, exLevel])
   useEffect(() => { fetchFoods(activeFoodChip) },          [activeFoodChip])
+
+  const openFoodDetail = useCallback((item: Food) => {
+    router.push({
+      pathname: '/food-detail',
+      params: {
+        id: item._id,
+        name: item.name,
+        category: item.category,
+        calories: String(item.calories_100g ?? 0),
+        protein: String(item.protein_100g ?? 0),
+        carbs: String(item.carb_100g ?? 0),
+        fat: String(item.fat_100g ?? 0),
+        fiber: String(item.fiber_100g ?? 0),
+        imageUrl: normalizeImageUrl(item.image_url) ?? '',
+        isPerHundredG: 'true',
+      },
+    } as any)
+  }, [router])
 
   return (
     <SafeAreaView style={s.root}>
@@ -223,16 +235,21 @@ export default function LibraryScreen() {
             style={s.flatList}
             ListEmptyComponent={<Text style={s.emptyText}>Không có dữ liệu</Text>}
             renderItem={({ item }) => (
-              <ExerciseCard item={item} onPress={() => setSelectedExercise({
-                name:             item.name_vi || item.name,
-                muscle:           item.muscle_group,
-                difficulty:       item.difficulty,
-                equipment:        item.equipment,
-                calories_per_min: item.calories_burn_per_min,
-                location:         item.location?.[0],
-                movement_type:    item.movement_type,
-                image_url:        item.image_url,
-              })} />
+              <ExerciseCard item={item} onPress={() => router.push({
+                pathname: '/exercise-detail',
+                params: {
+                  id: item._id,
+                  name: item.name_vi || item.name,
+                  rawName: item.name,
+                  muscle: item.muscle_group,
+                  difficulty: item.difficulty,
+                  equipment: item.equipment,
+                  caloriesPerMin: String(item.calories_burn_per_min ?? 0),
+                  location: item.location?.[0] ?? '',
+                  movementType: item.movement_type,
+                  imageUrl: item.image_url,
+                },
+              } as any)} />
             )}
           />
         )}
@@ -277,26 +294,13 @@ export default function LibraryScreen() {
             style={s.flatList}
             ListEmptyComponent={<Text style={s.emptyText}>Không có dữ liệu</Text>}
             renderItem={({ item }) => (
-              <FoodCard item={item} onPress={() => setSelectedFood({
-                name:          item.name,
-                category:      item.category,
-                calories:      item.calories_100g,
-                protein_g:     item.protein_100g,
-                carb_g:        item.carb_100g,
-                fat_g:         item.fat_100g,
-                suitable_meal: item.suitable_meal,
-                image_url:     item.image_url,
-                isPerHundredG: true,
-              })} />
+              <FoodCard item={item} onPress={() => openFoodDetail(item)} />
             )}
           />
         )}
 
         <View style={{ height: 110 }} />
       </ScrollView>
-
-      <ExerciseDetailSheet item={selectedExercise} onClose={() => setSelectedExercise(null)} />
-      <FoodDetailSheet     item={selectedFood}     onClose={() => setSelectedFood(null)} />
     </SafeAreaView>
   )
 }
@@ -318,7 +322,7 @@ function ExerciseCard({ item, onPress }: { item: Exercise; onPress: () => void }
       <View style={[s.cardImg, { backgroundColor: bg }]}>
         {item.image_url ? (
           <Image source={{ uri: item.image_url }}
-            style={StyleSheet.absoluteFillObject} resizeMode="cover" />
+            style={s.coverImage} resizeMode="cover" />
         ) : (
           <Ionicons name={icon as any} size={64} color={iconColor} style={{ opacity: 0.2 }} />
         )}
@@ -364,14 +368,15 @@ function ExerciseCard({ item, onPress }: { item: Exercise; onPress: () => void }
 
 function FoodCard({ item, onPress }: { item: Food; onPress: () => void }) {
   const { label, bg, tag, tagText, icon } = getFoodTypeInfo(item)
+  const imageUrl = normalizeImageUrl(item.image_url)
 
   return (
     <TouchableOpacity activeOpacity={0.85} style={[s.card, { width: CARD_W }]} onPress={onPress}>
 
       {/* Image zone */}
       <View style={[s.foodImg, { backgroundColor: bg }]}>
-        {item.image_url ? (
-          <Image source={{ uri: item.image_url }}
+        {imageUrl ? (
+          <Image source={{ uri: imageUrl }}
             style={StyleSheet.absoluteFillObject} resizeMode="cover" />
         ) : (
           <Ionicons name={icon as any} size={52} color="rgba(0,0,0,0.15)" />
@@ -479,9 +484,10 @@ const s = StyleSheet.create({
 
   // Food image zone
   foodImg: {
-    height: 150, overflow: 'hidden',
+    height: 150, overflow: 'hidden', position: 'relative',
     alignItems: 'center', justifyContent: 'center',
   },
+  coverImage: { ...StyleSheet.absoluteFillObject, width: '100%', height: '100%' },
   typeTag:     { position: 'absolute', top: 10, left: 10, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 5 },
   typeTagText: { fontSize: 10, fontWeight: '800' },
 

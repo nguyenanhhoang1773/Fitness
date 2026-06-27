@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FitnessApp Admin</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">FA</div>
+        <div>
+          <strong>FitnessApp</strong>
+          <span>Bảng quản trị</span>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Chức năng quản trị">
+        <button class="nav-item active" data-section="dashboard">Tổng quan</button>
+        <button class="nav-item" data-section="users">Người dùng</button>
+        <button class="nav-item" data-section="exercises">Bài tập</button>
+        <button class="nav-item" data-section="foods">Dinh dưỡng</button>
+        <button class="nav-item" data-section="plans">Kế hoạch</button>
+        <button class="nav-item" data-section="reports">Báo cáo</button>
+      </nav>
+      <div class="sidebar-card">
+        <span>API endpoint</span>
+        <input id="apiBase" type="url" value="http://localhost:3001" />
+        <button id="syncApi" class="secondary">Tải lại từ MongoDB</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Quản lý dự án FITNESSAPP</p>
+          <h1 id="pageTitle">Tổng quan hệ thống</h1>
+        </div>
+        <div class="topbar-actions">
+          <label class="search">
+            <span>Tìm</span>
+            <input id="globalSearch" type="search" placeholder="Tìm người dùng, bài tập, món ăn..." />
+          </label>
+          <button id="addRecord" class="primary">Thêm mới</button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="section active">
+        <div class="stats-grid">
+          <article class="stat"><span>Người dùng</span><strong id="statUsers">0</strong><small>Hồ sơ đang quản lý</small></article>
+          <article class="stat"><span>Bài tập</span><strong id="statExercises">0</strong><small>Thư viện tập luyện</small></article>
+          <article class="stat"><span>Món ăn</span><strong id="statFoods">0</strong><small>Dữ liệu dinh dưỡng</small></article>
+          <article class="stat"><span>Kế hoạch</span><strong id="statPlans">0</strong><small>Lịch tập và ăn uống</small></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Hoạt động gần đây</h2>
+              <span id="lastUpdated">Dữ liệu cục bộ</span>
+            </div>
+            <div id="activityList" class="activity-list"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Chỉ số vận hành</h2>
+              <span>Admin</span>
+            </div>
+            <div class="health-grid">
+              <div><strong id="metricCalories">0</strong><span>Kcal mục tiêu TB</span></div>
+              <div><strong id="metricAdvanced">0</strong><span>Bài tập nâng cao</span></div>
+              <div><strong id="metricProtein">0g</strong><span>Protein TB/100g</span></div>
+              <div><strong id="metricCompletion">0%</strong><span>Hoàn thành kế hoạch</span></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="users" class="section">
+        <div class="toolbar">
+          <select id="userGoalFilter">
+            <option value="">Tất cả mục tiêu</option>
+            <option value="fat_loss">Giảm mỡ</option>
+            <option value="muscle_gain">Tăng cơ</option>
+            <option value="maintain">Duy trì</option>
+            <option value="endurance">Sức bền</option>
+          </select>
+          <button class="secondary" data-export="users">Xuất CSV</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Họ tên</th><th>Email</th><th>Mục tiêu</th><th>Cấp độ</th><th>Cân nặng</th><th></th></tr></thead><tbody id="usersTable"></tbody></table></div>
+      </section>
+
+      <section id="exercises" class="section">
+        <div class="toolbar">
+          <select id="exerciseDifficultyFilter">
+            <option value="">Tất cả độ khó</option>
+            <option value="beginner">Cơ bản</option>
+            <option value="intermediate">Trung cấp</option>
+            <option value="advanced">Nâng cao</option>
+          </select>
+          <button class="secondary" data-export="exercises">Xuất CSV</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Tên bài tập</th><th>Nhóm cơ</th><th>Thiết bị</th><th>Độ khó</th><th>Kcal/phút</th><th>Ảnh URL</th><th></th></tr></thead><tbody id="exercisesTable"></tbody></table></div>
+      </section>
+
+      <section id="foods" class="section">
+        <div class="toolbar">
+          <select id="foodCategoryFilter">
+            <option value="">Tất cả danh mục</option>
+          </select>
+          <button class="secondary" data-export="foods">Xuất CSV</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Món ăn</th><th>Danh mục</th><th>Calories</th><th>Protein</th><th>Phù hợp</th><th>Ảnh URL</th><th></th></tr></thead><tbody id="foodsTable"></tbody></table></div>
+      </section>
+
+      <section id="plans" class="section">
+        <div class="toolbar">
+          <select id="planStatusFilter">
+            <option value="">Tất cả trạng thái</option>
+            <option value="active">Đang áp dụng</option>
+            <option value="draft">Bản nháp</option>
+            <option value="paused">Tạm dừng</option>
+          </select>
+          <button class="secondary" data-export="plans">Xuất CSV</button>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>Tên kế hoạch</th><th>Người dùng</th><th>Kiểu</th><th>Mục tiêu kcal</th><th>Trạng thái</th><th></th></tr></thead><tbody id="plansTable"></tbody></table></div>
+      </section>
+
+      <section id="reports" class="section">
+        <div class="report-grid">
+          <article class="panel">
+            <h2>Quản trị nội dung</h2>
+            <p>Admin có thể thêm, sửa, xóa người dùng, bài tập, món ăn và kế hoạch. Mọi thay đổi được gửi về backend và lưu trong MongoDB.</p>
+          </article>
+          <article class="panel">
+            <h2>Kiểm soát dữ liệu</h2>
+            <p>Nút tải lại sẽ đọc trực tiếp dữ liệu mới nhất từ backend FitnessApp tại endpoint đã cấu hình.</p>
+          </article>
+          <article class="panel">
+            <h2>Phân quyền gợi ý</h2>
+            <p>Khi đưa vào sản phẩm thật, hãy bảo vệ trang này bằng tài khoản admin và thêm route CRUD riêng trên backend.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="recordDialog">
+      <form method="dialog" class="dialog-card">
+        <div class="dialog-head">
+          <h2 id="dialogTitle">Thêm mới</h2>
+          <button class="icon-btn" value="cancel" aria-label="Đóng">x</button>
+        </div>
+        <div id="formFields" class="form-grid"></div>
+        <menu class="dialog-actions">
+          <button value="cancel" class="secondary">Hủy</button>
+          <button id="saveRecord" value="default" class="primary">Lưu</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
